@@ -64,7 +64,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-family: var(--hand); font-size: 30px; color: var(--pink); transform: rotate(-3deg); margin: 0;
 }
 
-/* ---------- App: the "influence facts" sheet ---------- */
+/* ---------- App: the Factsheet ---------- */
 #app {
   position: absolute; inset: 0; background: var(--paper); color: var(--ink);
   display: flex; flex-direction: column; padding-top: 54px;
@@ -79,22 +79,63 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sheet-scroll { flex: 1; overflow-y: auto; padding: 0 16px 20px; -webkit-overflow-scrolling: touch; }
 .label-box { border: 2px solid var(--ink); padding: 8px 12px 12px; background: #fff; }
 .label-title { font-size: 38px; font-weight: 900; letter-spacing: -1.2px; line-height: 1; margin: 0; }
-.label-sub { font-size: 13px; margin: 4px 0 6px; }
 .rule-xl { height: 11px; background: var(--ink); margin: 6px 0; }
 .rule-m { height: 4px; background: var(--ink); margin: 4px 0; }
 .summary { font-size: 13.5px; line-height: 1.35; margin: 6px 0 4px; }
 .cat-name { font-size: 15px; font-weight: 900; text-transform: uppercase; letter-spacing: .4px; margin: 10px 0 0; display: flex; justify-content: space-between; }
 .cat-name small { font-weight: 600; text-transform: none; font-size: 12px; }
 .row { border-top: 1px solid var(--ink); }
-.row:first-of-type { border-top: 0; }
-.row-btn { width: 100%; display: flex; align-items: center; gap: 10px; padding: 7px 0; text-align: left; }
+/* The thick rule under a part's name already separates its first line. */
+.rule-m + .row { border-top: 0; }
+/* The hover tint spans exactly the row's own width, edge to edge with the lines above and below. */
+.row-btn { width: 100%; display: flex; align-items: center; gap: 10px; padding: 7px 6px; text-align: left; cursor: pointer; transition: background .15s; }
+@media (hover: hover) { .row-btn:hover { background: #f1eee6; } }
+.row-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .row-name { flex: 1; font-size: 15px; }
-.row-val { font-size: 13px; font-weight: 800; min-width: 64px; max-width: 128px; text-align: right; }
-.row.none .row-val { font-weight: 500; color: #8a8478; }
-.pips { display: flex; gap: 3px; }
+.pips { display: flex; gap: 3px; justify-content: flex-end; }
+/* A text chevron (the 3D screen copy paints text, not rotated borders) that turns down when the line is open. */
+.caret { flex: none; width: 10px; font-size: 22px; font-weight: 500; line-height: 1; text-align: center; margin-top: -3px; transition: transform .2s; }
+.row.open .caret { transform: rotate(90deg); }
 .pip { width: 14px; height: 10px; background: #e3ded4; }
 .pip.on { background: var(--ink); }
-.row-def { font-size: 12.5px; line-height: 1.35; color: #444; margin: 0 0 10px; display: none; }
+/* A rated line: grey where the effect is inferred from design, outlined (no fill) where it cannot be rated yet. */
+.pip.on.inferred { background: #a39d90; }
+.row-na { width: 82px; text-align: right; font-size: 13px; font-weight: 700; color: #8a8478; }
+.feats { list-style: none; margin: 0 0 8px; padding: 0; }
+.feats li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 8px; padding: 4px 0; border-top: 1px solid #e3ded4; }
+.feats li:first-child { border-top: 0; }
+.feat-name { font-weight: 600; color: var(--ink); }
+.feat-st { font-weight: 700; }
+.feat-st.st-present { color: var(--ink); }
+.feat-st.st-absent { color: #6d675c; }
+.feat-st.st-unknown, .feat-st.st-na { color: #8a8478; font-weight: 500; }
+.feat-src { flex-basis: 100%; text-align: left; padding: 1px 0 0; font-size: 12px; color: #444; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.feat-src:hover { color: var(--ink); }
+
+/* Bottom drawer inside the phone screen. */
+.drawer-backdrop { position: absolute; inset: 0; z-index: 20; background: rgba(17,17,17,.28); opacity: 0; transition: opacity .25s; }
+.drawer {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 21; max-height: 72%; display: flex; flex-direction: column;
+  background: #fff; border-top: 2px solid var(--ink); border-radius: 18px 18px 0 0;
+  transform: translateY(100%); transition: transform .26s cubic-bezier(.2,.8,.2,1);
+}
+#app.drawer-open .drawer { transform: none; }
+#app.drawer-open .drawer-backdrop { opacity: 1; }
+.drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px 8px; border-bottom: 1px solid #e3ded4; }
+.drawer-head h2 { margin: 0; font-size: 17px; font-weight: 800; }
+.drawer-close { width: 32px; height: 32px; border-radius: 16px; font-size: 22px; line-height: 1; background: #f1eee6; }
+.drawer-body { overflow-y: auto; padding: 8px 16px 34px; font-size: 13px; line-height: 1.4; color: #333; }
+.drawer-body h3 { margin: 12px 0 4px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .4px; color: var(--ink); }
+.dr-status { margin: 4px 0; }
+.dr-note { margin: 4px 0; }
+.dr-src { list-style: none; margin: 0; padding: 0; }
+.dr-src li { padding: 6px 0; border-top: 1px solid #eee9df; }
+.dr-src li:first-child { border-top: 0; }
+.dr-src a { font-weight: 700; color: var(--ink); }
+.dr-src p { margin: 2px 0 0; color: #555; font-size: 12px; }
+.dr-grade { display: block; font-size: 11px; color: #8a8478; }
+/* Same inset as the header's text, so everything under a line lines up with its name. */
+.row-def { font-size: 12.5px; line-height: 1.35; color: #444; margin: 0 0 10px; padding: 0 6px; display: none; }
 .row-def p { margin: 0 0 6px; }
 .row-src { color: #6d675c; }
 .case-link { display: block; width: 100%; text-align: left; font-size: 13.5px; font-weight: 700; color: var(--ink); padding: 8px 10px; margin: 0 0 6px; border: 1.5px solid var(--ink); background: #fff; }

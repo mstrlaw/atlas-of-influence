@@ -30,6 +30,8 @@ Sources are read by an AI model (Claude), working with the project's maintainer,
 | contested | Credible accounts conflict |
 | opinion | Commentary or argument |
 
+A product's own documentation of its features (help pages, app-store listings, published code) is graded documented for what the product has, since it describes the product; the same company's claims about its effects or success stay claimed.
+
 The grade describes the basis for the fact, not whether the Atlas believes it. A denial is graded "claimed" for the same reason an unverified accusation is.
 
 ## Read status

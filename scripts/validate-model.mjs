@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks that the model's data files agree with each other: every actor, mechanism, evidence row,
-// narrative, platform and Influence Facts line a case refers to must exist. Exits non-zero on an
+// narrative, platform and Factsheet line a case refers to must exist. Exits non-zero on an
 // error, so a broken reference fails the build instead of reaching the atlas.
 //
 // Usage: node scripts/validate-model.mjs
@@ -32,7 +32,8 @@ const kinds = new Set(framework.actor_kinds);
 const relationKinds = new Set(framework.relation_kinds);
 const sheetLines = framework.facts_sheet.flatMap((p) => p.lines.map((l) => l.id));
 const effectLines = new Set(framework.facts_sheet[0].lines.map((l) => l.id));
-const driverLines = new Set(framework.facts_sheet[1].lines.map((l) => l.id));
+// The first part of the sheet holds effects; the parts after it (incentives, oversight) hold drivers.
+const driverLines = new Set(framework.facts_sheet.slice(1).flatMap((p) => p.lines.map((l) => l.id)));
 const attributeValues = Object.fromEntries(framework.attributes.map((a) => [a.name.toLowerCase(), new Set([...a.values, 'not established'])]));
 const targets = new Set(['public', 'community', 'decision_maker', 'ai_model']);
 const knowing = new Set(['yes', 'no', 'disputed', 'unknown']);
@@ -56,6 +57,35 @@ for (const a of actors) {
   if (!kinds.has(a.kind)) err(`actor ${a.id}: unknown kind "${a.kind}"`);
   if (a.front_for && !actorIds.has(a.front_for)) err(`actor ${a.id}: front_for unknown actor "${a.front_for}"`);
   if (a.reach && !rows.has(a.reach.source)) err(`actor ${a.id}: reach cites unknown row ${a.reach.source}`);
+}
+
+// Design features (Factsheet lines rated from features): one list for every product.
+const featureIds = new Set((framework.features ?? []).map((f) => f.id));
+const featureKinds = new Set(['affordance', 'incentive', 'safeguard', 'marker']);
+const statuses = new Set(['present', 'absent', 'na', 'unknown']);
+for (const f of framework.features ?? []) {
+  if (!featureKinds.has(f.kind)) err(`feature ${f.id}: unknown kind "${f.kind}"`);
+  checkEvidence(f.evidence, `feature ${f.id}`);
+}
+for (const line of framework.facts_sheet.flatMap((p) => p.lines)) {
+  if (!line.rating) continue;
+  if (line.rating.mode && !['effect', 'markers'].includes(line.rating.mode)) err(`sheet line ${line.id}: unknown rating mode "${line.rating.mode}"`);
+  // A 'markers' line lists markers where an 'effect' line lists affordances; a feature may serve either.
+  const first = line.rating.mode === 'markers' ? ['marker', 'affordance', 'incentive'] : ['affordance'];
+  for (const [group, kinds] of [['affordances', first], ['incentives', ['incentive', 'marker']], ['safeguards', ['safeguard']]])
+    for (const id of line.rating[group] ?? []) {
+      const f = (framework.features ?? []).find((x) => x.id === id);
+      if (!f) err(`sheet line ${line.id}: unknown feature "${id}"`);
+      else if (!kinds.includes(f.kind)) err(`sheet line ${line.id}: "${id}" is a ${f.kind}, listed under ${group}`);
+    }
+}
+for (const a of actors) for (const [id, fact] of Object.entries(a.app?.features ?? {})) {
+  const where = `actor ${a.id}: feature ${id}`;
+  if (!featureIds.has(id)) err(`${where}: not in the feature list`);
+  if (!statuses.has(fact.status)) err(`${where}: unknown status "${fact.status}"`);
+  // A feature is present or absent only on documented evidence; otherwise it is "unknown".
+  if (fact.status === 'present' || fact.status === 'absent') checkEvidence(fact.evidence, where);
+  else for (const r of fact.evidence ?? []) if (!rows.has(r)) err(`${where}: unknown evidence row ${r}`); else cited.add(r);
 }
 
 for (const r of relations) {
@@ -87,7 +117,7 @@ for (const c of cases) {
   });
   (c.effects ?? []).forEach((e, i) => {
     const at = `${where} effect ${i + 1}`;
-    if (!effectLines.has(e.line)) err(`${at}: "${e.line}" is not a line in the first part of the Influence Facts sheet`);
+    if (!effectLines.has(e.line)) err(`${at}: "${e.line}" is not a line in the Effects part of the Factsheet`);
     if (!['proximate', 'ultimate'].includes(e.level)) err(`${at}: level must be proximate or ultimate`);
     checkEvidence(e.evidence, at);
   });

@@ -188,7 +188,7 @@
       "effects": [
         { "line": "trust", "level": "proximate", "text": "Readers cannot tell a paid message from a personal view; a researcher says this degrades confidence in what people see online.", "evidence": ["E81"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["Loomer denies being paid to post and says she was paid for a research document.", "Which posts were paid for, and by whom.", "The Federal Trade Commission has no jurisdiction over political advertising, so no disclosure rule applies."]
     },
     {
@@ -211,7 +211,7 @@
       "effects": [
         { "line": "reality", "level": "proximate", "text": "One candidate's content was harder to find and share while the other's was recommended.", "evidence": ["E102", "E104"] }
       ],
-      "drivers": ["transparency"],
+      "drivers": ["opacity"],
       "not_established": ["Whether anyone at Meta intended the uneven outcome. Meta says its filter did not recognise prompts using only the first name \"Flávio\".", "Whether Meta complied with the order.", "Any effect on the vote."]
     },
     {
@@ -230,7 +230,7 @@
       "effects": [
         { "line": "reality", "level": "proximate", "text": "Some accounts became harder to find without anyone being told, the account holders included.", "evidence": ["E113", "E116"] }
       ],
-      "drivers": ["transparency"],
+      "drivers": ["opacity"],
       "not_established": ["Whether the affected politicians' accounts had shown the behaviour signals Twitter described.", "Twitter said abuse reports fell 4% in search and 8% in conversations; these are its own figures."]
     },
     {
@@ -249,7 +249,7 @@
       "effects": [
         { "line": "offline", "level": "ultimate", "text": "The 2017 military operations killed more than 10,000 Rohingya; a UN report documented genocide and attributed a significant role to Facebook.", "evidence": ["E143"] }
       ],
-      "drivers": ["transparency"],
+      "drivers": ["opacity"],
       "not_established": ["How much of the violence is attributable to the platform; the author of the main source calls its culpability \"debatable\".", "No court has ruled on Facebook's responsibility."]
     },
     {
@@ -332,7 +332,7 @@
       "effects": [
         { "line": "reality", "level": "proximate", "text": "For some days users could not tell whether political posts were being hidden or the service was broken.", "evidence": ["E176"] }
       ],
-      "drivers": ["owner", "transparency"],
+      "drivers": ["owner", "opacity"],
       "not_established": ["Whether anything was suppressed on purpose. TikTok says a data-centre power failure caused multiple bugs, and creators of every kind were affected.", "The user reports are second-hand and no data was shown."]
     },
     {
@@ -450,7 +450,7 @@
       "effects": [
         { "line": "reality", "level": "ultimate", "text": "No effect on any vote is shown. The firm's claims about its power were its own sales pitch.", "evidence": ["E142", "E140"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["Whether the targeting changed anyone's vote.", "A UK investigation found the firm was not involved in the Brexit campaign beyond initial enquiries."]
     },
     {
@@ -466,7 +466,7 @@
       "effects": [
         { "line": "wellbeing", "level": "proximate", "text": "The company tested whether it could shift users' moods through what it showed them. The size of the effect is not given; its lead researcher called it small.", "evidence": ["E153", "E154"] }
       ],
-      "drivers": ["transparency"],
+      "drivers": ["opacity"],
       "not_established": ["The size of the effect.", "Whether anyone was harmed."]
     },
     {
@@ -507,10 +507,10 @@
         { "actor": "us-court-ndcal", "to": "meta", "check": true, "text": "A US federal court dismisses the Tates' $50 million lawsuit over six deleted Instagram accounts, holding it barred by Section 230, the First Amendment and Instagram's terms. Meta had cited dangerous individuals and inciting misogyny; the Tates said the removals were tied to their arrests.", "evidence": ["E278"] }
       ],
       "effects": [
-        { "line": "attention", "level": "proximate", "text": "In July 2022 Tate drew more Google searches than Donald Trump and Kim Kardashian combined.", "evidence": ["E219"] },
+        { "line": "reality", "level": "proximate", "text": "In July 2022 Tate drew more Google searches than Donald Trump and Kim Kardashian combined.", "evidence": ["E219"] },
         { "line": "offline", "level": "ultimate", "text": "An extremism researcher says boys who find him on TikTok carry his message into schoolyards. This is an expert's view, not a measurement.", "evidence": ["E220"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["How much of the reach came from paid members rather than unpaid fans: no count separates them.", "Whether the feed favoured Tate beyond engagement: the Observer's test was a single account.", "What the 12 billion views count: Tate's own videos or everything tagged with his name.", "Tate says his videos are parody and denies being anti-women."]
     },
     {
@@ -526,7 +526,7 @@
         { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "His posts are seen about 35 million times a day, by a research group's estimate.", "evidence": ["E279"] }
       ],
       "effects": [
-        { "line": "attention", "level": "proximate", "text": "His following jumped by 400,000 on the day of his arrest in Romania and by half a million on the day he moved to house arrest. Sky calls the rate of growth unusually high.", "evidence": ["E273"] }
+        { "line": "reality", "level": "proximate", "text": "His following jumped by 400,000 on the day of his arrest in Romania and by half a million on the day he moved to house arrest. Sky calls the rate of growth unusually high.", "evidence": ["E273"] }
       ],
       "drivers": ["owner", "money"],
       "not_established": ["Why he was reinstated: a research group argues it was for advertising revenue, an inference from its own estimate; Twitter did not reply.", "How many of the followers are genuine: Sky's check of 100 recent followers found about half genuine and none confirmed as bots.", "The year of the original ban: 2016 or 2017."]
@@ -545,10 +545,10 @@
         { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "The clips reach billions of views: about 2.2 billion in one month, by his own claim. An analyst calls the algorithm \"completely paid for\".", "evidence": ["E229", "E235", "E244"] }
       ],
       "effects": [
-        { "line": "attention", "level": "proximate", "text": "Clavicular went from obscurity to a 60 Minutes interview, known mainly through clips.", "evidence": ["E229"] },
+        { "line": "reality", "level": "proximate", "text": "Clavicular went from obscurity to a 60 Minutes interview, known mainly through clips.", "evidence": ["E229"] },
         { "line": "trust", "level": "proximate", "text": "A commentator argues that paid clipping means viral noise can no longer be trusted to show genuine popularity. This is an argument, not a measurement.", "evidence": ["E242"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["Kick's spending is Clavicular's own claim; Kick's side is not reported.", "How much of his reach is paid rather than organic.", "Whether the platforms detect or limit paid clips."]
     },
     {
@@ -567,7 +567,7 @@
       "effects": [
         { "line": "trust", "level": "proximate", "text": "A researcher says unlabelled short videos like these can suggest a groundswell that does not exist.", "evidence": ["E250"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["Who funds the campaigns.", "What role, if any, Enclave & Key plays: its apparent employees uploaded the videos, and the folders were moved after the reporter's questions.", "The budgets and view counts are the servers' own figures, not verified.", "Which platforms the US Politics Clipping clips are posted on: the source does not say, so they are not drawn reaching one.", "Whether any of it breaks the law: experts say no clear disclosure rules apply."]
     },
     {
@@ -587,8 +587,32 @@
       "effects": [
         { "line": "trust", "level": "proximate", "text": "Texas viewers could not tell that hundreds of campaign posts were paid. An elections lawyer says the campaign's reading of the disclosure law would not hold up.", "evidence": ["E251", "E252"] }
       ],
-      "drivers": ["money", "transparency"],
+      "drivers": ["money", "opacity"],
       "not_established": ["Whether the account that deleted its posts was part of Politiclip's paid campaign: Politiclip did not answer.", "Who, if anyone, is liable under the Texas rule, which does not say.", "Which other platforms the clips ran on: the source names only Instagram."]
+    },
+    {
+      "id": "ground-news-labels", "title": "Ground News: bias labels as a frame", "period": "2021–2026",
+      "venues": ["ground-news"], "countries": ["CA", "US"], "languages": ["en"],
+      "summary": "Ground News groups each story from many outlets and labels every outlet left, centre or right, averaging the ratings of three companies; their factuality scores sit behind its paywall. It sells itself as a way out of filter bubbles, largely through sponsored segments on YouTube channels across the spectrum. Its parent, Snapwise, does not name its investors. Critics argue that a single left–right scale treats closeness to the centre as reliability, and that placing outlets they consider extreme, such as Quillette, among \"high factuality\" sources normalises them and moves what counts as mainstream; one calls it a \"psyop\". No study has tested that. The one experiment on its readers found that a story one side had ignored reduced polarisation on one issue of four.",
+      "attributes": { "intent": "commercial", "transparency": "undisclosed", "coordination": "organisational", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "Literate Machine, Second Thought and the Columbia Journalism Review", "method": "The site's footer and a Canadian company-registry page, the raters' own published pages, and the raters' statements to CJR" },
+      "steps": [
+        { "actor": "ad-fontes-media", "to": "@app", "mechanism": "prod.framing", "text": "Ad Fontes rates outlets for bias and reliability, using three analysts who self-identify as left, centre and right, and now AI. Its CEO says Ground News pays for the ratings. With Media Bias/Fact Check it also supplies Ground News's factuality scores.", "evidence": ["E196", "E292", "E291"] },
+        { "actor": "allsides", "to": "@app", "mechanism": "prod.framing", "text": "AllSides, whose CEO and bias director rate themselves \"lean right\" and whose guides urge balance between \"both sides\", says Ground News uses its ratings without formal permission or payment.", "evidence": ["E196", "E292"] },
+        { "actor": "media-bias-fact-check", "to": "@app", "mechanism": "prod.framing", "text": "Media Bias/Fact Check, run by its owner with volunteers, says it has no agreement with Ground News. Ground News will not discuss its arrangements with any of the three.", "evidence": ["E196", "E292"] },
+        { "actor": "@app", "to": "screen", "mechanism": "prod.framing", "text": "Ground News averages the three ratings onto a seven-point left–right scale and shows each story with its coverage split by side and AI-written summaries. Critics point to outlets it shows as barely right of centre and high in factuality, such as Quillette, and to Second Thought's own \"unreliable\" rating, as signs that the scale rewards closeness to the centre.", "evidence": ["E289", "E291", "E282", "E192", "E286", "E197"] },
+        { "actor": "@app", "to": "ground-news-youtubers", "mechanism": "prod.influencer", "text": "Ground News's marketing relies heavily on sponsored segments in YouTube videos, from the left-wing Adam Conover to the far-right PaxTube, presenting it as a way to fix the news. It says sponsoring a creator is never an endorsement.", "evidence": ["E293", "E193", "E283"] },
+        { "actor": "curtis-bram", "to": "@app", "check": true, "text": "A field experiment on 1,234 subscribers to the Blindspot newsletter finds that one story of four shifted views, modestly.", "evidence": ["E290"] },
+        { "actor": "cjr", "to": "@app", "check": true, "text": "CJR asks Ground News and the three raters how the ratings are obtained; Ground News declines to say. It argues that the product leaves media literacy to readers.", "evidence": ["E292", "E295"] },
+        { "actor": "literate-machine", "to": "@app", "check": true, "text": "Literate Machine traces Snapwise's board and profiles the three raters, arguing that the left–right frame pushes the Overton window rightward, intended or not.", "evidence": ["E195", "E196", "E198"] },
+        { "actor": "second-thought", "to": "@app", "check": true, "text": "Second Thought, itself rated unreliable by Ad Fontes, calls Ground News a \"right-wing psyop\" in a video seen 1.6 million times. Its host sits on the board of a competing media co-op.", "evidence": ["E286", "E288"] }
+      ],
+      "effects": [
+        { "line": "division", "level": "ultimate", "text": "In the one experiment on its readers, a Blindspot story on Cuban refugees narrowed the gap between Democrats and Republicans; three other stories changed nothing measurable. The readers had chosen the service, so the result does not generalise.", "evidence": ["E290"], "metric": "1 of 4 stories; 1,234 subscribers, 2021" }
+      ],
+      "drivers": ["money", "opacity"],
+      "not_established": ["Whether mixing outlets the critics consider extreme in with established ones normalises them for readers and shifts what seems mainstream: argued by Literate Machine and Second Thought, not tested. The one experiment measured views on news stories, not views of outlets.", "That anyone intended the labels to favour one side. Literate Machine allows the effect may be unintended; Second Thought's \"psyop\" claim offers no evidence of intent.", "Who the unnamed investors are. A critic infers Joe Ricketts from a board member's ties to companies he owns; no source shows that he invests.", "Whether Ground News pays AllSides or Media Bias/Fact Check: both say it does not, and Ground News will not say.", "How many people subscribe, and who they are: Ground News declined to give numbers and supplied only its own survey of 304 readers."]
     }
   ]
 }

@@ -1940,5 +1940,1857 @@
     "captured": null,
     "archive_url": null,
     "notes": ""
+  },
+  {
+    "id": "S152",
+    "url": "https://www.youtube.com/watch?v=rV5QKFFX_uI",
+    "publisher": "youtube.com",
+    "evidence": [
+      "E282",
+      "E283",
+      "E284",
+      "E285",
+      "E286",
+      "E287",
+      "E288"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S153",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10871475/",
+    "publisher": "pmc.ncbi.nlm.nih.gov",
+    "evidence": [
+      "E289",
+      "E290"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S154",
+    "url": "https://www.cjr.org/analysis/the-business-of-balance-ground-news.php",
+    "publisher": "cjr.org",
+    "evidence": [
+      "E291",
+      "E292",
+      "E293",
+      "E294",
+      "E295"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S155",
+    "url": "https://www.independent.co.uk/tech/doomscrolling-autoplay-public-health-concern-b3087664.html",
+    "publisher": "independent.co.uk",
+    "evidence": [
+      "E296",
+      "E297"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S156",
+    "url": "https://doi.org/10.1016/S2215-0366(26)00243-9",
+    "publisher": "doi.org",
+    "evidence": [
+      "E298",
+      "E299",
+      "E300"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S157",
+    "url": "https://doi.org/10.1145/3604275",
+    "publisher": "doi.org",
+    "evidence": [
+      "E301"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S158",
+    "url": "https://arxiv.org/abs/2407.18803",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E302"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S159",
+    "url": "https://faculty.washington.edu/alexisr/CocosVideos.pdf",
+    "publisher": "faculty.washington.edu",
+    "evidence": [
+      "E303"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S160",
+    "url": "https://doi.org/10.1145/3710928",
+    "publisher": "doi.org",
+    "evidence": [
+      "E304"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S161",
+    "url": "https://doi.org/10.1145/3411764.3445467",
+    "publisher": "doi.org",
+    "evidence": [
+      "E305"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S162",
+    "url": "https://doi.org/10.1037/bul0000498",
+    "publisher": "doi.org",
+    "evidence": [
+      "E306"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S163",
+    "url": "https://doi.org/10.1145/3544548.3580778",
+    "publisher": "doi.org",
+    "evidence": [
+      "E307"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S164",
+    "url": "https://doi.org/10.3390/bs15081070",
+    "publisher": "doi.org",
+    "evidence": [
+      "E308"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S165",
+    "url": "https://doi.org/10.1016/j.neuroimage.2021.118136",
+    "publisher": "doi.org",
+    "evidence": [
+      "E309"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S166",
+    "url": "https://doi.org/10.1145/2858036.2858359",
+    "publisher": "doi.org",
+    "evidence": [
+      "E310"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S167",
+    "url": "https://doi.org/10.1016/j.chb.2019.07.016",
+    "publisher": "doi.org",
+    "evidence": [
+      "E311"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S168",
+    "url": "https://doi.org/10.1037/xhp0000100",
+    "publisher": "doi.org",
+    "evidence": [
+      "E312"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S169",
+    "url": "https://doi.org/10.1027/1864-1105/a000248",
+    "publisher": "doi.org",
+    "evidence": [
+      "E313"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S170",
+    "url": "https://arxiv.org/abs/2001.04180",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E314"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S171",
+    "url": "https://en.kfst.dk/media/5t4dscjt/20250619-disrupting-social-media-habits.pdf",
+    "publisher": "en.kfst.dk",
+    "evidence": [
+      "E315"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S172",
+    "url": "https://doi.org/10.1257/aer.20210867",
+    "publisher": "doi.org",
+    "evidence": [
+      "E316"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S173",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E317"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S174",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-addictive-design-instagram-and-facebook-breach-digital-services-act",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E318"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S175",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20231208IPR15767/new-eu-rules-needed-to-address-digital-addiction",
+    "publisher": "europarl.europa.eu",
+    "evidence": [
+      "E319"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S176",
+    "url": "https://ag.ny.gov/press-release/2024/attorney-general-james-sues-tiktok-harming-childrens-mental-health",
+    "publisher": "ag.ny.gov",
+    "evidence": [
+      "E320"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S177",
+    "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E321",
+      "E353"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S178",
+    "url": "https://newsroom.tiktok.com/en-us/new-features-for-teens-and-families-on-tiktok-us",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E322"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S179",
+    "url": "https://support.google.com/youtube/answer/6327615",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E323"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S180",
+    "url": "https://support.google.com/youtube/answer/15424877",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E324"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S181",
+    "url": "https://support.google.com/youtube/answer/9012523",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E325"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S182",
+    "url": "https://techcrunch.com/2025/10/22/youtube-adds-at-timer-for-you-to-stop-scrolling-shorts/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E326"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S183",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E327"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S184",
+    "url": "https://github.com/twitter/the-algorithm",
+    "publisher": "github.com",
+    "evidence": [
+      "E328"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S185",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E329"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S186",
+    "url": "https://thenewyorktimeshelpcenter.helpjuice.com/115003859548-The-New-York-Times-News-App/360007626393-iOS-News-App",
+    "publisher": "thenewyorktimeshelpcenter.helpjuice.com",
+    "evidence": [
+      "E330"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S187",
+    "url": "https://www.niemanlab.org/reading/new-york-times-to-debut-a-new-tiktok-like-watch-tab-in-its-app/",
+    "publisher": "niemanlab.org",
+    "evidence": [
+      "E331"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S188",
+    "url": "https://www.niemanlab.org/2024/10/how-the-new-york-times-incorporates-editorial-judgment-in-algorithms-to-curate-its-home-page/",
+    "publisher": "niemanlab.org",
+    "evidence": [
+      "E332",
+      "E372"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S189",
+    "url": "https://www.sec.gov/Archives/edgar/data/71691/000007169126000008/pressrelease12312025.htm",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E333"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S190",
+    "url": "https://apps.apple.com/us/app/id284862083",
+    "publisher": "apps.apple.com",
+    "evidence": [
+      "E334"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S191",
+    "url": "https://www.ecfr.gov/current/title-47/part-73/section-73.1740",
+    "publisher": "ecfr.gov",
+    "evidence": [
+      "E335"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S192",
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526073384/nxst-ex99_1.htm",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E336"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S193",
+    "url": "https://finviz.com/news/289696/tegna-expands-local-news-offering-with-first-of-its-kind-mobile-app-delivering-thousands-of-original-mobile-videos-daily-from-trusted-local-reporters-weather-teams",
+    "publisher": "finviz.com",
+    "evidence": [
+      "E337"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S194",
+    "url": "https://apps.apple.com/app/id457643642",
+    "publisher": "apps.apple.com",
+    "evidence": [
+      "E338"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S195",
+    "url": "https://www.supremecourt.gov/opinions/24pdf/24-656_ca7d.pdf",
+    "publisher": "supremecourt.gov",
+    "evidence": [
+      "E339"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S196",
+    "url": "https://oag.ca.gov/system/files/attachments/press-docs/2024.10.8_CA%20complaint%20(PUBLIC-REDACTED)_Redacted.pdf",
+    "publisher": "oag.ca.gov",
+    "evidence": [
+      "E340"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S197",
+    "url": "https://techcrunch.com/2025/01/20/x-is-rolling-out-a-dedicated-vertical-video-feed-for-us-users",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E341"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S198",
+    "url": "https://support.google.com/youtube/answer/3382248",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E342"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S199",
+    "url": "https://doi.org/10.1038/s41467-020-19607-x",
+    "publisher": "doi.org",
+    "evidence": [
+      "E343"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S200",
+    "url": "https://doi.org/10.1037/mot0000292",
+    "publisher": "doi.org",
+    "evidence": [
+      "E344"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S201",
+    "url": "https://doi.org/10.1016/j.teler.2023.100087",
+    "publisher": "doi.org",
+    "evidence": [
+      "E345"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S202",
+    "url": "https://doi.org/10.1093/jcr/ucac029",
+    "publisher": "doi.org",
+    "evidence": [
+      "E346"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S203",
+    "url": "https://www.ipr.northwestern.edu/documents/working-papers/2026/wp-26-05.pdf",
+    "publisher": "ipr.northwestern.edu",
+    "evidence": [
+      "E347"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S204",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E348"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S205",
+    "url": "https://doi.org/10.1016/j.paid.2020.110509",
+    "publisher": "doi.org",
+    "evidence": [
+      "E349"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S206",
+    "url": "https://shorensteincenter.org/wp-content/uploads/2023/11/Discussion-Paper_Youth-Online-Harms-and-Project-Daisy_For-Shorenstein-Publication.pdf",
+    "publisher": "shorensteincenter.org",
+    "evidence": [
+      "E350"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S207",
+    "url": "https://about.fb.com/news/2021/05/giving-people-more-control/",
+    "publisher": "about.fb.com",
+    "evidence": [
+      "E351"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S208",
+    "url": "https://www.tiktok.com/legal/page/global/virtual-items/en",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E352"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S209",
+    "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E354"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S210",
+    "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E355"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S211",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktok-and-meta-breach-their-transparency-obligations-under-digital",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E356"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S212",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-tiktoks-commitments-advertising-transparency-under-digital-services-act",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E357"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S213",
+    "url": "https://techpolicy.press/5-things-to-know-about-the-digital-services-act-2026-risk-reports",
+    "publisher": "techpolicy.press",
+    "evidence": [
+      "E358"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S214",
+    "url": "https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_name=ellison,lawrence",
+    "publisher": "api.open.fec.gov",
+    "evidence": [
+      "E359"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S215",
+    "url": "https://support.google.com/youtube/answer/72902",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E360"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S216",
+    "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/",
+    "publisher": "blog.youtube",
+    "evidence": [
+      "E361"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S217",
+    "url": "https://policies.google.com/technologies/ads",
+    "publisher": "policies.google.com",
+    "evidence": [
+      "E362"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S218",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000130817926000342/goog2025_courtesy-pdf.pdf",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E363"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S219",
+    "url": "https://storage.googleapis.com/transparencyreport/report-downloads/dsa-audit-g-implementation_2024-6-1_2025-5-31_en_v1.pdf",
+    "publisher": "storage.googleapis.com",
+    "evidence": [
+      "E364"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S220",
+    "url": "https://github.com/xai-org/x-algorithm",
+    "publisher": "github.com",
+    "evidence": [
+      "E365"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S221",
+    "url": "https://techcrunch.com/2026/08/08/x-replaces-misaligned-revenue-sharing-program-with-original-content-rewards/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E366"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S222",
+    "url": "https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E367"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S223",
+    "url": "https://api.open.fec.gov/v1/schedules/schedule_a/?committee_id=C00879510&contributor_name=musk&two_year_transaction_period=2024",
+    "publisher": "api.open.fec.gov",
+    "evidence": [
+      "E368"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S224",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E369"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S225",
+    "url": "https://www.niemanlab.org/?p=244949",
+    "publisher": "niemanlab.org",
+    "evidence": [
+      "E370"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S226",
+    "url": "https://thenewyorktimeshelpcenter.helpjuice.com/24611727334932-Wordle",
+    "publisher": "thenewyorktimeshelpcenter.helpjuice.com",
+    "evidence": [
+      "E371"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S227",
+    "url": "https://s23.q4cdn.com/152113917/files/doc_events/2026/Mar/The-New-York-Times-Company-2025-Annual-Report.pdf",
+    "publisher": "s23.q4cdn.com",
+    "evidence": [
+      "E373"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S228",
+    "url": "https://s23.q4cdn.com/152113917/files/doc_events/2026/Mar/The-New-York-Times-Company-2026-Proxy-Statement.pdf",
+    "publisher": "s23.q4cdn.com",
+    "evidence": [
+      "E374"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S229",
+    "url": "https://www.nexstar.tv/privacy-policy/",
+    "publisher": "nexstar.tv",
+    "evidence": [
+      "E375"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S230",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001971213/000101681726000013/primary_doc.xml",
+    "publisher": "sec.gov",
+    "evidence": [
+      "E376"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S231",
+    "url": "https://docs.fcc.gov/public/attachments/FCC-20-59A1_Rcd.pdf",
+    "publisher": "docs.fcc.gov",
+    "evidence": [
+      "E377"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S232",
+    "url": "https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_name=SMITH,%20DAVID%20D&contributor_employer=SINCLAIR%20BROADCAST",
+    "publisher": "api.open.fec.gov",
+    "evidence": [
+      "E378"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S233",
+    "url": "https://www.law.cornell.edu/cfr/text/47/73.3526",
+    "publisher": "law.cornell.edu",
+    "evidence": [
+      "E379"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S234",
+    "url": "https://doi.org/10.1093/pnasnexus/pgaf062",
+    "publisher": "doi.org",
+    "evidence": [
+      "E380"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S235",
+    "url": "https://doi.org/10.37016/mr-2020-033",
+    "publisher": "doi.org",
+    "evidence": [
+      "E381"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S236",
+    "url": "https://www.cs.toronto.edu/~bor/303s19/docs/salganik_dodds_watts.pdf",
+    "publisher": "cs.toronto.edu",
+    "evidence": [
+      "E382"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S237",
+    "url": "https://www.ebu.ch/files/live/sites/ebu/files/Publications/Intelligence/open/EBU-Intelligence-BBC_News_Integrity_in_AI_Assistants_Report_2025.pdf",
+    "publisher": "ebu.ch",
+    "evidence": [
+      "E383"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S238",
+    "url": "https://arxiv.org/abs/2304.09848",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E384"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S239",
+    "url": "https://doi.org/10.1287/mnsc.2019.3478",
+    "publisher": "doi.org",
+    "evidence": [
+      "E385"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S240",
+    "url": "https://doi.org/10.1073/pnas.2503413122",
+    "publisher": "doi.org",
+    "evidence": [
+      "E386"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S241",
+    "url": "https://doi.org/10.1145/3686967",
+    "publisher": "doi.org",
+    "evidence": [
+      "E387"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S242",
+    "url": "https://doi.org/10.1126/science.abp9364",
+    "publisher": "doi.org",
+    "evidence": [
+      "E388"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S243",
+    "url": "https://osome.iu.edu/research/blog/science-eletter-social-media-algorithms-can-curb-misinformation-but-do-they",
+    "publisher": "osome.iu.edu",
+    "evidence": [
+      "E389"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S244",
+    "url": "https://doi.org/10.1038/s41586-023-06297-w",
+    "publisher": "doi.org",
+    "evidence": [
+      "E390"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S245",
+    "url": "https://doi.org/10.1126/science.adu5584",
+    "publisher": "doi.org",
+    "evidence": [
+      "E391"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S246",
+    "url": "https://doi.org/10.1126/sciadv.abe5641",
+    "publisher": "doi.org",
+    "evidence": [
+      "E392"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S247",
+    "url": "https://doi.org/10.1109/SP54263.2024.00159",
+    "publisher": "doi.org",
+    "evidence": [
+      "E393"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S248",
+    "url": "https://arxiv.org/abs/2206.07271",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E394"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S249",
+    "url": "https://arxiv.org/abs/2304.14939",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E395"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S250",
+    "url": "https://doi.org/10.1038/s41467-018-06930-7",
+    "publisher": "doi.org",
+    "evidence": [
+      "E396"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S251",
+    "url": "https://ideas.repec.org/a/nat/natcom/v14y2023i1d10.1038_s41467-022-35576-9.html",
+    "publisher": "ideas.repec.org",
+    "evidence": [
+      "E397"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S252",
+    "url": "https://doi.org/10.1093/pnasnexus/pgaf170",
+    "publisher": "doi.org",
+    "evidence": [
+      "E398"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S253",
+    "url": "https://academic.oup.com/pnasnexus/article/3/10/pgae403/7795946",
+    "publisher": "academic.oup.com",
+    "evidence": [
+      "E399"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S254",
+    "url": "https://arxiv.org/abs/1909.08740",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E400"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S255",
+    "url": "https://techcrunch.com/2020/04/27/whatsapps-new-limit-cuts-virality-of-highly-forwarded-messages-by-70",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E401"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S256",
+    "url": "https://blogs.lse.ac.uk/medialse/?p=13549",
+    "publisher": "blogs.lse.ac.uk",
+    "evidence": [
+      "E402"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S257",
+    "url": "https://gg.govt.nz/sites/default/files/2021-06/RC%20145%20Terrorist%20Attack%20on%20Christchurch%20Masjidain.pdf",
+    "publisher": "gg.govt.nz",
+    "evidence": [
+      "E403"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S258",
+    "url": "https://ag.ny.gov/sites/default/files/buffaloshooting-onlineplatformsreport.pdf",
+    "publisher": "ag.ny.gov",
+    "evidence": [
+      "E404"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S259",
+    "url": "https://doi.org/10.1093/jeea/jvaa045",
+    "publisher": "doi.org",
+    "evidence": [
+      "E405"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S260",
+    "url": "https://www.buzzfeednews.com/article/ryanmac/full-facebook-stop-the-steal-internal-report",
+    "publisher": "buzzfeednews.com",
+    "evidence": [
+      "E406"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S261",
+    "url": "https://gifct.org/?p=2708",
+    "publisher": "gifct.org",
+    "evidence": [
+      "E407"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S262",
+    "url": "https://doi.org/10.1080/15213269.2016.1257392",
+    "publisher": "doi.org",
+    "evidence": [
+      "E408"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S263",
+    "url": "https://doi.org/10.1257/aer.20211218",
+    "publisher": "doi.org",
+    "evidence": [
+      "E409"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S264",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2022/10/Molly-Russell-Prevention-of-future-deaths-report-2022-0315_Published.pdf",
+    "publisher": "judiciary.uk",
+    "evidence": [
+      "E410"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S265",
+    "url": "https://www.amnesty.org/en/latest/news/2025/10/tiktok-steering-children-towards-depressive-and-suicidal-content/",
+    "publisher": "amnesty.org",
+    "evidence": [
+      "E411"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S266",
+    "url": "https://www.counterharm.com/research/deadly-by-design/",
+    "publisher": "counterharm.com",
+    "evidence": [
+      "E412"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S267",
+    "url": "https://doi.org/10.1038/s41562-018-0506-1",
+    "publisher": "doi.org",
+    "evidence": [
+      "E413"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S268",
+    "url": "https://www.nature.com/articles/d41586-024-00902-2",
+    "publisher": "nature.com",
+    "evidence": [
+      "E414"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S269",
+    "url": "https://doi.org/10.1257/aer.20190658",
+    "publisher": "doi.org",
+    "evidence": [
+      "E415"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S270",
+    "url": "https://fairplayforkids.org/wp-content/uploads/2025/09/Teen-Accounts-Broken-Promises-How-Instagram-is-failing-to-protect-minors.pdf",
+    "publisher": "fairplayforkids.org",
+    "evidence": [
+      "E416"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S271",
+    "url": "https://www.tiktok.com/community-guidelines/en/integrity-authenticity",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E417"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S272",
+    "url": "https://newsroom.tiktok.com/rolling-out-tiktok-footnotes-in-the-us?lang=en",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E418"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S273",
+    "url": "https://www.tiktok.com/transparency/en/supporting-responsible-transparent-ai-generated-content/",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E419"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S274",
+    "url": "https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E420"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S275",
+    "url": "https://newsroom.tiktok.com/en-eu/fulfilling-commitments-dsa-update",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E421"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S276",
+    "url": "https://newsroom.tiktok.com/how-to-tell-if-an-account-is-verified-on-tiktok?from_seo_redirect=1&lang=en",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E422"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S277",
+    "url": "https://newsroom.tiktok.com/en-us/share-your-favorite-tiktok-moments-with-direct-messaging",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E423"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S278",
+    "url": "https://www.tiktok.com/safety/en/tools-and-guides/live-safety-guide",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E424"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S279",
+    "url": "https://newsroom.tiktok.com/en-eu/updates-from-our-european-safety-forum-strengthening-safety-for-our-now-175-m-strong-european-community",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E425"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S280",
+    "url": "https://www.tiktok.com/transparency/en/protecting-teens/",
+    "publisher": "tiktok.com",
+    "evidence": [
+      "E426"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S281",
+    "url": "https://support.google.com/youtube/answer/14110396",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E427"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S282",
+    "url": "https://support.google.com/youtube/answer/7239739",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E428"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S283",
+    "url": "https://support.google.com/youtube/answer/9004474",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E429"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S284",
+    "url": "https://support.google.com/youtube/answer/10623810",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E430"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S285",
+    "url": "https://support.google.com/youtube/answer/4489286",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E431"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S286",
+    "url": "https://support.google.com/youtube/answer/14328491",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E432"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S287",
+    "url": "https://support.google.com/youtube/answer/3046484",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E433"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S288",
+    "url": "https://support.google.com/youtube/answer/16650958",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E434"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S289",
+    "url": "https://support.google.com/youtube/answer/2853700",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E435"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S290",
+    "url": "https://support.google.com/youtube/answer/16215842",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E436"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S291",
+    "url": "https://support.google.com/youtube/answer/16422785",
+    "publisher": "support.google.com",
+    "evidence": [
+      "E437"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S292",
+    "url": "https://techcrunch.com/2025/03/07/x-now-lets-you-query-grok-by-mentioning-it-in-replies",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E438"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S293",
+    "url": "https://techcrunch.com/2022/12/22/twitter-now-shows-how-many-people-view-your-tweets/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E439"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S294",
+    "url": "https://arxiv.org/html/2506.24118v1",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E440"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S295",
+    "url": "https://www.socialmediatoday.com/news/x-formerly-twitter-sorts-following-feed-algorithm-ai-grok/806617",
+    "publisher": "socialmediatoday.com",
+    "evidence": [
+      "E441"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S296",
+    "url": "https://www.engadget.com/social-media/x-to-require-ai-labels-on-armed-conflict-videos-from-paid-creators-citing-times-of-war-183631400.html",
+    "publisher": "engadget.com",
+    "evidence": [
+      "E442"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S297",
+    "url": "https://techcrunch.com/2026/04/23/x-is-shutting-down-communities-because-of-low-usage-and-lots-of-spam/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E443"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S298",
+    "url": "https://www.engadget.com/x-is-making-live-streaming-a-premium-feature-185151147.html",
+    "publisher": "engadget.com",
+    "evidence": [
+      "E444"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S299",
+    "url": "https://semafor.com/article/08/23/2026/new-york-times-tests-out-ai-generated-search-summaries",
+    "publisher": "semafor.com",
+    "evidence": [
+      "E445"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S300",
+    "url": "https://www.cjr.org/public_editor/nyt-correction-factual-errors-editors-note.php",
+    "publisher": "cjr.org",
+    "evidence": [
+      "E446"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S301",
+    "url": "https://apps.apple.com/us/app/the-new-york-times/id284862083",
+    "publisher": "apps.apple.com",
+    "evidence": [
+      "E447"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S302",
+    "url": "https://inpublishing.co.uk/articles/nyt-issues-guidance-on-its-ai-principles-24123",
+    "publisher": "inpublishing.co.uk",
+    "evidence": [
+      "E448"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S303",
+    "url": "https://graymedia.com/assets/pdf/Gray_AI_Policy.pdf",
+    "publisher": "graymedia.com",
+    "evidence": [
+      "E449"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S304",
+    "url": "https://www.law.cornell.edu/cfr/text/47/11.11",
+    "publisher": "law.cornell.edu",
+    "evidence": [
+      "E450"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
   }
 ]

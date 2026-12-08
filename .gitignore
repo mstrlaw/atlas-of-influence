@@ -21,3 +21,6 @@ app/public/framework.html
 
 # The project builds with npm (package-lock.json). A pnpm lockfile makes Cloudflare build with pnpm, which blocks esbuild install scripts.
 pnpm-lock.yaml
+
+# Journal PDFs supplied for reading; publisher copyright, not republished.
+data/sources/S156/PIIS2215036626002439.pdf

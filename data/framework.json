@@ -530,7 +530,7 @@
   "open_questions": [
     "How evidence rows link to cases, mechanisms and layers (parked)",
     "What a case is and how big: campaign, case, incident; dates on relations (parked)",
-    "How each Influence Facts line is computed from evidence",
+    "How each Factsheet line is computed from evidence",
     "Giussani's attack vectors are not yet mapped",
     "Drop Site's chatbot-query methodology, to grade Clock Tower X's effect evidence",
     "Whether countervailing actors get cases of their own",
@@ -817,6 +817,39 @@
       "labels": [
         "NAEBC"
       ]
+    },
+    {
+      "name": "Design features: research and regulators",
+      "labels": [
+        "Design features",
+        "TikTok: addictive design",
+        "Meta: addictive design",
+        "TikTok: US state lawsuits",
+        "Molly Russell"
+      ]
+    },
+    {
+      "name": "Products: features, revenue, owners and transparency (Factsheet)",
+      "labels": [
+        "TikTok: features",
+        "YouTube: features",
+        "YouTube: revenue",
+        "X: features",
+        "X: revenue",
+        "New York Times: features",
+        "New York Times: revenue",
+        "Local TV: features",
+        "Local TV: revenue",
+        "TikTok: transparency under the DSA",
+        "Platforms: DSA audits",
+        "YouTube: owners",
+        "YouTube: transparency",
+        "X: transparency under the DSA",
+        "X: owners",
+        "New York Times: owners",
+        "Local TV: owners",
+        "Local TV: transparency"
+      ]
     }
   ],
   "record_types": [
@@ -988,72 +1021,201 @@
   ],
   "facts_sheet": [
     {
-      "part": "What it does to you",
+      "part": "Effects",
       "lines": [
         {
           "id": "attention",
           "name": "Attention",
           "term": "attention",
-          "definition": "Design that fragments focus: infinite feeds, short loops, autoplay."
+          "definition": "Design that fragments focus: endless feeds, short-video feeds, notifications that pull you back.",
+          "rating": {
+            "affordances": [
+              "no_stop",
+              "short_feed",
+              "pull_notifications"
+            ],
+            "incentives": [
+              "ad_time"
+            ],
+            "safeguards": [
+              "feed_stops",
+              "break_reminders"
+            ]
+          }
         },
         {
           "id": "compulsive",
           "name": "Compulsive use",
           "term": "autonomy",
-          "definition": "Being kept on the app, or steered in your choices, against your own intent."
+          "definition": "Being kept on the app, or steered in your choices, against your own intent.",
+          "rating": {
+            "affordances": [
+              "autoplay",
+              "ranked_next",
+              "no_stop"
+            ],
+            "incentives": [
+              "ad_time"
+            ],
+            "safeguards": [
+              "autoplay_off",
+              "break_reminders"
+            ]
+          }
         },
         {
           "id": "reality",
           "name": "Reality warping",
           "term": "perception",
-          "definition": "What you come to believe is true, common or important, including what is hidden from you."
+          "definition": "What you come to believe is true, common or important, including what is hidden from you.",
+          "rating": {
+            "affordances": [
+              "ranked_next",
+              "ai_answers",
+              "view_counts"
+            ],
+            "incentives": [
+              "creator_pay"
+            ],
+            "safeguards": [
+              "context_notes",
+              "ai_cites"
+            ]
+          }
         },
         {
           "id": "division",
           "name": "Division",
           "term": "polarization",
-          "definition": "Narrowed exposure to other views; people pushed apart."
+          "definition": "Narrowed exposure to other views; people pushed apart.",
+          "rating": {
+            "affordances": [
+              "ranked_next",
+              "social_rewards",
+              "remix_replies"
+            ],
+            "incentives": [
+              "creator_pay"
+            ],
+            "safeguards": [
+              "chrono_default"
+            ]
+          }
         },
         {
           "id": "trust",
           "name": "Trust",
           "term": "trust",
-          "definition": "Losing the ability to tell what or who is real."
+          "definition": "Losing the ability to tell what or who is real.",
+          "rating": {
+            "affordances": [
+              "unlabelled_ai",
+              "paid_badge",
+              "unverified_scale"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "ai_labels"
+            ]
+          }
         },
         {
           "id": "offline",
           "name": "Offline consequences",
           "term": "behaviour",
-          "definition": "Influence that spills into the physical world: rallies, harassment, votes."
+          "definition": "Influence that spills into the physical world: rallies, harassment, votes.",
+          "rating": {
+            "affordances": [
+              "mass_forwarding",
+              "live_streaming",
+              "group_tools"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "forwarding_limits",
+              "crisis_protocol"
+            ]
+          }
         },
         {
           "id": "wellbeing",
           "name": "Wellbeing",
           "term": "wellbeing",
-          "definition": "Harm to mental health, body image and safety, especially for young users."
+          "definition": "Harm to mental health, body image and safety, especially for young users.",
+          "rating": {
+            "affordances": [
+              "appearance_filters",
+              "social_rewards",
+              "harmful_recs_minors"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "teen_defaults",
+              "sensitive_controls"
+            ]
+          }
         }
       ]
     },
     {
-      "part": "What drives it",
+      "part": "Incentives",
       "lines": [
         {
           "id": "money",
           "name": "Money",
           "term": "L1 funding",
-          "definition": "How the platform earns, and what that rewards."
+          "definition": "How the platform earns, and what that rewards.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "ad_time",
+              "creator_pay",
+              "engagement_ranking",
+              "targeted_ads"
+            ],
+            "incentives": [],
+            "safeguards": []
+          }
         },
         {
           "id": "owner",
           "name": "Owner influence",
           "term": "owns relations",
-          "definition": "Who controls it, and whether they steer it."
-        },
+          "definition": "Who controls it, and whether they steer it.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "controlling_owner",
+              "owner_directive",
+              "owner_politics"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "independence_charter"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "Oversight",
+      "lines": [
         {
-          "id": "transparency",
-          "name": "Transparency",
+          "id": "opacity",
+          "name": "Opacity",
           "term": "supp.data_access, oversight",
-          "definition": "Whether outsiders can see inside: data for researchers, audits, reports."
+          "definition": "How little outsiders can see inside: no data for researchers, no independent audits, no reports.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "no_data_access",
+              "no_audit",
+              "no_ad_repository",
+              "ranking_unexplained"
+            ],
+            "incentives": [],
+            "safeguards": []
+          }
         }
       ]
     }
@@ -1070,5 +1232,424 @@
     "partial": "Paywalled or truncated; part was read",
     "secondhand": "Known through other coverage of it",
     "unread": "Not read yet"
-  }
+  },
+  "features": [
+    {
+      "id": "no_stop",
+      "kind": "affordance",
+      "name": "No natural stopping point",
+      "definition": "The next item is always there: an endless feed, or a continuous broadcast.",
+      "evidence": [
+        "E301",
+        "E302",
+        "E299"
+      ]
+    },
+    {
+      "id": "short_feed",
+      "kind": "affordance",
+      "name": "Short-video feed",
+      "definition": "A swipeable feed of short videos, each a few minutes or less, on a main surface of the product.",
+      "evidence": [
+        "E306",
+        "E307",
+        "E308"
+      ]
+    },
+    {
+      "id": "pull_notifications",
+      "kind": "affordance",
+      "name": "Notifications that pull you back",
+      "definition": "Notifications that recommend content or prompt engagement, beyond alerts the user asked for.",
+      "evidence": [
+        "E310",
+        "E311",
+        "E312",
+        "E313"
+      ]
+    },
+    {
+      "id": "ad_time",
+      "kind": "incentive",
+      "name": "Revenue grows with time spent",
+      "definition": "Advertising priced by audience, views or impressions is at least half of revenue in the latest full year.",
+      "evidence": [
+        "E299",
+        "E297"
+      ]
+    },
+    {
+      "id": "feed_stops",
+      "kind": "safeguard",
+      "name": "A stopping point by default",
+      "definition": "For an adult with default settings, the endless feed pauses or ends.",
+      "evidence": [
+        "E302",
+        "E314"
+      ]
+    },
+    {
+      "id": "break_reminders",
+      "kind": "safeguard",
+      "name": "Break reminders by default",
+      "definition": "For an adult with default settings, the product reminds the user to take a break or stop.",
+      "evidence": [
+        "E315",
+        "E316",
+        "E314"
+      ]
+    },
+    {
+      "id": "autoplay",
+      "kind": "affordance",
+      "name": "Autoplay",
+      "definition": "The next item starts without the user choosing it.",
+      "evidence": [
+        "E303",
+        "E304",
+        "E305"
+      ]
+    },
+    {
+      "id": "ranked_next",
+      "kind": "affordance",
+      "name": "Machine-picked next item",
+      "definition": "A recommendation system picks what comes next, rather than the user or an editor.",
+      "evidence": [
+        "E305",
+        "E309",
+        "E380",
+        "E391"
+      ]
+    },
+    {
+      "id": "social_rewards",
+      "kind": "affordance",
+      "name": "Likes, counts and streaks",
+      "definition": "Public likes, counts, streaks or paid popularity signals that reward coming back.",
+      "evidence": [
+        "E343",
+        "E344",
+        "E345",
+        "E346",
+        "E409",
+        "E392"
+      ]
+    },
+    {
+      "id": "autoplay_off",
+      "kind": "safeguard",
+      "name": "Autoplay off by default",
+      "definition": "For an adult with default settings, the next item does not start on its own.",
+      "evidence": [
+        "E304"
+      ]
+    },
+    {
+      "id": "creator_pay",
+      "kind": "marker",
+      "name": "Creators paid by reach",
+      "definition": "The product pays the people who post according to their views, impressions or engagement.",
+      "evidence": [
+        "E70",
+        "E240"
+      ]
+    },
+    {
+      "id": "engagement_ranking",
+      "kind": "marker",
+      "name": "Ranked for engagement",
+      "definition": "The company says its feed or recommendations rank by predicted engagement, watch time or similar.",
+      "evidence": [
+        "E299",
+        "E372"
+      ]
+    },
+    {
+      "id": "targeted_ads",
+      "kind": "marker",
+      "name": "Ads targeted with personal data",
+      "definition": "Ads are targeted using personal data such as activity, interests or location.",
+      "evidence": [
+        "E299"
+      ]
+    },
+    {
+      "id": "controlling_owner",
+      "kind": "marker",
+      "name": "A controlling owner",
+      "definition": "One person, family or state holds controlling voting power.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "owner_directive",
+      "kind": "marker",
+      "name": "An owner directive on record",
+      "definition": "A documented instruction from the owner over content or ranking.",
+      "evidence": [
+        "E80",
+        "E92",
+        "E184"
+      ]
+    },
+    {
+      "id": "owner_politics",
+      "kind": "marker",
+      "name": "An owner in politics",
+      "definition": "The controlling owner holds or held public office, or funds political campaigns.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "independence_charter",
+      "kind": "safeguard",
+      "name": "An independence charter",
+      "definition": "A binding charter or trust that protects editorial independence from the owner.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "no_data_access",
+      "kind": "marker",
+      "name": "No adequate researcher access",
+      "definition": "Researchers lack adequate independent access to data: none is offered, or a regulator has found it inadequate.",
+      "evidence": [
+        "E53",
+        "E300"
+      ]
+    },
+    {
+      "id": "no_audit",
+      "kind": "marker",
+      "name": "No independent audit",
+      "definition": "No independent audit of the service is published. A legal duty only for the largest platforms in the EU; not applicable to others.",
+      "evidence": [
+        "E300"
+      ]
+    },
+    {
+      "id": "no_ad_repository",
+      "kind": "marker",
+      "name": "No public ad repository",
+      "definition": "No public, searchable record of the ads shown. A legal duty only for the largest platforms in the EU; not applicable to others.",
+      "evidence": [
+        "E300",
+        "E297"
+      ]
+    },
+    {
+      "id": "ranking_unexplained",
+      "kind": "marker",
+      "name": "Ranking not explained",
+      "definition": "The product does not explain how it ranks or personalises what it shows.",
+      "evidence": [
+        "E297",
+        "E300"
+      ]
+    },
+    {
+      "id": "ai_answers",
+      "kind": "affordance",
+      "name": "AI answers",
+      "definition": "The product shows answers written by an AI model on a main surface.",
+      "evidence": [
+        "E383",
+        "E384",
+        "E24",
+        "E75"
+      ]
+    },
+    {
+      "id": "view_counts",
+      "kind": "affordance",
+      "name": "Visible view counts or trending lists",
+      "definition": "Public view counts, or lists of what is trending, shown as signals of popularity.",
+      "evidence": [
+        "E381",
+        "E382"
+      ]
+    },
+    {
+      "id": "context_notes",
+      "kind": "safeguard",
+      "name": "Context notes or labels by default",
+      "definition": "Fact-check labels, context notes or corrections are shown on content by default.",
+      "evidence": [
+        "E386",
+        "E385",
+        "E387"
+      ]
+    },
+    {
+      "id": "ai_cites",
+      "kind": "safeguard",
+      "name": "AI answers cite their sources",
+      "definition": "The product's AI answers link to the sources they rest on.",
+      "evidence": [
+        "E383",
+        "E384"
+      ]
+    },
+    {
+      "id": "remix_replies",
+      "kind": "affordance",
+      "name": "Replies and quotes amplified",
+      "definition": "Replies, quotes, remixes or comments are published and spread as posts of their own.",
+      "evidence": [
+        "E380",
+        "E392"
+      ]
+    },
+    {
+      "id": "chrono_default",
+      "kind": "safeguard",
+      "name": "An unranked feed by default",
+      "definition": "For an adult with default settings, the main feed is chronological or ranked to bridge groups, not ranked for engagement.",
+      "evidence": [
+        "E391",
+        "E388",
+        "E390",
+        "E389"
+      ]
+    },
+    {
+      "id": "unlabelled_ai",
+      "kind": "affordance",
+      "name": "AI content allowed without a label",
+      "definition": "Realistic AI-generated content may be posted without a label: no general rule requires one.",
+      "evidence": [
+        "E393",
+        "E394",
+        "E35",
+        "E45"
+      ]
+    },
+    {
+      "id": "paid_badge",
+      "kind": "affordance",
+      "name": "Badges that can be bought",
+      "definition": "A verification badge comes with a paid subscription rather than a check of who the account is.",
+      "evidence": [
+        "E395",
+        "E369"
+      ]
+    },
+    {
+      "id": "unverified_scale",
+      "kind": "affordance",
+      "name": "Accounts at scale without proof",
+      "definition": "Accounts can be created at scale with no proof that a real, distinct person runs them.",
+      "evidence": [
+        "E396",
+        "E43",
+        "E397"
+      ]
+    },
+    {
+      "id": "ai_labels",
+      "kind": "safeguard",
+      "name": "AI content labelled automatically",
+      "definition": "The product itself labels AI-generated content, for example from embedded content credentials.",
+      "evidence": [
+        "E398",
+        "E399"
+      ]
+    },
+    {
+      "id": "mass_forwarding",
+      "kind": "affordance",
+      "name": "Mass forwarding and large groups",
+      "definition": "Messages can be forwarded without limit, or groups hold hundreds of people or more.",
+      "evidence": [
+        "E402",
+        "E400"
+      ]
+    },
+    {
+      "id": "live_streaming",
+      "kind": "affordance",
+      "name": "Live streaming by users",
+      "definition": "Users can broadcast live video to the public.",
+      "evidence": [
+        "E403",
+        "E404"
+      ]
+    },
+    {
+      "id": "group_tools",
+      "kind": "affordance",
+      "name": "Tools to organise groups",
+      "definition": "Communities, groups or events that let users gather and organise.",
+      "evidence": [
+        "E406",
+        "E405"
+      ]
+    },
+    {
+      "id": "forwarding_limits",
+      "kind": "safeguard",
+      "name": "Forwarding limits",
+      "definition": "The product limits how far a message can be forwarded or how large a group can be.",
+      "evidence": [
+        "E400",
+        "E401"
+      ]
+    },
+    {
+      "id": "crisis_protocol",
+      "kind": "safeguard",
+      "name": "A crisis protocol",
+      "definition": "A published protocol for acting quickly in a crisis, such as an attack streamed live.",
+      "evidence": [
+        "E407",
+        "E403"
+      ]
+    },
+    {
+      "id": "appearance_filters",
+      "kind": "affordance",
+      "name": "Appearance filters",
+      "definition": "Effects that change how a face or body looks.",
+      "evidence": [
+        "E408"
+      ]
+    },
+    {
+      "id": "harmful_recs_minors",
+      "kind": "affordance",
+      "name": "Harmful content recommended to minors",
+      "definition": "Tests or official findings show the product recommending self-harm, eating-disorder or similar content to young users.",
+      "evidence": [
+        "E410",
+        "E169",
+        "E411",
+        "E412"
+      ]
+    },
+    {
+      "id": "teen_defaults",
+      "kind": "safeguard",
+      "name": "Protective defaults for teens",
+      "definition": "Accounts of minors start with protective settings: private, limited messaging, content limits, night-time quiet.",
+      "evidence": [
+        "E410",
+        "E416"
+      ]
+    },
+    {
+      "id": "sensitive_controls",
+      "kind": "safeguard",
+      "name": "Sensitive-content filter by default",
+      "definition": "For an adult with default settings, a filter on sensitive content is on.",
+      "evidence": [
+        "E410",
+        "E416"
+      ]
+    }
+  ],
+  "feature_rule": "Each feature is present, absent, not applicable or not documented, with evidence. Only documented features count. Effects lines: level = round(4 × affordances present ÷ documented), plus 1 if the incentive is present, minus 1 if a safeguard is on by default. Incentives and Oversight lines: level = round(5 × markers present ÷ documented), minus 1 if a safeguard is present. Levels run from 0 to 5. With fewer than two documented affordances or markers a line is not rated; a rating is provisional while any applicable feature is not documented."
 }

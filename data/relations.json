@@ -65,6 +65,7 @@
     { "source": "fighting-for-michigan", "target": "politiclip", "kind": "pays", "evidence": ["E253"] },
     { "source": "politiclip", "target": "politiclip-creators", "kind": "pays", "evidence": ["E251"] },
     { "source": "naebc", "target": "naebc-writers", "kind": "pays", "evidence": ["E265"] },
-    { "source": "peacedata", "target": "peacedata-writers", "kind": "pays", "evidence": ["E272"] }
+    { "source": "peacedata", "target": "peacedata-writers", "kind": "pays", "evidence": ["E272"] },
+    { "source": "ground-news", "target": "ad-fontes-media", "kind": "pays", "evidence": ["E292"], "note": "According to Ad Fontes; Ground News does not disclose its arrangements." }
   ]
 }

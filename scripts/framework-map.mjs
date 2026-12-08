@@ -309,7 +309,7 @@ F.extended.map((x) => '<tr><td><b>' + esc(x.name) + '</b><br><span class="mono" 
 '<div class="card"><h3>Effect targets</h3>' + chips(F.effect_targets) + '<h3>Kept in the source details, not drawn</h3><ul class="plain">' + F.source_details.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul></div>' +
 '</div></section>' +
 
-'<section><h2>The Influence Facts sheet</h2><p class="lede">What a visitor sees on tapping an app. Each line is computed from evidence, not scored by hand; the method is still open.</p><div class="cards">' +
+'<section><h2>The Factsheet</h2><p class="lede">What a visitor sees on tapping an app. Each line is computed from evidence, not scored by hand; the method is still open.</p><div class="cards">' +
 F.facts_sheet.map((p) => '<div class="card"><h3>' + esc(p.part) + '</h3><dl>' + p.lines.map((l) => '<dt>' + esc(l.name) + '</dt><dd>' + esc(l.term) + '</dd>').join('') + '</dl></div>').join('') + '</div></section>' +
 
 '<section><h2>Narratives</h2><p class="lede">Storylines in circulation that link paths sharing no contract. Each is recorded only when a source names it, and worded as a claim, not judged true or false.</p>' +
