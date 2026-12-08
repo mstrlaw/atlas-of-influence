@@ -824,7 +824,8 @@
         "Design features",
         "TikTok: addictive design",
         "Meta: addictive design",
-        "TikTok: US state lawsuits"
+        "TikTok: US state lawsuits",
+        "Molly Russell"
       ]
     },
     {
@@ -1066,31 +1067,93 @@
           "id": "reality",
           "name": "Reality warping",
           "term": "perception",
-          "definition": "What you come to believe is true, common or important, including what is hidden from you."
+          "definition": "What you come to believe is true, common or important, including what is hidden from you.",
+          "rating": {
+            "affordances": [
+              "ranked_next",
+              "ai_answers",
+              "view_counts"
+            ],
+            "incentives": [
+              "creator_pay"
+            ],
+            "safeguards": [
+              "context_notes",
+              "ai_cites"
+            ]
+          }
         },
         {
           "id": "division",
           "name": "Division",
           "term": "polarization",
-          "definition": "Narrowed exposure to other views; people pushed apart."
+          "definition": "Narrowed exposure to other views; people pushed apart.",
+          "rating": {
+            "affordances": [
+              "ranked_next",
+              "social_rewards",
+              "remix_replies"
+            ],
+            "incentives": [
+              "creator_pay"
+            ],
+            "safeguards": [
+              "chrono_default"
+            ]
+          }
         },
         {
           "id": "trust",
           "name": "Trust",
           "term": "trust",
-          "definition": "Losing the ability to tell what or who is real."
+          "definition": "Losing the ability to tell what or who is real.",
+          "rating": {
+            "affordances": [
+              "unlabelled_ai",
+              "paid_badge",
+              "unverified_scale"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "ai_labels"
+            ]
+          }
         },
         {
           "id": "offline",
           "name": "Offline consequences",
           "term": "behaviour",
-          "definition": "Influence that spills into the physical world: rallies, harassment, votes."
+          "definition": "Influence that spills into the physical world: rallies, harassment, votes.",
+          "rating": {
+            "affordances": [
+              "mass_forwarding",
+              "live_streaming",
+              "group_tools"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "forwarding_limits",
+              "crisis_protocol"
+            ]
+          }
         },
         {
           "id": "wellbeing",
           "name": "Wellbeing",
           "term": "wellbeing",
-          "definition": "Harm to mental health, body image and safety, especially for young users."
+          "definition": "Harm to mental health, body image and safety, especially for young users.",
+          "rating": {
+            "affordances": [
+              "appearance_filters",
+              "social_rewards",
+              "harmful_recs_minors"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "teen_defaults",
+              "sensitive_controls"
+            ]
+          }
         }
       ]
     },
@@ -1254,7 +1317,9 @@
       "definition": "A recommendation system picks what comes next, rather than the user or an editor.",
       "evidence": [
         "E305",
-        "E309"
+        "E309",
+        "E380",
+        "E391"
       ]
     },
     {
@@ -1266,7 +1331,9 @@
         "E343",
         "E344",
         "E345",
-        "E346"
+        "E346",
+        "E409",
+        "E392"
       ]
     },
     {
@@ -1382,6 +1449,205 @@
       "evidence": [
         "E297",
         "E300"
+      ]
+    },
+    {
+      "id": "ai_answers",
+      "kind": "affordance",
+      "name": "AI answers",
+      "definition": "The product shows answers written by an AI model on a main surface.",
+      "evidence": [
+        "E383",
+        "E384",
+        "E24",
+        "E75"
+      ]
+    },
+    {
+      "id": "view_counts",
+      "kind": "affordance",
+      "name": "Visible view counts or trending lists",
+      "definition": "Public view counts, or lists of what is trending, shown as signals of popularity.",
+      "evidence": [
+        "E381",
+        "E382"
+      ]
+    },
+    {
+      "id": "context_notes",
+      "kind": "safeguard",
+      "name": "Context notes or labels by default",
+      "definition": "Fact-check labels, context notes or corrections are shown on content by default.",
+      "evidence": [
+        "E386",
+        "E385",
+        "E387"
+      ]
+    },
+    {
+      "id": "ai_cites",
+      "kind": "safeguard",
+      "name": "AI answers cite their sources",
+      "definition": "The product's AI answers link to the sources they rest on.",
+      "evidence": [
+        "E383",
+        "E384"
+      ]
+    },
+    {
+      "id": "remix_replies",
+      "kind": "affordance",
+      "name": "Replies and quotes amplified",
+      "definition": "Replies, quotes, remixes or comments are published and spread as posts of their own.",
+      "evidence": [
+        "E380",
+        "E392"
+      ]
+    },
+    {
+      "id": "chrono_default",
+      "kind": "safeguard",
+      "name": "An unranked feed by default",
+      "definition": "For an adult with default settings, the main feed is chronological or ranked to bridge groups, not ranked for engagement.",
+      "evidence": [
+        "E391",
+        "E388",
+        "E390",
+        "E389"
+      ]
+    },
+    {
+      "id": "unlabelled_ai",
+      "kind": "affordance",
+      "name": "AI content allowed without a label",
+      "definition": "Realistic AI-generated content may be posted without a label: no general rule requires one.",
+      "evidence": [
+        "E393",
+        "E394",
+        "E35",
+        "E45"
+      ]
+    },
+    {
+      "id": "paid_badge",
+      "kind": "affordance",
+      "name": "Badges that can be bought",
+      "definition": "A verification badge comes with a paid subscription rather than a check of who the account is.",
+      "evidence": [
+        "E395",
+        "E369"
+      ]
+    },
+    {
+      "id": "unverified_scale",
+      "kind": "affordance",
+      "name": "Accounts at scale without proof",
+      "definition": "Accounts can be created at scale with no proof that a real, distinct person runs them.",
+      "evidence": [
+        "E396",
+        "E43",
+        "E397"
+      ]
+    },
+    {
+      "id": "ai_labels",
+      "kind": "safeguard",
+      "name": "AI content labelled automatically",
+      "definition": "The product itself labels AI-generated content, for example from embedded content credentials.",
+      "evidence": [
+        "E398",
+        "E399"
+      ]
+    },
+    {
+      "id": "mass_forwarding",
+      "kind": "affordance",
+      "name": "Mass forwarding and large groups",
+      "definition": "Messages can be forwarded without limit, or groups hold hundreds of people or more.",
+      "evidence": [
+        "E402",
+        "E400"
+      ]
+    },
+    {
+      "id": "live_streaming",
+      "kind": "affordance",
+      "name": "Live streaming by users",
+      "definition": "Users can broadcast live video to the public.",
+      "evidence": [
+        "E403",
+        "E404"
+      ]
+    },
+    {
+      "id": "group_tools",
+      "kind": "affordance",
+      "name": "Tools to organise groups",
+      "definition": "Communities, groups or events that let users gather and organise.",
+      "evidence": [
+        "E406",
+        "E405"
+      ]
+    },
+    {
+      "id": "forwarding_limits",
+      "kind": "safeguard",
+      "name": "Forwarding limits",
+      "definition": "The product limits how far a message can be forwarded or how large a group can be.",
+      "evidence": [
+        "E400",
+        "E401"
+      ]
+    },
+    {
+      "id": "crisis_protocol",
+      "kind": "safeguard",
+      "name": "A crisis protocol",
+      "definition": "A published protocol for acting quickly in a crisis, such as an attack streamed live.",
+      "evidence": [
+        "E407",
+        "E403"
+      ]
+    },
+    {
+      "id": "appearance_filters",
+      "kind": "affordance",
+      "name": "Appearance filters",
+      "definition": "Effects that change how a face or body looks.",
+      "evidence": [
+        "E408"
+      ]
+    },
+    {
+      "id": "harmful_recs_minors",
+      "kind": "affordance",
+      "name": "Harmful content recommended to minors",
+      "definition": "Tests or official findings show the product recommending self-harm, eating-disorder or similar content to young users.",
+      "evidence": [
+        "E410",
+        "E169",
+        "E411",
+        "E412"
+      ]
+    },
+    {
+      "id": "teen_defaults",
+      "kind": "safeguard",
+      "name": "Protective defaults for teens",
+      "definition": "Accounts of minors start with protective settings: private, limited messaging, content limits, night-time quiet.",
+      "evidence": [
+        "E410",
+        "E416"
+      ]
+    },
+    {
+      "id": "sensitive_controls",
+      "kind": "safeguard",
+      "name": "Sensitive-content filter by default",
+      "definition": "For an adult with default settings, a filter on sensitive content is on.",
+      "evidence": [
+        "E410",
+        "E416"
       ]
     }
   ],

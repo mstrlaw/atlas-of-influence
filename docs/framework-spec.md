@@ -262,7 +262,7 @@ Each line rates **how likely its effect or incentive is on that product, for any
 - **Confidence beside the rating.** Whether the effect has been observed on the product, and at what grade, is shown separately from the level (for example, solid bars where it is observed and documented, hatched where it is inferred from design alone). Cases feed this, and they test the rule: a product rated low that keeps appearing in documented cases shows the rule is wrong.
 - **More bars, more concern, on every line.** The Oversight line is therefore Opacity (renamed from Transparency, 8 Dec 2026): its bars measure how little outsiders can see.
 
-Lines move to this method one at a time, starting with Attention (proposal 45). Until a line has moved, its bars still count the cases the atlas holds.
+Lines moved to this method one at a time, starting with Attention (proposal 45); since 8 Dec 2026 every line is rated this way, and no bar counts cases any more.
 
 #### Features and the rule (decided 8 Dec 2026)
 
@@ -292,8 +292,29 @@ One feature list serves every product (`features` in `../data/framework.json`); 
 | No independent audit | marker | None published; a DSA duty only for the largest platforms, otherwise not applicable | E300 |
 | No public ad repository | marker | None published; a DSA duty only for the largest platforms, otherwise not applicable | E300 |
 | Ranking not explained | marker | The product does not explain how it ranks or personalises | E297, E300 |
+| AI answers | affordance | AI-written answers on a main surface | E383, E384, E24, E75 |
+| Visible view counts or trending lists | affordance | Popularity signals shown to users | E381, E382 |
+| Context notes or labels by default | safeguard | Fact-check labels, notes or corrections shown by default | E386; balance E385, E387 |
+| AI answers cite their sources | safeguard | AI answers link to their sources | E383, E384 |
+| Replies and quotes amplified | affordance | Replies, quotes, remixes or comments spread as posts | E380, E392 |
+| An unranked feed by default | safeguard | The default feed is chronological or bridging, not engagement-ranked | E391; contrary E388–E390 |
+| AI content allowed without a label | affordance | No general rule requires labels on realistic AI content | E393, E394, E35, E45 |
+| Badges that can be bought | affordance | Verification comes with a paid subscription | E395, E369 |
+| Accounts at scale without proof | affordance | Accounts created at scale with no proof of a real person | E396, E43; contrary E397 |
+| AI content labelled automatically | safeguard | The product labels AI content itself | E398; balance E399 |
+| Mass forwarding and large groups | affordance | Unlimited forwarding, or groups of hundreds or more | E402, E400 |
+| Live streaming by users | affordance | Users can broadcast live to the public | E403, E404 |
+| Tools to organise groups | affordance | Communities, groups or events | E406; contested E405 |
+| Forwarding limits | safeguard | Limits on forwarding or group size | E400, E401 |
+| A crisis protocol | safeguard | A published protocol for acting fast in a crisis | E407, E403 |
+| Appearance filters | affordance | Effects that change how a face or body looks | E408 |
+| Harmful content recommended to minors | affordance | Tests or findings show it recommending self-harm or similar content to young users | E410, E169, E411, E412 |
+| Protective defaults for teens | safeguard | Minors' accounts start with protective settings | E410; balance E416 |
+| Sensitive-content filter by default | safeguard | A sensitive-content filter is on for adults by default | E410, E416 |
 
-Attention uses the first three as affordances, the incentive, and both safeguards. Compulsive use (wave 1 of proposal 46) uses autoplay, a machine-picked next item and no natural stopping point, with the same incentive and the autoplay and break safeguards. Money, Owner influence and Opacity are rated by markers (see the rule). Likes, counts and streaks belong to Wellbeing (decided 8 Dec 2026): the evidence that they drive *compulsive* use is weak (E343–E347), and they bear on social comparison. Autoplay and a machine-picked next item are evidenced for time spent and loss of control (E303–E305, E309, E299), not for attention, so they wait for the Compulsive use line.
+Attention uses the first three as affordances, the incentive, and both safeguards. Compulsive use (wave 1 of proposal 46) uses autoplay, a machine-picked next item and no natural stopping point, with the same incentive and the autoplay and break safeguards. Money, Owner influence and Opacity are rated by markers (see the rule). Likes, counts and streaks belong to Wellbeing (decided 8 Dec 2026): the evidence that they drive *compulsive* use is weak (E343–E347), and they bear on social comparison (E409, E392).
+
+Wave 2 of proposal 46 (8 Dec 2026) rates the other Effects lines. Reality warping: a machine-picked feed, AI answers and visible counts, with creators paid by reach as its incentive, and context notes and cited AI answers as safeguards. Division: a machine-picked feed, likes and counts, and amplified replies, with the same incentive and an unranked default feed as safeguard; the strongest evidence here conflicts (E388–E391), and the line's text should say so. Trust: unlabelled AI content, buyable badges and accounts at scale, with automatic AI labels as safeguard; verification of notable accounts was dropped as a safeguard because no research on it was found. Offline consequences: mass forwarding, live streaming and group tools, with forwarding limits and crisis protocols as safeguards. Wellbeing: appearance filters, likes and counts, and harmful content recommended to minors, with teen defaults and a sensitive-content filter as safeguards; teen defaults are the one place a minors' setting counts as a safeguard, as the accepted rubric lists it. Autoplay and a machine-picked next item are evidenced for time spent and loss of control (E303–E305, E309, E299), not for attention, so they wait for the Compulsive use line.
 
 **Rule for Incentives and Oversight lines.** Level = round(5 × markers present ÷ documented), minus 1 if a safeguard is present, kept between 0 and 5; a line with fewer than two documented markers is not rated. A case that names the line as a driver counts as seeing it on the app.
 

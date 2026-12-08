@@ -72,7 +72,7 @@ for (const line of framework.facts_sheet.flatMap((p) => p.lines)) {
   if (line.rating.mode && !['effect', 'markers'].includes(line.rating.mode)) err(`sheet line ${line.id}: unknown rating mode "${line.rating.mode}"`);
   // A 'markers' line lists markers where an 'effect' line lists affordances; a feature may serve either.
   const first = line.rating.mode === 'markers' ? ['marker', 'affordance', 'incentive'] : ['affordance'];
-  for (const [group, kinds] of [['affordances', first], ['incentives', ['incentive']], ['safeguards', ['safeguard']]])
+  for (const [group, kinds] of [['affordances', first], ['incentives', ['incentive', 'marker']], ['safeguards', ['safeguard']]])
     for (const id of line.rating[group] ?? []) {
       const f = (framework.features ?? []).find((x) => x.id === id);
       if (!f) err(`sheet line ${line.id}: unknown feature "${id}"`);
