@@ -23,7 +23,7 @@
       <p class="hint">tap an app</p>
     </section>
 
-    <section id="app" aria-label="Influence facts" hidden>
+    <section id="app" aria-label="Factsheet" hidden>
       <header class="app-head">
         <button class="nav" data-act="prev" aria-label="Previous app">‹</button>
         <h1 id="app-name">App</h1>
@@ -32,6 +32,12 @@
       <div class="sheet-scroll" id="sheet"></div>
       <div class="app-foot">
         <button class="btn-explore" data-act="explore">Explore what's behind <span aria-hidden="true">↗</span></button>
+      </div>
+      <!-- Bottom drawer: what a feature rating rests on. -->
+      <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+      <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+        <div class="drawer-head"><h2 id="drawer-title"></h2><button class="drawer-close" id="drawer-close" aria-label="Close">×</button></div>
+        <div class="drawer-body" id="drawer-body"></div>
       </div>
     </section>
 

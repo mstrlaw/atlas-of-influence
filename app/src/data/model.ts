@@ -9,8 +9,8 @@ import casesJson from '../../../data/cases.json';
 import narrativesJson from '../../../data/narratives.json';
 import evidenceJson from '../../../data/evidence.json';
 import type {
-  Actor, ActorGroup, AppContext, Band, Case, EvidenceRow, Graph, GraphLink, GraphNode, Layer, Mechanism, Narrative,
-  Relation, SheetPart, Step, TrailStep, Via,
+  Actor, ActorGroup, AppContext, Band, Case, EvidenceRow, Feature, FeatureFact, Graph, GraphLink, GraphNode, Layer, Mechanism, Narrative,
+  Relation, SheetLine, SheetPart, Step, TrailStep, Via,
 } from './types';
 
 const framework = frameworkJson as unknown as {
@@ -19,6 +19,8 @@ const framework = frameworkJson as unknown as {
   extended: { id: string; name: string }[];
   actor_groups: ActorGroup[];
   facts_sheet: SheetPart[];
+  features: Feature[];
+  feature_rule: string;
   grade_meanings: Record<string, string>;
   read_meanings: Record<string, string>;
 };
@@ -363,7 +365,48 @@ export function responsesOf(ids: string[]) {
 
 export const caseEvidence = (c: Case) => [...new Set([...c.steps.flatMap((s) => s.evidence), ...c.effects.flatMap((e) => e.evidence)])];
 
-// ---------- Influence Facts ----------
+// ---------- The Factsheet ----------
+
+// Lines that carry a `rating` are rated from the product's design features and incentives (spec: "How a
+// line is rated"); the other lines still count the cases the atlas holds.
+
+export const featureRule = framework.feature_rule;
+const featureById = new Map(framework.features.map((f) => [f.id, f]));
+
+export interface LineRating {
+  /** 0–5, or null when too few of the line's design features are documented to rate it. */
+  level: number | null;
+  /** Some applicable feature is not documented yet. */
+  provisional: boolean;
+  /** The effect has been seen on this app in a case resting on documented or reported evidence. */
+  observed: boolean;
+  facts: { feature: Feature; fact: FeatureFact }[];
+}
+
+const SOLID = new Set(['documented', 'reported']);
+
+/** How likely the line's effect is on this app, computed by the published rule. Null for a line that is not rated. */
+export function ratingFor(appId: string, line: SheetLine): LineRating | null {
+  const rule = line.rating;
+  if (!rule) return null;
+  const own = actorById.get(appId)?.app?.features ?? {};
+  const facts = (ids: string[]) => ids.map((id) => ({ feature: featureById.get(id)!, fact: own[id] ?? { status: 'unknown' as const, evidence: [] } }));
+  const aff = facts(rule.affordances), inc = facts(rule.incentives), safe = facts(rule.safeguards);
+  const documented = aff.filter((x) => x.fact.status === 'present' || x.fact.status === 'absent');
+  const present = documented.filter((x) => x.fact.status === 'present').length;
+  const has = (xs: typeof aff) => xs.some((x) => x.fact.status === 'present');
+  const raw = rule.mode === 'markers'
+    ? Math.round((5 * present) / Math.max(1, documented.length)) - (has(safe) ? 1 : 0)
+    : Math.round((4 * present) / Math.max(1, documented.length)) + (has(inc) ? 1 : 0) - (has(safe) ? 1 : 0);
+  const level = documented.length < 2 ? null : Math.max(0, Math.min(5, raw));
+  const all = [...aff, ...inc, ...safe];
+  // Seen on this app: an effect on this line (Effects part) or this line named as a driver (Incentives,
+  // Oversight), in a case on this app resting on documented or reported evidence.
+  const solid = (ids: string[]) => ids.some((id) => SOLID.has(rowById.get(id)?.confidence ?? ''));
+  const observed = casesFor(appId).some((c) =>
+    c.effects.some((e) => e.line === line.id && solid(e.evidence)) || (c.drivers.includes(line.id) && solid(caseEvidence(c))));
+  return { level, provisional: all.some((x) => x.fact.status === 'unknown'), observed, facts: all };
+}
 
 export interface SheetEntry { cases: Case[]; sources: number; owners: string[] }
 

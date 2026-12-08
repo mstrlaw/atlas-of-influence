@@ -25,6 +25,13 @@ Status of every item is **proposed** unless listed under Decisions below. The us
 - **15–21 (attributes of a case step): decided 14 Nov 2026.** Accepted: 15 (intent value "commercial"), 17 in a different form (intent value "not established"), 18 (`attribution` on a case: by whom and by what method), 19 (optional `cost` on a step). Rejected: 16 (covered by "undisclosed" and `fund.disclosure_gap`), 20 (automation and scale go in the case text), 21 (no severity rating; quote a source's rating where one exists). None of these is drawn in 3D.
 - **25–29 (effects): decided 14 Nov 2026.** Accepted: 25 as neutrality rule 7 (effect over capability), 27 in part (one new effect target, `behaviour`; persistence and norm shift go in the case text), 29 (optional `metric` on an effect). Kept: 26 (proximate vs ultimate, already in the model). Rejected: 28 (polarization stays one target; issue vs affective is said in the text).
 - **30 (Influence Facts taxonomy): decided 14 Nov 2026.** Ten lines in two parts. What it does to you: Attention, Compulsive use, Reality warping, Division, Trust, Offline consequences, Wellbeing (added the same day, after new evidence). What drives it: Money, Owner influence, Transparency.
+- **Factsheet wording: decided 8 Dec 2026.** The phone's sheet is titled "Factsheet". Its parts are renamed and split into three: Effects (formerly "What it does to you"), Incentives (Money, Owner influence) and Oversight (Transparency), because transparency is not an incentive. The sheet no longer writes out case counts or "Not yet examined": the bars carry the count, and a tapped line with no case says the atlas holds none yet.
+- **46 (rubrics for the other nine lines): accepted 8 Dec 2026.** The draft is accepted as written. Incentives and Oversight lines are rated by markers only. Compulsive use takes "revenue grows with time spent" as its incentive; Reality warping and Division take "creators paid by engagement". Opacity (assumed reading, to confirm): markers that are legal duties only of the largest platforms under the DSA (independent audit, ad repository) are not applicable to products outside those duties; researcher data access and an explanation of ranking apply to every product. Work in two waves: first Compulsive use, Money, Owner influence and Opacity; then Reality warping, Division, Trust, Offline consequences and Wellbeing.
+- **46, wave 1 rulings, 8 Dec 2026.** Likes, counts and streaks move from Compulsive use to Wellbeing. Where a line or feature cannot be rated or documented easily, the Factsheet shows "N/A"; the gaps are kept for a future research session (listed under 46), never shown in the interface. This settles the Opacity question for products outside the DSA: N/A for now.
+- **46, wave 1 encoded, 8 Dec 2026.** Compulsive use, Money, Owner influence and Opacity are rated for the five pilot apps, with evidence E343–E379. The research does not show that likes and streaks cause compulsive use (E343–E347); ruled the same day to move them to Wellbeing.
+- **45 (Attention rubric): accepted 8 Dec 2026, after the research.** Attention keeps three affordances (no natural stopping point, short-video feed, notifications that pull you back); autoplay and a machine-picked next item move to Compulsive use, where their evidence lies. Short units become a feed of short videos of a few minutes or less; interruptions become notifications meant to bring the user back, since phones now ask before any app may notify. A feature that is not documented is left out of the calculation, not counted as absent. Adult defaults are scored; teen-only safeguards are said in the text. The incentive counts when advertising priced by audience is at least half of revenue in the latest full year. Local news is scored as one category from the largest station groups. Encoded for TikTok, YouTube, X, the New York Times and Local news, with evidence E301–E342.
+- **45 (Attention rubric), first rulings, 8 Dec 2026.** Research for the features is to be searched for and supplied. A product's features are evidenced by its own or third-party documentation and regulators' findings, not by the Atlas's own inspection. A feature present on a main surface of a product counts (YouTube Shorts). Effects about public salience move from Attention to Reality warping (E219, E229, E273). The Oversight line is renamed Opacity. Pilot apps: TikTok, YouTube, X, the New York Times and Local news. The rubric's features and rule await review against the evidence found.
+- **31 and 25 (Factsheet scoring): decided 8 Dec 2026.** The bars rate how likely an effect or incentive is on a product, for any user (intensity varies by kind of user and is said in the text), not how many cases the Atlas holds. The level is computed by a published rule from recorded affordances, incentives and safeguards. One feature list serves every product; features that cannot exist on a product are not applicable and left out (infinite scroll on a local TV station). Confidence (observed or inferred, and at what grade) is shown beside the rating. On the Oversight line more bars mean less transparency, so that more bars mean more concern everywhere. Neutrality rule 7 reworded: effect over capability holds for cases; the Factsheet rates capability and shows observed effect beside it. Pilot on the Attention line: proposal 45.
 - **31 (score derivation): direction decided 14 Nov 2026, method open.** Indicators are dynamic, computed from evidence, never hand-scored. Open: how to compute them without measuring the Atlas's own coverage. The user accepts Meta's heavy weight for now and wants more platforms covered later for balance.
 - **Accepted 14 Nov 2026, from new evidence:** `ext.paid_street_action` and `ext.sabotage_as_message` added to Extended forms of influence (E121–E124); full-spectrum propaganda (DiResta & Goldstein) added to the frameworks, with one mechanism, `prod.deceptive_sourcing` (E132).
 - **36 (geography and language): accepted 14 Nov 2026.** Optional `countries` and `languages` on a case; not drawn. A "by country" way into the atlas is a Phase 2 option.
@@ -61,13 +68,13 @@ The framework map reads this table. Details of each ruling are under Decisions.
 | 22 | accepted | |
 | 23 | accepted | for now; method to be strengthened |
 | 24 | accepted | |
-| 25 | accepted | neutrality rule 7 |
+| 25 | accepted | neutrality rule 7; reworded 8 Dec 2026 for the Factsheet |
 | 26 | accepted | already in the model |
 | 27 | accepted | in part: `behaviour` target |
 | 28 | rejected | |
 | 29 | accepted | |
 | 30 | accepted | ten-line Influence Facts sheet |
-| 31 | open | direction set; method to be defined |
+| 31 | accepted | rated from features by a computed rule (8 Dec 2026); pilot in 45 |
 | 32 | accepted | mainstream means institution |
 | 33 | accepted | scope decided |
 | 34 | parked | case granularity |
@@ -81,6 +88,8 @@ The framework map reads this table. Details of each ruling are under Decisions.
 | 42 | rejected | |
 | 43 | accepted | neutrality rule 8 |
 | 44 | accepted | `plat.monetisation` |
+| 45 | accepted | Attention rated from features; pilot on five apps |
+| 46 | accepted | rubrics for the other nine lines; wave 1 encoded, wave 2 to do |
 - **Phase 2 started, 14 Nov 2026** (user: "improve on the 3d visualization based on all that we've discussed"). On the `feat/atlas-explore` branch the atlas is drawn from the model. Encoding choices made without the user and awaiting review: 24 cases chosen and worded from the evidence log; one record per case; `check: true` for countervailing steps; regulators grouped under "Checks and oversight" in the scene; four apps added to the phone (WhatsApp, Web, CBS News, Local news) so every case has a venue.
 
 Recommended order: 8, 1, 14, 9–10, 22–24 first (they settle the data model's shape); then 34–35 (granularity, time); the rest after.
@@ -163,3 +172,50 @@ New items:
 42. **Independent measurement as a record type.** Researchers' data that confirms or contradicts an actor's account (E92, E94) is neither the claim nor the response; it should attach to a step with its own grade.
 43. **A fact and the source that supports it must match.** Several rows carried figures that their linked page does not contain (E62, E66, E67, E77, E78, E83). Each fact should point at the exact source read; argues for a Source record and many-to-many links (with 22–23).
 44. **Platform monetisation as a mechanism (L1→L5).** Revenue sharing with no demonetisation rule pays for divisive content regardless of who posts it (E70); distinct from ranking.
+
+## Factsheet scoring (8 Dec 2026)
+
+45. **Attention rubric (pilot for rated lines).** Draft for review; nothing is encoded yet. The line keeps its definition: design that fragments focus.
+
+    *Affordances*, each recorded per product as present, absent or not applicable:
+    - a. **No natural stopping point**: the next item is always there (an endless feed; continuous broadcast counts).
+    - b. **Autoplay**: the next item starts without the user choosing it.
+    - c. **Short units**: the main format is items of about a minute or less.
+    - d. **Machine-picked next item**: a ranking system chooses what comes next for engagement, rather than the user or an editor.
+    - e. **Interruptions by default**: notifications or alerts that pull the user back are on unless turned off.
+
+    Variable rewards (likes, streaks, pull to refresh) belong to Compulsive use, not here.
+
+    *Incentive*: f. **Revenue grows with time spent** (advertising sold per view or impression, or pay per minute watched).
+
+    *Safeguards*, counted only when on by default: g. autoplay or the endless feed is off; h. break or time-limit reminders are on.
+
+    *Rule*: level = round(4 × affordances present ÷ affordances applicable), plus 1 if f, minus 1 if g or h; kept between 0 and 5 (the five bars). With fewer than two applicable affordances the rating is marked thin.
+
+    *Evidence still needed*: research linking each of a–e (and g, h) to fragmented attention; the log holds evidence on compulsive use and litigation (E56, E152, E170), not on these features. Per product: its own or third-party documentation, or regulators' findings, for each feature.
+
+    *Ruled 8 Dec 2026* (see Decisions): a feature on a main surface counts; features are evidenced by platform or third-party documentation and regulators' findings; salience effects move to Reality warping; the Oversight line becomes Opacity. Pilot apps: TikTok, YouTube, X, New York Times, Local news.
+
+46. **Rubrics for the other nine lines.** Draft for review; nothing is encoded. Same method as Attention (45): one shared feature list, present / absent / not applicable / not documented per product, adult defaults, a published rule. Features already defined are reused (no natural stopping point, break reminders, revenue grows with time spent). "To source" marks research still to find.
+
+    *Effects* (affordances, incentive, safeguards; rule as for Attention):
+    - **Compulsive use.** Autoplay (E303–E305); machine-picked next item (E305, E309); variable social rewards: likes, streaks, counts (to source); no natural stopping point (E301, E299). Incentive: revenue grows with time spent. Safeguards: autoplay off by default (E304); break or time-limit reminders by default (E315, E316).
+    - **Reality warping.** A feed ranked for engagement rather than accuracy (E69, E71); AI answers given without sources (E24, E75); view and trending counts shown as social proof (to source). Incentive: creators paid by engagement (E70, E240). Safeguards: context notes or fact-check labels by default (to source); AI answers that cite their sources (to source).
+    - **Division.** A feed ranked for engagement (E69, E71; contrary evidence to source, e.g. the 2020 US election studies); public reaction counts that reward out-group hostility (to source); amplification of replies and quotes (to source). Incentive: creators paid by engagement. Safeguard: ranking that rewards agreement across groups, or a chronological feed by default (to source).
+    - **Trust.** Synthetic media allowed without a label (E35, E45, E55); verification badges that can be bought (to source); accounts at scale with no proof of authenticity (E43). Safeguards: labels on AI-generated content by default (to source); verification of notable accounts (to source).
+    - **Offline consequences.** Unlimited forwarding and very large groups (to source); live streaming (to source); tools to organise events (E133). Safeguards: forwarding limits (to source); crisis protocols (to source).
+    - **Wellbeing.** Appearance filters (to source); public like and follower counts (to source); harmful content recommended to young users (E169, E171). Safeguards: protective defaults for teen accounts (E322, E325, E323); sensitive-content controls on by default (to source). Intensity for young users is said in the text (ruling under 45).
+
+    *Incentives and Oversight* (markers only, no incentive or safeguard adjustment; level = round(5 × present ÷ documented)):
+    - **Money.** Revenue grows with time spent; creators paid by engagement (E70); engagement stated as a ranking objective (to source: platform documentation); ads targeted with personal data (to source).
+    - **Owner influence.** One person, family or state holds controlling voting power (filings to source); a documented owner directive over content or ranking (E80, E92, E184); the owner holds or seeks political office or funds campaigns (to source). Safeguard: an independent editorial or governance charter (to source).
+    - **Opacity.** No independent data access for researchers (E53, `supp.data_access`); no published independent audit (DSA Art. 37); no public ad repository (DSA Art. 39); ranking not explained (E328 shows the opposite for X's published code).
+
+    *Questions*: whether to rate the Incentives and Oversight lines by markers only, as above; which incentive each Effects line uses (time spent, or creators paid by engagement); how Opacity applies to products outside the DSA's obligations (a newspaper, a TV station): not applicable, or their own equivalents (ownership disclosure, corrections policy); and the order of work.
+
+    *Research backlog (for the maintainer; shown as N/A in the Factsheet).* Features not documented for the pilot apps after wave 1, with what was found:
+    - **TikTok**: Revenue grows with time spent (ByteDance is private and publishes no split; California alleges advertising is its "primary source of income", without a share); Creators paid by reach (TikTok's Creator Rewards page rendered empty; reports say it pays by qualified views); An owner directive on record (Users reported censorship after the takeover; accounts conflict (E176)); An owner in politics (Larry Ellison, co-founder of a 15% investor, gives heavily to super PACs (E359), but no single owner controls the venture); An independence charter.
+    - **YouTube**: Autoplay off by default (Off by default only for teens; Shorts autoscroll is off by default on mobile, on by default on computers and TVs); An owner directive on record; An owner in politics (Not researched yet); An independence charter.
+    - **X**: No natural stopping point (X's help pages refused the fetch); A stopping point by default; Break reminders by default; Autoplay (X's help pages refused the fetch); Autoplay off by default; Ads targeted with personal data (X's privacy page refused the fetch); An independence charter.
+    - **NY Times**: No natural stopping point (Reports conflict on whether the Watch feed ends); Notifications that pull you back (News alerts are documented; notifications recommending content are not); A stopping point by default; Break reminders by default; Autoplay off by default; An owner directive on record; An owner in politics (Not researched yet); No adequate researcher access.
+    - **Local news**: Notifications that pull you back (Breaking-news and weather alerts are documented; notifications recommending content are not); A stopping point by default (Not applicable to broadcast; not documented for the apps); Break reminders by default (Not applicable to broadcast; not documented for the apps); Machine-picked next item (Station apps tailor content to interests (E375); whether a ranking system picks the next item is not documented); Autoplay off by default (Not applicable to broadcast; not documented for the apps); Ranked for engagement (Personalisation is stated, its objective is not (E375)); An independence charter; No adequate researcher access.

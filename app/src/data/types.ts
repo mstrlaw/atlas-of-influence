@@ -19,7 +19,18 @@ export interface EvidenceRow {
   responses?: { by: string; type: string; summary: string }[];
 }
 
-export interface AppInfo { glyph: string; tint: string; algorithms: string[]; ingest: Channel[]; summary: string }
+/** Whether a product has a design feature: 'unknown' means not documented yet, which is not the same as absent. */
+export type FeatureStatus = 'present' | 'absent' | 'na' | 'unknown';
+export interface FeatureFact { status: FeatureStatus; evidence: string[]; note?: string }
+
+export interface AppInfo {
+  glyph: string; tint: string; algorithms: string[]; ingest: Channel[]; summary: string;
+  /** Design features and incentives, by feature id (see Feature), as documented for this product. */
+  features?: Record<string, FeatureFact>;
+}
+
+/** One entry of the feature list shared by every product (framework.json `features`). */
+export interface Feature { id: string; kind: 'affordance' | 'incentive' | 'safeguard' | 'marker'; name: string; definition: string; evidence: string[] }
 
 export interface Actor {
   id: string;
@@ -76,7 +87,13 @@ export interface Narrative { id: string; title: string; carriers: string[]; evid
 export interface Mechanism { id: string; name: string; from: string; to?: string; ref: string | null }
 export interface Layer { id: LayerId; name: string; covers: string }
 export interface ActorGroup { id: string | null; name: string; kinds: string[]; layer: Band; color: string }
-export interface SheetLine { id: string; name: string; term: string; definition: string }
+/**
+ * A line rated from features rather than counted from cases (spec: "How a line is rated").
+ * 'effect' lines (the default) weigh affordances, plus an incentive, minus a safeguard; 'markers' lines
+ * (Incentives, Oversight) are the share of markers present, minus a safeguard where one is listed.
+ */
+export interface LineRule { mode?: 'effect' | 'markers'; affordances: string[]; incentives: string[]; safeguards: string[] }
+export interface SheetLine { id: string; name: string; term: string; definition: string; rating?: LineRule }
 export interface SheetPart { part: string; lines: SheetLine[] }
 
 /** What the visitor has chosen to explore. */

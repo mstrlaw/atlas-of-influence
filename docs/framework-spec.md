@@ -153,7 +153,7 @@ Decided across 13–14 Nov 2026 and built on the `feat/atlas-explore` branch.
 | Ownership | Everything an owner controls, joined in black. Of the platforms it owns, the one being viewed is shown. |
 | Evidence, grades, who knew, cost, responses | Not drawn. They are in the panel beside the scene, under each step and in the sources list. |
 
-The visitor chooses a case, a narrative or an owner from a panel; the scene responds, and the camera moves to what was chosen. Clicking a cube opens that actor. The Influence Facts sheet on the phone counts cases and sources per line for the app, and reads "Not yet examined" where the atlas holds none.
+The visitor chooses a case, a narrative or an owner from a panel; the scene responds, and the camera moves to what was chosen. Clicking a cube opens that actor. The Factsheet on the phone counts cases and sources per line for the app, and reads "Not yet examined" where the atlas holds none.
 
 ## Extended forms of influence
 
@@ -222,7 +222,7 @@ Nine design choices matter:
 - **Whether an actor knew is recorded, not drawn.** Many intermediaries carried a message without knowing its origin (Tenet's influencers, West African outlets, jailed Chadian journalists). Each step can say so in `knowing`, as the sources report it. Like grades and responses, it belongs to the source details a reader can open, not to the picture.
 - **Place and language are recorded.** A platform's protections differ by country and language: no Burmese-speaking staff during the Rohingya crisis (E145), an AI tool restricted for Brazilian phone numbers only (E111), an audit power that exists in the EU and few other places (E73). A case records its countries and languages. They are not drawn, but they would let a visitor explore by country.
 - **Narratives link paths that share no contract.** A step can name the narrative it carries, so paths from unrelated actors (voice-cloned news clips, paid articles, a conference) can be explored together. A narrative is a label over existing paths, not an actor.
-- **Effects feed the Influence Facts sheet.** A platform's indicators derive from the evidence in its cases, not from hand scoring (method still open; see The Influence Facts sheet).
+- **Effects feed the Factsheet.** A platform's indicators derive from the evidence in its cases, not from hand scoring (method still open; see The Factsheet).
 
 ## Exploring the atlas
 
@@ -232,30 +232,82 @@ A visitor explores through three selections: a **case** (an example of influence
 
 **Evidence is the appendix, not part of the picture** (decided 13 Nov 2026). Confidence grades and source details are not encoded visually in the 3D scene. They are the record behind it: for anything shown, a reader who wants that depth can open the sources that back it, each with its grade, what the grade means, and how the source was read and analysed.
 
-## The Influence Facts sheet
+## The Factsheet
 
-Tapping an app on the phone opens its Influence Facts sheet. It has ten lines in two parts (decided 14 Nov 2026; replaces the earlier six criteria in three groups).
+Tapping an app on the phone opens its Factsheet. It has ten lines in three parts: Effects, Incentives and Oversight (lines decided 14 Nov 2026, replacing the earlier six criteria in three groups; parts renamed and split 8 Dec 2026). Case effects use the Effects lines; case drivers use the Incentives and Oversight lines.
 
 | Part | Line | What it covers | Model term |
 |---|---|---|---|
-| What it does to you | Attention | Design that fragments focus: infinite feeds, short loops, autoplay | effect: attention |
+| Effects | Attention | Design that fragments focus: endless feeds, short-video feeds, notifications that pull you back | effect: attention; rated from features (pilot) |
 | | Compulsive use | Being kept on the app, or steered in your choices, against your own intent | effect: autonomy |
-| | Reality warping | What you come to believe is true, common or important, including what is hidden from you | effect: perception |
+| | Reality warping | What you come to believe is true, common or important, including what is hidden from you; public salience (who or what everyone is talking about) belongs here, not under Attention | effect: perception |
 | | Division | Narrowed exposure to other views; people pushed apart | effect: polarization |
 | | Trust | Losing the ability to tell what or who is real | effect: trust |
 | | Offline consequences | Influence that spills into the physical world: rallies, harassment, votes | effect: behaviour |
 | | Wellbeing | Harm to mental health, body image and safety, especially for young users | effect: wellbeing |
-| What drives it | Money | How the platform earns, and what that rewards | L1 funding mechanisms |
+| Incentives | Money | How the platform earns, and what that rewards | L1 funding mechanisms |
 | | Owner influence | Who controls it, and whether they steer it | `owns` relations; `own.*`, `llm.owner_tuning` |
-| | Transparency | Whether outsiders can see inside: data for researchers, audits, reports | `supp.data_access`; oversight actors |
+| Oversight | Opacity | How little outsiders can see inside: no data for researchers, no independent audits, no reports | `supp.data_access`; oversight actors |
 
-Each line's indicator is computed from the evidence, not scored by hand. How it is computed is still open: a count of cases would measure how much the Atlas has collected about a platform, not the platform itself, and a platform nobody has examined must read as "not yet examined", not as harmless. Wellbeing was added once the evidence made it the most adjudicated harm in the log (E151, E160–E163, E169–E171); its cause, the recommendation system and the design, is within scope.
+### How a line is rated
 
-Coverage is uneven and that is accepted for now: Meta has far more evidence than any other platform, which partly reflects its size and record and partly how much it has been sued and studied. More platforms are to be covered before the indicators are compared across them.
+Decided 8 Dec 2026; replaces the count of cases, which measured how much the Atlas had collected about a product rather than the product itself.
+
+Each line rates **how likely its effect or incentive is on that product, for any user**. Anyone can be subject to it; how strongly varies with the kind of user (young, heavy or isolated users, for example), and the line's text says so rather than the score.
+
+- **Three inputs, all recorded as facts with evidence.** *Affordances*: features of the product that research links to the effect, whether designed for it or allowing it as a side effect. *Incentives*: what the business rewards, such as revenue that grows with time spent. *Safeguards*: what pushes back, such as autoplay off by default. Grounding: the systemic-risk factors of the EU Digital Services Act (Art. 34: recommender systems, moderation, advertising, data practices) and affordance theory.
+- **One feature list for every product.** Each line has a fixed list, the same for every platform and product. A feature that cannot exist on a product (infinite scroll on a local TV station) is marked not applicable and left out of that product's rating; it is not counted as absent. Features are defined by what they do ("no natural stopping point"), not by one interface ("infinite scroll"), so that equivalents count.
+- **Computed, not judged.** A published rule turns the recorded features into a level, so that the rule can be argued with rather than the person applying it. The feature lists and the rule belong to this spec.
+- **Evidence at two levels.** The link from a feature to an effect is evidenced once, from research. That a product has a feature is evidenced per product by its own documentation, third-party documentation or a regulator's finding, not by the Atlas's own inspection.
+- **Confidence beside the rating.** Whether the effect has been observed on the product, and at what grade, is shown separately from the level (for example, solid bars where it is observed and documented, hatched where it is inferred from design alone). Cases feed this, and they test the rule: a product rated low that keeps appearing in documented cases shows the rule is wrong.
+- **More bars, more concern, on every line.** The Oversight line is therefore Opacity (renamed from Transparency, 8 Dec 2026): its bars measure how little outsiders can see.
+
+Lines move to this method one at a time, starting with Attention (proposal 45). Until a line has moved, its bars still count the cases the atlas holds.
+
+#### Features and the rule (decided 8 Dec 2026)
+
+One feature list serves every product (`features` in `../data/framework.json`); each product records, per feature, whether it is present, absent, not applicable or not documented, with evidence (`app.features` in `../data/actors.json`). A feature counts when it is on a main surface of the product. Defaults are scored for an adult; defaults that apply only to minors are said in the line's text.
+
+| Feature | Kind | Definition | Research |
+|---|---|---|---|
+| No natural stopping point | affordance | The next item is always there: an endless feed, or a continuous broadcast | E301, E302, E299 |
+| Short-video feed | affordance | A swipeable feed of short videos, each a few minutes or less | E306, E307, E308 |
+| Notifications that pull you back | affordance | Notifications that recommend content or prompt engagement, beyond alerts the user asked for | E310–E313 |
+| Revenue grows with time spent | incentive | Advertising priced by audience, views or impressions is at least half of revenue in the latest full year | E299, E297 |
+| A stopping point by default | safeguard | For an adult with default settings, the endless feed pauses or ends | E302, E314 |
+| Break reminders by default | safeguard | For an adult with default settings, the product reminds the user to take a break | E314–E316 |
+
+| Autoplay | affordance | The next item starts without the user choosing it | E303–E305 |
+| Machine-picked next item | affordance | A recommendation system picks what comes next | E305, E309 |
+| Likes, counts and streaks | affordance | Public likes, counts, streaks or paid popularity signals that reward coming back | E343–E346; balance E347 |
+| Autoplay off by default | safeguard | For an adult with default settings, the next item does not start on its own | E304 |
+| Creators paid by reach | marker | The product pays posters by views, impressions or engagement | E70, E240 |
+| Ranked for engagement | marker | The company says it ranks by predicted engagement or watch time | E299 |
+| Ads targeted with personal data | marker | Ads use activity, interests or location | E299 |
+| A controlling owner | marker | One person, family or state holds controlling voting power | E54 |
+| An owner directive on record | marker | A documented instruction from the owner over content or ranking | E80, E92, E184 |
+| An owner in politics | marker | The controlling owner holds or held office, or funds campaigns | E54 |
+| An independence charter | safeguard | A binding charter or trust that protects editorial independence | E54 |
+| No adequate researcher access | marker | None offered, or a regulator found it inadequate | E53, E300 |
+| No independent audit | marker | None published; a DSA duty only for the largest platforms, otherwise not applicable | E300 |
+| No public ad repository | marker | None published; a DSA duty only for the largest platforms, otherwise not applicable | E300 |
+| Ranking not explained | marker | The product does not explain how it ranks or personalises | E297, E300 |
+
+Attention uses the first three as affordances, the incentive, and both safeguards. Compulsive use (wave 1 of proposal 46) uses autoplay, a machine-picked next item and no natural stopping point, with the same incentive and the autoplay and break safeguards. Money, Owner influence and Opacity are rated by markers (see the rule). Likes, counts and streaks belong to Wellbeing (decided 8 Dec 2026): the evidence that they drive *compulsive* use is weak (E343–E347), and they bear on social comparison. Autoplay and a machine-picked next item are evidenced for time spent and loss of control (E303–E305, E309, E299), not for attention, so they wait for the Compulsive use line.
+
+**Rule for Incentives and Oversight lines.** Level = round(5 × markers present ÷ documented), minus 1 if a safeguard is present, kept between 0 and 5; a line with fewer than two documented markers is not rated. A case that names the line as a driver counts as seeing it on the app.
+
+**Rule for Effects lines.** Only documented affordances count; "not documented" is left out, not counted as absent. Level = round(4 × present ÷ documented), plus 1 if the incentive is present, minus 1 if a safeguard is on by default, kept between 0 and 5. With fewer than two documented affordances the line is not rated. A rating is provisional while any applicable feature is not documented. **Shown:** dark bars where the effect has been seen on the app in a case resting on documented or reported evidence, grey where it is inferred from design. A line that cannot be rated reads "N/A", and so does any feature that is not documented or not applicable (decided 8 Dec 2026); the data keeps the difference, and the gaps are listed for future research in `proposed-changes.md`, not in the interface.
+
+### What the sheet shows
+
+The sheet does not write out counts or levels (decided 8 Dec 2026): each line shows bars only, and a footnote says what the bars measure. Tapping a line opens its definition and the cases behind it, with the number of sources; a line with no case says the atlas holds none yet, which is not a finding that there is nothing to find. The owner's name appears in the opened Owner influence line, not on the row. Wellbeing was added once the evidence made it the most adjudicated harm in the log (E151, E160–E163, E169–E171); its cause, the recommendation system and the design, is within scope.
+
+Coverage is uneven and that is accepted for now, though rating lines from features makes it matter less: Meta has far more evidence than any other platform, which partly reflects its size and record and partly how much it has been sued and studied. More platforms are to be covered before the indicators are compared across them.
 
 ## Cases
 
-The cases are encoded in `../data/cases.json` (24 as of 14 Nov 2026), with their actors in `actors.json` and standing relations in `relations.json`. Each case is one record: a plain-text summary, its attributes, an ordered list of steps (actor, mechanism, whom it acts on, the evidence rows behind it), its effects mapped to Influence Facts lines, and what is not established. `scripts/validate-model.mjs` checks every reference.
+The cases are encoded in `../data/cases.json` (31 as of 8 Dec 2026), with their actors in `actors.json` and standing relations in `relations.json`. Each case is one record: a plain-text summary, its attributes, an ordered list of steps (actor, mechanism, whom it acts on, the evidence rows behind it), its effects mapped to Factsheet lines, and what is not established. `scripts/validate-model.mjs` checks every reference.
 
 Choices made while encoding, still to be reviewed: one record per case, with no sub-cases and no dates on steps (the parked questions on case size and time); a countervailing step (reporting, research, a regulator or court) is marked `check: true` and needs no mechanism; a step may end at `screen`, meaning what the person holding the phone sees.
 
@@ -310,7 +362,7 @@ The Atlas is credible only if every edge can be checked and the catalogue does n
 4. Name intermediaries without implying culpability unless a source does (e.g. Tenet's influencers).
 5. Prefer primary sources (FARA filings, court documents, platform transparency reports) over syndications.
 6. A narrative is recorded only when a source names it as one, and it is described as a claim in circulation. The Atlas does not label narratives true or false; the sources attached to each step carry that.
-7. Evidence of effect outweighs evidence of capability. A case states what effect is evidenced and says plainly when none is ("$15M was spent; no effect on opinion is shown"). An operator's or vendor's own account of its success is graded "claimed" (E21, E91).
+7. In a case, evidence of effect outweighs evidence of capability. A case states what effect is evidenced and says plainly when none is ("$15M was spent; no effect on opinion is shown"). An operator's or vendor's own account of its success is graded "claimed" (E21, E91). The Factsheet is the one place that rates capability: how likely an effect is, given what a product affords, rewards and guards against (reworded 8 Dec 2026). It keeps the two apart by showing, beside each rating, whether the effect has been observed on that product and how well that is evidenced.
 8. A fact and the source cited for it must match. Each row is checked against the passage it rests on; anything the source does not contain is removed or marked as coming from elsewhere (see `source-analysis.md`).
 
 ## Open questions and next steps
@@ -318,7 +370,7 @@ The Atlas is credible only if every edge can be checked and the catalogue does n
 Open questions:
 
 - [ ] Giussani's attack vectors: share the chapter-level list so each maps to a layer and mechanism.
-- [ ] Effect taxonomy: rename the Influence Facts groups to Attention / Perception / Autonomy + Trust, or keep Harms / Polarization / Incentives?
+- [x] Effect taxonomy: ten lines decided 14 Nov 2026; parts named Effects, Incentives and Oversight on 8 Dec 2026 (see The Factsheet).
 - [ ] Drop Site's chatbot-query methodology, to grade Clock Tower X's effect evidence.
 - [ ] Should countervailing actors (journalists, researchers, platform trust and safety, regulators) appear as cases of their own?
 - [ ] Link directionality and nested concepts in the JSON (carried over from the 3D work).

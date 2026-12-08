@@ -530,7 +530,7 @@
   "open_questions": [
     "How evidence rows link to cases, mechanisms and layers (parked)",
     "What a case is and how big: campaign, case, incident; dates on relations (parked)",
-    "How each Influence Facts line is computed from evidence",
+    "How each Factsheet line is computed from evidence",
     "Giussani's attack vectors are not yet mapped",
     "Drop Site's chatbot-query methodology, to grade Clock Tower X's effect evidence",
     "Whether countervailing actors get cases of their own",
@@ -817,6 +817,38 @@
       "labels": [
         "NAEBC"
       ]
+    },
+    {
+      "name": "Design features: research and regulators",
+      "labels": [
+        "Design features",
+        "TikTok: addictive design",
+        "Meta: addictive design",
+        "TikTok: US state lawsuits"
+      ]
+    },
+    {
+      "name": "Products: features, revenue, owners and transparency (Factsheet)",
+      "labels": [
+        "TikTok: features",
+        "YouTube: features",
+        "YouTube: revenue",
+        "X: features",
+        "X: revenue",
+        "New York Times: features",
+        "New York Times: revenue",
+        "Local TV: features",
+        "Local TV: revenue",
+        "TikTok: transparency under the DSA",
+        "Platforms: DSA audits",
+        "YouTube: owners",
+        "YouTube: transparency",
+        "X: transparency under the DSA",
+        "X: owners",
+        "New York Times: owners",
+        "Local TV: owners",
+        "Local TV: transparency"
+      ]
     }
   ],
   "record_types": [
@@ -988,19 +1020,47 @@
   ],
   "facts_sheet": [
     {
-      "part": "What it does to you",
+      "part": "Effects",
       "lines": [
         {
           "id": "attention",
           "name": "Attention",
           "term": "attention",
-          "definition": "Design that fragments focus: infinite feeds, short loops, autoplay."
+          "definition": "Design that fragments focus: endless feeds, short-video feeds, notifications that pull you back.",
+          "rating": {
+            "affordances": [
+              "no_stop",
+              "short_feed",
+              "pull_notifications"
+            ],
+            "incentives": [
+              "ad_time"
+            ],
+            "safeguards": [
+              "feed_stops",
+              "break_reminders"
+            ]
+          }
         },
         {
           "id": "compulsive",
           "name": "Compulsive use",
           "term": "autonomy",
-          "definition": "Being kept on the app, or steered in your choices, against your own intent."
+          "definition": "Being kept on the app, or steered in your choices, against your own intent.",
+          "rating": {
+            "affordances": [
+              "autoplay",
+              "ranked_next",
+              "no_stop"
+            ],
+            "incentives": [
+              "ad_time"
+            ],
+            "safeguards": [
+              "autoplay_off",
+              "break_reminders"
+            ]
+          }
         },
         {
           "id": "reality",
@@ -1035,25 +1095,64 @@
       ]
     },
     {
-      "part": "What drives it",
+      "part": "Incentives",
       "lines": [
         {
           "id": "money",
           "name": "Money",
           "term": "L1 funding",
-          "definition": "How the platform earns, and what that rewards."
+          "definition": "How the platform earns, and what that rewards.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "ad_time",
+              "creator_pay",
+              "engagement_ranking",
+              "targeted_ads"
+            ],
+            "incentives": [],
+            "safeguards": []
+          }
         },
         {
           "id": "owner",
           "name": "Owner influence",
           "term": "owns relations",
-          "definition": "Who controls it, and whether they steer it."
-        },
+          "definition": "Who controls it, and whether they steer it.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "controlling_owner",
+              "owner_directive",
+              "owner_politics"
+            ],
+            "incentives": [],
+            "safeguards": [
+              "independence_charter"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "Oversight",
+      "lines": [
         {
-          "id": "transparency",
-          "name": "Transparency",
+          "id": "opacity",
+          "name": "Opacity",
           "term": "supp.data_access, oversight",
-          "definition": "Whether outsiders can see inside: data for researchers, audits, reports."
+          "definition": "How little outsiders can see inside: no data for researchers, no independent audits, no reports.",
+          "rating": {
+            "mode": "markers",
+            "affordances": [
+              "no_data_access",
+              "no_audit",
+              "no_ad_repository",
+              "ranking_unexplained"
+            ],
+            "incentives": [],
+            "safeguards": []
+          }
         }
       ]
     }
@@ -1070,5 +1169,221 @@
     "partial": "Paywalled or truncated; part was read",
     "secondhand": "Known through other coverage of it",
     "unread": "Not read yet"
-  }
+  },
+  "features": [
+    {
+      "id": "no_stop",
+      "kind": "affordance",
+      "name": "No natural stopping point",
+      "definition": "The next item is always there: an endless feed, or a continuous broadcast.",
+      "evidence": [
+        "E301",
+        "E302",
+        "E299"
+      ]
+    },
+    {
+      "id": "short_feed",
+      "kind": "affordance",
+      "name": "Short-video feed",
+      "definition": "A swipeable feed of short videos, each a few minutes or less, on a main surface of the product.",
+      "evidence": [
+        "E306",
+        "E307",
+        "E308"
+      ]
+    },
+    {
+      "id": "pull_notifications",
+      "kind": "affordance",
+      "name": "Notifications that pull you back",
+      "definition": "Notifications that recommend content or prompt engagement, beyond alerts the user asked for.",
+      "evidence": [
+        "E310",
+        "E311",
+        "E312",
+        "E313"
+      ]
+    },
+    {
+      "id": "ad_time",
+      "kind": "incentive",
+      "name": "Revenue grows with time spent",
+      "definition": "Advertising priced by audience, views or impressions is at least half of revenue in the latest full year.",
+      "evidence": [
+        "E299",
+        "E297"
+      ]
+    },
+    {
+      "id": "feed_stops",
+      "kind": "safeguard",
+      "name": "A stopping point by default",
+      "definition": "For an adult with default settings, the endless feed pauses or ends.",
+      "evidence": [
+        "E302",
+        "E314"
+      ]
+    },
+    {
+      "id": "break_reminders",
+      "kind": "safeguard",
+      "name": "Break reminders by default",
+      "definition": "For an adult with default settings, the product reminds the user to take a break or stop.",
+      "evidence": [
+        "E315",
+        "E316",
+        "E314"
+      ]
+    },
+    {
+      "id": "autoplay",
+      "kind": "affordance",
+      "name": "Autoplay",
+      "definition": "The next item starts without the user choosing it.",
+      "evidence": [
+        "E303",
+        "E304",
+        "E305"
+      ]
+    },
+    {
+      "id": "ranked_next",
+      "kind": "affordance",
+      "name": "Machine-picked next item",
+      "definition": "A recommendation system picks what comes next, rather than the user or an editor.",
+      "evidence": [
+        "E305",
+        "E309"
+      ]
+    },
+    {
+      "id": "social_rewards",
+      "kind": "affordance",
+      "name": "Likes, counts and streaks",
+      "definition": "Public likes, counts, streaks or paid popularity signals that reward coming back.",
+      "evidence": [
+        "E343",
+        "E344",
+        "E345",
+        "E346"
+      ]
+    },
+    {
+      "id": "autoplay_off",
+      "kind": "safeguard",
+      "name": "Autoplay off by default",
+      "definition": "For an adult with default settings, the next item does not start on its own.",
+      "evidence": [
+        "E304"
+      ]
+    },
+    {
+      "id": "creator_pay",
+      "kind": "marker",
+      "name": "Creators paid by reach",
+      "definition": "The product pays the people who post according to their views, impressions or engagement.",
+      "evidence": [
+        "E70",
+        "E240"
+      ]
+    },
+    {
+      "id": "engagement_ranking",
+      "kind": "marker",
+      "name": "Ranked for engagement",
+      "definition": "The company says its feed or recommendations rank by predicted engagement, watch time or similar.",
+      "evidence": [
+        "E299",
+        "E372"
+      ]
+    },
+    {
+      "id": "targeted_ads",
+      "kind": "marker",
+      "name": "Ads targeted with personal data",
+      "definition": "Ads are targeted using personal data such as activity, interests or location.",
+      "evidence": [
+        "E299"
+      ]
+    },
+    {
+      "id": "controlling_owner",
+      "kind": "marker",
+      "name": "A controlling owner",
+      "definition": "One person, family or state holds controlling voting power.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "owner_directive",
+      "kind": "marker",
+      "name": "An owner directive on record",
+      "definition": "A documented instruction from the owner over content or ranking.",
+      "evidence": [
+        "E80",
+        "E92",
+        "E184"
+      ]
+    },
+    {
+      "id": "owner_politics",
+      "kind": "marker",
+      "name": "An owner in politics",
+      "definition": "The controlling owner holds or held public office, or funds political campaigns.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "independence_charter",
+      "kind": "safeguard",
+      "name": "An independence charter",
+      "definition": "A binding charter or trust that protects editorial independence from the owner.",
+      "evidence": [
+        "E54"
+      ]
+    },
+    {
+      "id": "no_data_access",
+      "kind": "marker",
+      "name": "No adequate researcher access",
+      "definition": "Researchers lack adequate independent access to data: none is offered, or a regulator has found it inadequate.",
+      "evidence": [
+        "E53",
+        "E300"
+      ]
+    },
+    {
+      "id": "no_audit",
+      "kind": "marker",
+      "name": "No independent audit",
+      "definition": "No independent audit of the service is published. A legal duty only for the largest platforms in the EU; not applicable to others.",
+      "evidence": [
+        "E300"
+      ]
+    },
+    {
+      "id": "no_ad_repository",
+      "kind": "marker",
+      "name": "No public ad repository",
+      "definition": "No public, searchable record of the ads shown. A legal duty only for the largest platforms in the EU; not applicable to others.",
+      "evidence": [
+        "E300",
+        "E297"
+      ]
+    },
+    {
+      "id": "ranking_unexplained",
+      "kind": "marker",
+      "name": "Ranking not explained",
+      "definition": "The product does not explain how it ranks or personalises what it shows.",
+      "evidence": [
+        "E297",
+        "E300"
+      ]
+    }
+  ],
+  "feature_rule": "Each feature is present, absent, not applicable or not documented, with evidence. Only documented features count. Effects lines: level = round(4 × affordances present ÷ documented), plus 1 if the incentive is present, minus 1 if a safeguard is on by default. Incentives and Oversight lines: level = round(5 × markers present ÷ documented), minus 1 if a safeguard is present. Levels run from 0 to 5. With fewer than two documented affordances or markers a line is not rated; a rating is provisional while any applicable feature is not documented."
 }

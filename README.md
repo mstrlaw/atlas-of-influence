@@ -6,7 +6,7 @@ Live at [atlas.criticalfuture.tech](https://atlas.criticalfuture.tech).
 
 ## What you can do in it
 
-1. **Tap an app** on the phone. Its *Influence Facts* sheet shows what the atlas holds on that app, line by line: how many cases, and how many sources behind them. A line with nothing reads "Not yet examined".
+1. **Tap an app** on the phone. Its *Factsheet* shows what the atlas holds on that app, line by line, in three parts (Effects, Incentives, Oversight): bars count the cases, and tapping a line lists them with the number of sources behind them. A line with no bars has not been examined yet; it is not a finding that there is nothing to find.
 2. **Explore what's behind it.** The camera pulls back to show the app's platform behind the phone and the whole atlas behind that: crowds nearest, media and the influence industry in the middle, owners and states furthest back. Every actor is always there, in the same place. What you explore decides what is lit, not what exists; only the platform changes with the app you are viewing.
 3. **Choose what to follow** in the panel: a *case* (an example of influence, played step by step as a path), a *narrative* (a storyline carried by actors who may be unrelated) or an *owner* (everything one actor controls). The scene lights up what you chose, everything else turns pale, and the camera moves to it.
 4. **Check the sources.** Every step lists the evidence it rests on. Reporting, research and court actions on a case are listed as its checks. Each source shows a link, a grade for what the fact rests on, and whether the source was read in full.
@@ -24,7 +24,7 @@ docs/proposed-changes.md   every proposed change to the model and how it was dec
 
 data/evidence.json         the evidence log: one fact per row, with source, grade and read status
 data/evidence.md           the same as a table (generated)
-data/framework.json        layers, mechanisms, actor groups, Influence Facts lines (mirrors the spec)
+data/framework.json        layers, mechanisms, actor groups, Factsheet lines (mirrors the spec)
 data/actors.json           who appears in the atlas
 data/relations.json        who owns, funds, pays or regulates whom
 data/cases.json            the cases: ordered steps, each citing evidence rows
