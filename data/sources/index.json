@@ -2478,7 +2478,8 @@
     "url": "https://www.supremecourt.gov/opinions/24pdf/24-656_ca7d.pdf",
     "publisher": "supremecourt.gov",
     "evidence": [
-      "E339"
+      "E339",
+      "E708"
     ],
     "files": [],
     "captured": null,
@@ -3787,6 +3788,1523 @@
     "publisher": "law.cornell.edu",
     "evidence": [
       "E450"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S305",
+    "url": "https://www.techpolicy.press/researchers-say-propaganda-doesnt-have-to-persuade-to-work/",
+    "publisher": "techpolicy.press",
+    "evidence": [
+      "E451",
+      "E452",
+      "E453",
+      "E454"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S306",
+    "url": "https://www.voanews.com/a/russian-propagandists-push-fake-story-that-zelenskyy-bought-hitler-s-car/7818175.html",
+    "publisher": "voanews.com",
+    "evidence": [
+      "E455"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S307",
+    "url": "https://www.bbc.com/news/articles/c72ver6172do",
+    "publisher": "bbc.com",
+    "evidence": [
+      "E456",
+      "E457",
+      "E458",
+      "E459"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S308",
+    "url": "https://www.vrt.be/vrtnws/en/2025/07/09/repetition-fake-news-russia-ukraine-zelensky/",
+    "publisher": "vrt.be",
+    "evidence": [
+      "E460",
+      "E461"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S309",
+    "url": "https://www.theguardian.com/world/2018/jul/03/whatsapp-murders-india-struggles-to-combat-crimes-linked-to-messaging-service",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E462",
+      "E463",
+      "E464",
+      "E465"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S310",
+    "url": "https://faq.whatsapp.com/1053543185312573",
+    "publisher": "faq.whatsapp.com",
+    "evidence": [
+      "E466",
+      "E467"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S311",
+    "url": "https://www.bbc.com/news/technology-46945642",
+    "publisher": "bbc.com",
+    "evidence": [
+      "E468",
+      "E469",
+      "E470"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S312",
+    "url": "https://www.theguardian.com/technology/2020/apr/07/whatsapp-to-impose-new-limit-on-forwarding-to-fight-fake-news",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E471",
+      "E472",
+      "E473"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S313",
+    "url": "https://misinforeview.hks.harvard.edu/article/research-note-bolsonaros-firehose-how-covid-19-disinformation-on-whatsapp-was-used-to-fight-a-government-political-crisis-in-brazil/",
+    "publisher": "misinforeview.hks.harvard.edu",
+    "evidence": [
+      "E474",
+      "E475",
+      "E476"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S314",
+    "url": "https://www.aljazeera.com/news/2019/1/21/whatsapp-limits-forwards-to-5-recipients-to-check-fake-news",
+    "publisher": "aljazeera.com",
+    "evidence": [
+      "E477",
+      "E478"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S315",
+    "url": "https://www.pbs.org/newshour/world/mobs-are-killing-people-in-india-based-on-false-rumors-spread-through-whatsapp",
+    "publisher": "pbs.org",
+    "evidence": [
+      "E479",
+      "E480"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S316",
+    "url": "https://www.nytimes.com/2017/05/25/world/asia/india-vigilante-mob-violence.html",
+    "publisher": "nytimes.com",
+    "evidence": [
+      "E481",
+      "E482",
+      "E483"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S317",
+    "url": "https://en.wikipedia.org/wiki/Indian_WhatsApp_lynchings",
+    "publisher": "en.wikipedia.org",
+    "evidence": [
+      "E484",
+      "E485",
+      "E486"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S318",
+    "url": "https://www.theverge.com/2023/5/31/23739084/twitter-elon-musk-api-policy-chilling-academic-research",
+    "publisher": "theverge.com",
+    "evidence": [
+      "E487",
+      "E488"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S319",
+    "url": "https://fastcompanyme.com/technology/under-elon-musk-x-is-denying-api-access-to-academics-who-study-misinformation/",
+    "publisher": "fastcompanyme.com",
+    "evidence": [
+      "E489",
+      "E490"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S320",
+    "url": "https://apnews.com/article/meta-crowdtangle-research-misinformation-shutdown-facebook-977ece074b99adddb4887bf719f2112a",
+    "publisher": "apnews.com",
+    "evidence": [
+      "E491",
+      "E492"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S321",
+    "url": "https://www.niemanlab.org/2026/09/two-years-ago-meta-killed-crowdtangle-can-a-new-ai-tool-fill-the-void/",
+    "publisher": "niemanlab.org",
+    "evidence": [
+      "E493",
+      "E494"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S322",
+    "url": "https://www.isdglobal.org/media-mentions/metas-decision-to-shut-down-crowdtangle-grave-step-backward-for-social-media-platform-transparency/",
+    "publisher": "isdglobal.org",
+    "evidence": [
+      "E495"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S323",
+    "url": "https://algorithmwatch.org/en/crowdtangle-platform-transparency/",
+    "publisher": "algorithmwatch.org",
+    "evidence": [
+      "E496",
+      "E497"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S324",
+    "url": "https://www.bbc.com/news/articles/cmd61xv101yvo",
+    "publisher": "bbc.com",
+    "evidence": [
+      "E498",
+      "E499",
+      "E500"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S325",
+    "url": "https://theconversation.com/misinformation-won-how-divisive-politics-doomed-canadas-carbon-tax-295644",
+    "publisher": "theconversation.com",
+    "evidence": [
+      "E501",
+      "E502"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S326",
+    "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
+    "publisher": "thegrayzone.com",
+    "evidence": [
+      "E503",
+      "E504",
+      "E505"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S327",
+    "url": "https://www.newsweek.com/european-nation-discovers-russian-disinformation-plot-2050663",
+    "publisher": "newsweek.com",
+    "evidence": [
+      "E506",
+      "E507"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S328",
+    "url": "https://www.brusselstimes.com/1957195/us-to-fund-far-right-forces-in-europe-tbtb",
+    "publisher": "brusselstimes.com",
+    "evidence": [
+      "E508"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S329",
+    "url": "https://www.bbc.com/news/articles/cj38m11218xo",
+    "publisher": "bbc.com",
+    "evidence": [
+      "E509",
+      "E510",
+      "E511"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S330",
+    "url": "https://apnews.com/article/x-location-accounts-maga-screenshots-251894a9a5d2290503ce5d726322470d",
+    "publisher": "apnews.com",
+    "evidence": [
+      "E512",
+      "E513",
+      "E514"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S331",
+    "url": "https://www.independent.co.uk/tech/x-about-this-account-location-maga-b2871068.html",
+    "publisher": "independent.co.uk",
+    "evidence": [
+      "E515",
+      "E516"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S332",
+    "url": "https://www.theguardian.com/technology/2025/nov/27/pro-trump-x-twitter-accounts-based-in-asia",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E517",
+      "E518",
+      "E519",
+      "E520"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S333",
+    "url": "https://airisk.mit.edu/ai-incidents/1026-multiple-llms-allegedly-endorsed-suicide-as-a-viable",
+    "publisher": "airisk.mit.edu",
+    "evidence": [
+      "E521"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S334",
+    "url": "https://www.nature.com/articles/s41746-026-03054-x",
+    "publisher": "nature.com",
+    "evidence": [
+      "E522",
+      "E523",
+      "E524"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S335",
+    "url": "https://time.com/7306661/ai-suicide-self-harm-northeastern-study-chatgpt-perplexity-safeguards-jailbreaking/",
+    "publisher": "time.com",
+    "evidence": [
+      "E525"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S336",
+    "url": "https://www.theguardian.com/technology/2026/mar/04/gemini-chatbot-google-jonathan-gavalas",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E526",
+      "E527",
+      "E528",
+      "E529"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S337",
+    "url": "https://edition.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis",
+    "publisher": "edition.cnn.com",
+    "evidence": [
+      "E530",
+      "E531",
+      "E532"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S338",
+    "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots",
+    "publisher": "en.wikipedia.org",
+    "evidence": [
+      "E533",
+      "E534",
+      "E535"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S339",
+    "url": "https://www.nytimes.com/2025/08/26/technology/chatgpt-openai-suicide.html",
+    "publisher": "nytimes.com",
+    "evidence": [
+      "E536",
+      "E537",
+      "E538",
+      "E539",
+      "E540"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S340",
+    "url": "https://www.wsj.com/tech/ai/openai-loosened-suicide-talk-rules-before-teens-death-lawsuit-alleges-34e830c1",
+    "publisher": "wsj.com",
+    "evidence": [
+      "E541",
+      "E542",
+      "E543"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S341",
+    "url": "https://www.library.hbs.edu/working-knowledge/why-its-so-hard-to-say-goodbye-to-ai-chatbots",
+    "publisher": "library.hbs.edu",
+    "evidence": [
+      "E544",
+      "E545",
+      "E546",
+      "E547"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S342",
+    "url": "https://www.simplypsychology.com/articles/ai-chatbot-sycophancy-validation",
+    "publisher": "simplypsychology.com",
+    "evidence": [
+      "E548"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S343",
+    "url": "https://www.jou.ufl.edu/insights/how-does-ai-sycophancy-affect-user-trust/",
+    "publisher": "jou.ufl.edu",
+    "evidence": [
+      "E549"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S344",
+    "url": "https://dukechronicle.com/article/duke-university-study-finds-users-prefer-sycophantic-ai-to-critical-chatbots-artificial-intelligence-brandon-fain-wajiha-naveed-20261207",
+    "publisher": "dukechronicle.com",
+    "evidence": [
+      "E550",
+      "E551"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S345",
+    "url": "https://natoassociation.ca/agreeable-by-design-when-ai-sycophancy-becomes-a-disinformation-risk/",
+    "publisher": "natoassociation.ca",
+    "evidence": [
+      "E552",
+      "E553",
+      "E554"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S346",
+    "url": "https://time.com/7346052/problem-ai-flattering-us/",
+    "publisher": "time.com",
+    "evidence": [
+      "E555",
+      "E556"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S347",
+    "url": "https://www.research.ed.ac.uk/en/publications/addressing-ai-sycophancy-a-new-frontier-in-the-attention-economy/",
+    "publisher": "research.ed.ac.uk",
+    "evidence": [
+      "E557",
+      "E558",
+      "E559",
+      "E560"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S348",
+    "url": "https://www.theguardian.com/technology/2025/oct/24/sycophantic-ai-chatbots-tell-users-what-they-want-to-hear-study-shows",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E561",
+      "E562"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S349",
+    "url": "https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research",
+    "publisher": "news.stanford.edu",
+    "evidence": [
+      "E563",
+      "E564"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S350",
+    "url": "https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/",
+    "publisher": "cacm.acm.org",
+    "evidence": [
+      "E565",
+      "E566"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S351",
+    "url": "https://www.science.org/doi/10.1126/science.aec8352",
+    "publisher": "science.org",
+    "evidence": [
+      "E567",
+      "E568",
+      "E569"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S352",
+    "url": "https://techcrunch.com/2025/08/25/ai-sycophancy-isnt-just-a-quirk-experts-consider-it-a-dark-pattern-to-turn-users-into-profit/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E570",
+      "E571",
+      "E572",
+      "E573"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S353",
+    "url": "https://edition.cnn.com/2026/01/16/tech/chatgpt-ads-openai",
+    "publisher": "edition.cnn.com",
+    "evidence": [
+      "E574",
+      "E575",
+      "E576",
+      "E577"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S354",
+    "url": "https://www.vogue.com/article/openai-introduces-ads-in-chatgpt-why-it-matters",
+    "publisher": "vogue.com",
+    "evidence": [
+      "E578"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S355",
+    "url": "https://www.nbcnews.com/tech/internet/openai-starts-testing-ads-chatgpt-rcna258242",
+    "publisher": "nbcnews.com",
+    "evidence": [
+      "E579",
+      "E580"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S356",
+    "url": "https://techcrunch.com/2026/10/05/openai-launches-visual-ads-that-appear-alongside-image-generation-results/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E581"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S357",
+    "url": "https://pulitzercenter.org/stories/ai-psychosis-mental-health-crisis-21st-century",
+    "publisher": "pulitzercenter.org",
+    "evidence": [
+      "E582",
+      "E583",
+      "E584",
+      "E585",
+      "E586",
+      "E587",
+      "E588"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S358",
+    "url": "https://psychiatryonline.org/doi/full/10.1176/appi.pn.2025.10.10.5",
+    "publisher": "psychiatryonline.org",
+    "evidence": [
+      "E589",
+      "E590",
+      "E591",
+      "E592"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S359",
+    "url": "https://insightplus.mja.com.au/2026/37/ai-psychosis-an-emerging-mental-health-issue",
+    "publisher": "insightplus.mja.com.au",
+    "evidence": [
+      "E593",
+      "E594",
+      "E595"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S360",
+    "url": "https://schenklawfirm.com/blog/ai-causing-psychosis/",
+    "publisher": "schenklawfirm.com",
+    "evidence": [
+      "E596"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S361",
+    "url": "https://www.media.mit.edu/articles/the-chatbot-delusion-crisis/",
+    "publisher": "media.mit.edu",
+    "evidence": [
+      "E597",
+      "E598",
+      "E599",
+      "E600"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S362",
+    "url": "https://www.psychiatrypodcast.com/psychiatry-psychotherapy-podcast/episode-253-ai-psychosis-emerging-cases-of-delusion-amplification-associated-with-chatgpt-and-llm-chatbot",
+    "publisher": "psychiatrypodcast.com",
+    "evidence": [
+      "E601",
+      "E602",
+      "E603",
+      "E604",
+      "E605",
+      "E606",
+      "E607",
+      "E608"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S363",
+    "url": "https://papsychotherapy.org/blogs/when-the-chatbot-becomes-the-crisis-understanding-ai-induced-psychosis",
+    "publisher": "papsychotherapy.org",
+    "evidence": [
+      "E609"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S364",
+    "url": "https://arxiv.org/abs/2511.08880",
+    "publisher": "arxiv.org",
+    "evidence": [
+      "E610",
+      "E611",
+      "E612",
+      "E613",
+      "E614"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S365",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2023/10/R-v-Chail-sentencing-050923.pdf",
+    "publisher": "judiciary.uk",
+    "evidence": [
+      "E615",
+      "E616",
+      "E617"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S366",
+    "url": "https://www.rollingstone.com/culture/culture-features/chatgpt-obsession-mental-breaktown-alex-taylor-suicide-1235368941/",
+    "publisher": "rollingstone.com",
+    "evidence": [
+      "E618",
+      "E619",
+      "E620"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S367",
+    "url": "https://www.tovima.com/wsj/a-troubled-man-his-chatbot-and-a-murder-suicide-in-old-greenwich/",
+    "publisher": "tovima.com",
+    "evidence": [
+      "E621",
+      "E622",
+      "E623"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S368",
+    "url": "https://www.cbsnews.com/news/open-ai-microsoft-sued-chatgpt-murder-suicide-connecticut/",
+    "publisher": "cbsnews.com",
+    "evidence": [
+      "E624"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S369",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.txed.234704/gov.uscourts.txed.234704.1.0_2.pdf",
+    "publisher": "storage.courtlistener.com",
+    "evidence": [
+      "E625",
+      "E626"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S370",
+    "url": "https://www.npr.org/2024/12/10/nx-s1-5222574/kids-character-ai-lawsuit",
+    "publisher": "npr.org",
+    "evidence": [
+      "E627"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S371",
+    "url": "https://techcrunch.com/2025/10/02/ex-openai-researcher-dissects-one-of-chatgpts-delusional-spirals/",
+    "publisher": "techcrunch.com",
+    "evidence": [
+      "E628",
+      "E629"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S372",
+    "url": "https://www.cbsnews.com/news/chatgpt-ai-delusion-spiral-warped-reality-openai/",
+    "publisher": "cbsnews.com",
+    "evidence": [
+      "E630",
+      "E631"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S373",
+    "url": "https://reflexscience.univ-gustave-eiffel.fr/en/read/articles/fake-news-endangering-young-people-should-tiktok-be-banned",
+    "publisher": "reflexscience.univ-gustave-eiffel.fr",
+    "evidence": [
+      "E632"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S374",
+    "url": "https://hallam.agency/blog/1-in-5-top-tiktok-videos-in-life-impacting-industries-are-now-ai-generated/",
+    "publisher": "hallam.agency",
+    "evidence": [
+      "E633",
+      "E634"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S375",
+    "url": "https://thenextweb.com/news/tiktok-ai-slop-59-percent-new-users-kapwing-study",
+    "publisher": "thenextweb.com",
+    "evidence": [
+      "E635",
+      "E636",
+      "E637"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S376",
+    "url": "https://theconversation.com/tiktok-is-propagandists-new-tool-to-win-elections-in-southeast-asia-179684",
+    "publisher": "theconversation.com",
+    "evidence": [
+      "E638",
+      "E639"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S377",
+    "url": "https://www.internationalaffairs.org.au/australianoutlook/deceptive-trends-the-societal-impact-of-disinformation-on-tiktok/",
+    "publisher": "internationalaffairs.org.au",
+    "evidence": [
+      "E640",
+      "E641",
+      "E642",
+      "E643"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S378",
+    "url": "https://journals.sagepub.com/doi/10.1177/14614448241251804",
+    "publisher": "journals.sagepub.com",
+    "evidence": [
+      "E644",
+      "E645",
+      "E646"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S379",
+    "url": "https://spir.aoir.org/ojs/index.php/spir/article/view/14019",
+    "publisher": "spir.aoir.org",
+    "evidence": [
+      "E647"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S380",
+    "url": "https://www.scirp.net/journal/paperinformation?paperid=134772",
+    "publisher": "scirp.net",
+    "evidence": [
+      "E648"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S381",
+    "url": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2024.1497434/full",
+    "publisher": "frontiersin.org",
+    "evidence": [
+      "E649",
+      "E650",
+      "E651"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S382",
+    "url": "https://mpf.se/psychological-defence-agency/publications/archive/2026-02-12-the-tiktok-problem---a-study-on-cognitive-warfare",
+    "publisher": "mpf.se",
+    "evidence": [
+      "E652",
+      "E653",
+      "E654",
+      "E655",
+      "E656",
+      "E657"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S383",
+    "url": "https://www.cisecurity.org/insights/blog/tiktok-influence-ops-data-practices-threaten-us-security",
+    "publisher": "cisecurity.org",
+    "evidence": [
+      "E658",
+      "E659",
+      "E660",
+      "E661"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S384",
+    "url": "https://www.hudson.org/national-security-defense/tiktok-ccps-most-potent-weapon-psychological-warfare-will-trump-stop-it-michael-sobolik",
+    "publisher": "hudson.org",
+    "evidence": [
+      "E662",
+      "E663",
+      "E664"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S385",
+    "url": "https://www.theguardian.com/commentisfree/2023/mar/25/tiktok-china-cognitive-warfare-us-ban",
+    "publisher": "theguardian.com",
+    "evidence": [
+      "E665",
+      "E666"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S386",
+    "url": "https://www.brookings.edu/articles/the-tiktok-debacle-distinguishing-between-foreign-influence-and-interference/",
+    "publisher": "brookings.edu",
+    "evidence": [
+      "E667",
+      "E668",
+      "E669"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S387",
+    "url": "https://networkcontagion.us/wp-content/uploads/NCRI-Report_-The-CCPs-Digital-Charm-Offensive.pdf",
+    "publisher": "networkcontagion.us",
+    "evidence": [
+      "E670",
+      "E671",
+      "E672"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S388",
+    "url": "https://agerpres.ro/2024/12/04/declassified-documents-from-csat-romania---target-of-russian-hybrid-actions-georgescu-s-campaign---f--1398576",
+    "publisher": "agerpres.ro",
+    "evidence": [
+      "E673",
+      "E674",
+      "E675"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S389",
+    "url": "https://romania.europalibera.org/amp/operatiunea-georgescu-presedinte-documente-secrete-declasificate-sie-romania-tinta-unei-actiuni-hibride-agresive-ruse-/33226882.html",
+    "publisher": "romania.europalibera.org",
+    "evidence": [
+      "E676"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S390",
+    "url": "https://www.ccr.ro/wp-content/uploads/2024/12/Hotarare_32_2024.pdf",
+    "publisher": "ccr.ro",
+    "evidence": [
+      "E677"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S391",
+    "url": "https://www.sgdsn.gouv.fr/publications/manipulation-dalgorithmes-et-instrumentalisation-dinfluenceurs-enseignements-de-lelection",
+    "publisher": "sgdsn.gouv.fr",
+    "evidence": [
+      "E678",
+      "E679",
+      "E680"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S392",
+    "url": "https://newsroom.tiktok.com/en-eu/continuing-to-protect-the-integrity-of-tiktok-during-romanian-elections",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E681"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S393",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-opens-formal-proceedings-against-tiktok-election-risks-under-digital-services-act",
+    "publisher": "digital-strategy.ec.europa.eu",
+    "evidence": [
+      "E682"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S394",
+    "url": "https://snoop.ro/anaf-a-descoperit-ca-pnl-a-platit-o-campanie-care-l-a-promovat-masiv-pe-calin-georgescu-pe-tiktok/",
+    "publisher": "snoop.ro",
+    "evidence": [
+      "E683"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S395",
+    "url": "https://snoop.ro/doi-ani-de-la-alegerile-anulate-ce-se-intampla-in-cazul-campaniei-pnl-ajunsa-sa-l-sustina-pe-tiktok-pe-calin-georgescu/",
+    "publisher": "snoop.ro",
+    "evidence": [
+      "E684"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S396",
+    "url": "https://dfrlab.org/2024/12/12/romania-candidate-telegram-tiktok/",
+    "publisher": "dfrlab.org",
+    "evidence": [
+      "E685"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S397",
+    "url": "https://www.euronews.ro/articole/bogdan-peschir-a-fost-trimis-in-judecata-pentru-coruperea-alegatorilor-influencer",
+    "publisher": "euronews.ro",
+    "evidence": [
+      "E686"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S398",
+    "url": "https://www.pbs.org/newshour/world/pro-eu-centrist-wins-romanias-tense-presidential-runoff-over-hard-right-nationalist",
+    "publisher": "pbs.org",
+    "evidence": [
+      "E687"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S399",
+    "url": "https://www.mediafax.ro/politic/reactia-lui-calin-georgescu-dupa-desecretizarea-documentelor-se-incearca-o-actiune-a-statului-impotriva-unui-candidat-prin-orice-mijloace-sa-fie-oprit-22592504/amp",
+    "publisher": "mediafax.ro",
+    "evidence": [
+      "E688"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S400",
+    "url": "https://foreigninterferencecommission.ca/fileadmin/foreign_interference_commission/Documents/Exhibits_and_Presentations/Exhibits/CAN025903_0001.pdf",
+    "publisher": "foreigninterferencecommission.ca",
+    "evidence": [
+      "E689",
+      "E690"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S401",
+    "url": "https://international.canada.ca/en/global-affairs/corporate/reports/rapid-response-mechanism/news/2025-china-spamouflage",
+    "publisher": "international.canada.ca",
+    "evidence": [
+      "E691",
+      "E692",
+      "E693",
+      "E694"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S402",
+    "url": "https://www.canada.ca/en/global-affairs/news/2025/03/rapid-response-mechanism-canada-detects-second-spamouflage-campaign-targeting-canada-based-chinese-language-commentators-and-their-families.html",
+    "publisher": "canada.ca",
+    "evidence": [
+      "E695"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S403",
+    "url": "https://www.canada.ca/en/privy-council/news/2025/04/update-on-canadas-actions-to-protect-general-election-450.html",
+    "publisher": "canada.ca",
+    "evidence": [
+      "E696"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S404",
+    "url": "https://www.canada.ca/en/privy-council/news/2025/04/information-operation-on-wechat-targeting-the-45th-general-election.html",
+    "publisher": "canada.ca",
+    "evidence": [
+      "E697"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S405",
+    "url": "https://foreigninterferencecommission.ca/fileadmin/PIFI_-_Final_Report_Vol._4__2025_.pdf",
+    "publisher": "foreigninterferencecommission.ca",
+    "evidence": [
+      "E698"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S406",
+    "url": "https://about.fb.com/news/2023/08/raising-online-defenses/",
+    "publisher": "about.fb.com",
+    "evidence": [
+      "E699",
+      "E700"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S407",
+    "url": "https://www.ourcommons.ca/Content/Committee/441/ETHI/Evidence/EV13364154/ETHIEV135-E.PDF",
+    "publisher": "ourcommons.ca",
+    "evidence": [
+      "E701"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S408",
+    "url": "https://www.globaltimes.cn/page/202310/1300461.shtml",
+    "publisher": "globaltimes.cn",
+    "evidence": [
+      "E702"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S409",
+    "url": "https://globaltimes.cn/page/202504/1331635.shtml",
+    "publisher": "globaltimes.cn",
+    "evidence": [
+      "E703"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S410",
+    "url": "https://www.dni.gov/files/ODNI/documents/assessments/ATA-2024-Unclassified-Report.pdf",
+    "publisher": "dni.gov",
+    "evidence": [
+      "E704"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S411",
+    "url": "https://www.dni.gov/files/ODNI/documents/assessments/NICM-Declassified-Cyber-Operations-Enabling-Expansive-Digital-Authoritarianism-20200407--2022.pdf",
+    "publisher": "dni.gov",
+    "evidence": [
+      "E705"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S412",
+    "url": "https://media.cadc.uscourts.gov/opinions/docs/2024/12/24-1113-2088317.pdf",
+    "publisher": "media.cadc.uscourts.gov",
+    "evidence": [
+      "E706",
+      "E707"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S413",
+    "url": "https://www.forbes.com/sites/emilybaker-white/2022/12/01/tiktok-chinese-state-media-divisive-politics-us-midterms/",
+    "publisher": "forbes.com",
+    "evidence": [
+      "E709"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S414",
+    "url": "https://newsroom.tiktok.com/tiktoks-state-affiliated-media-policy?lang=en",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E710"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S415",
+    "url": "https://newsroom.tiktok.com/strengthening-our-approach-to-countering-influence-attempts?lang=en",
+    "publisher": "newsroom.tiktok.com",
+    "evidence": [
+      "E711"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S416",
+    "url": "https://www.justice.gov/olc/media/1453136/dl",
+    "publisher": "justice.gov",
+    "evidence": [
+      "E712"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S417",
+    "url": "https://www.markey.senate.gov/imo/media/doc/letter_to_tiktok_usds.pdf",
+    "publisher": "markey.senate.gov",
+    "evidence": [
+      "E713"
+    ],
+    "files": [],
+    "captured": null,
+    "archive_url": null,
+    "notes": ""
+  },
+  {
+    "id": "S418",
+    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-setting-the-record-straight-president-trump-declassifies-intel",
+    "publisher": "presidency.ucsb.edu",
+    "evidence": [
+      "E714"
     ],
     "files": [],
     "captured": null,

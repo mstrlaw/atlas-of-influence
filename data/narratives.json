@@ -7,12 +7,15 @@
       "carriers": [
         "Cloned Euronews clips on a pro-Russian Telegram channel",
         "Paid articles in West African outlets",
-        "A Dakar conference with a paid-for celebrity"
+        "A Dakar conference with a paid-for celebrity",
+        "Fake news sites about Zelensky's spending, reposted by influencers and Russian embassy accounts on X"
       ],
       "evidence": [
         "E45",
         "E65",
-        "E100"
+        "E100",
+        "E460",
+        "E451"
       ]
     },
     {
@@ -99,6 +102,18 @@
       ],
       "evidence": [
         "E34"
+      ]
+    },
+    {
+      "id": "child-kidnappers",
+      "title": "Child kidnappers or organ harvesters are roaming the area",
+      "carriers": [
+        "Forwarded messages and videos in WhatsApp groups in India"
+      ],
+      "evidence": [
+        "E462",
+        "E479",
+        "E481"
       ]
     }
   ]

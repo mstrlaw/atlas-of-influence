@@ -317,23 +317,25 @@
       "not_established": ["TikTok says the complaint cherry-picks quotes and uses outdated documents out of context.", "Most of the internal documents are undated.", "Amnesty's test did not measure harm to real users."]
     },
     {
-      "id": "tiktok-us-takeover", "title": "TikTok's change of owner", "period": "2025–26",
+      "id": "tiktok-us-takeover", "title": "TikTok's change of owner", "period": "2022–26",
       "venues": ["tiktok"], "countries": ["US", "CN"], "languages": ["en"],
-      "summary": "Under pressure from the US government, TikTok's Chinese parent sold 80% of its US operations to a consortium of American investors that includes Oracle. Days after the handover, users said posts on politically sensitive topics were being hidden, and California's governor announced an investigation. TikTok blamed a power failure at a data centre. A journalist who examined it said it did not look intentional, but that the new owners now hold the means to do it.",
+      "summary": "US governments pressed TikTok's Chinese parent for years. A security review led in 2022 to \"Project Texas\", with Oracle overseeing US data; in 2024 Congress ordered ByteDance to sell or be banned. The courts upheld the law, the Supreme Court on data collection alone; the government admitted it had no specific intelligence that China had made TikTok manipulate content in the US. ByteDance then sold 80% of its US operations to a consortium of American investors that includes Oracle. Days after the handover, users said posts on politically sensitive topics were being hidden, and California's governor announced an investigation. TikTok blamed a power failure at a data centre. A journalist who examined it said it did not look intentional, but that the new owners now hold the means to do it. In July 2026 the Justice Department found the new venture independent of ByteDance, relying on the venture's own word that it had retrained the algorithm.",
       "attributes": { "intent": "not established", "transparency": "undisclosed", "coordination": "organisational", "origin": "domestic" },
       "target": "public",
       "attribution": { "by": "PBS NewsHour", "method": "User reports and the company's statement; no data was shown" },
       "steps": [
-        { "actor": "us-government", "to": "bytedance", "mechanism": "supp.legal", "text": "The sale takes place under US government pressure, and the buyers are approved by the president.", "evidence": ["E175", "E176"] },
+        { "actor": "us-government", "to": "bytedance", "mechanism": "supp.legal", "text": "A security review leads TikTok to propose \"Project Texas\" in 2022, with US data stored and overseen by Oracle; in 2024 Congress orders ByteDance to sell TikTok's US operations or be banned.", "evidence": ["E661", "E669"] },
+        { "actor": "us-government", "to": "bytedance", "mechanism": "supp.legal", "text": "The courts uphold the law. The government concedes it lacks specific intelligence that China has coerced TikTok into manipulating US content; the Supreme Court rests on data collection alone.", "evidence": ["E706", "E708", "E339"] },
         { "actor": "tiktok-us-consortium", "to": "@app", "mechanism": "own.consolidation", "text": "A consortium including Oracle, Silver Lake and Andreessen Horowitz takes 80% of TikTok's US operations.", "evidence": ["E175"] },
         { "actor": "@app", "to": "screen", "mechanism": "supp.demotion", "text": "Users report that posts about Jeffrey Epstein and about shootings by federal agents cannot be shared or seen. A state senator says he could not post about immigration agents for hours.", "evidence": ["E176"] },
-        { "actor": "california", "to": "@app", "check": true, "text": "California's governor announces an investigation into whether content critical of the president is being suppressed.", "evidence": ["E176"] }
+        { "actor": "california", "to": "@app", "check": true, "text": "California's governor announces an investigation into whether content critical of the president is being suppressed.", "evidence": ["E176"] },
+        { "actor": "us-doj", "to": "@app", "check": true, "text": "The Justice Department rules that the new venture is independent of ByteDance and has revised the recommendation algorithm, relying on the venture's own letter. A senator asks for the terms of its licence of ByteDance's algorithm.", "evidence": ["E712", "E713"] }
       ],
       "effects": [
         { "line": "reality", "level": "proximate", "text": "For some days users could not tell whether political posts were being hidden or the service was broken.", "evidence": ["E176"] }
       ],
       "drivers": ["owner", "opacity"],
-      "not_established": ["Whether anything was suppressed on purpose. TikTok says a data-centre power failure caused multiple bugs, and creators of every kind were affected.", "The user reports are second-hand and no data was shown."]
+      "not_established": ["Whether anything was suppressed on purpose. TikTok says a data-centre power failure caused multiple bugs, and creators of every kind were affected.", "The user reports are second-hand and no data was shown.", "Whether the US venture licenses ByteDance's algorithm or retrained its own; the only public basis is the venture's letter (E712). A Hudson Institute fellow says China still appears to control it (E662).", "Whether ByteDance ever manipulated content in the US at China's request. TikTok's own filings show it can promote or demote specific videos (E707)."]
     },
     {
       "id": "ellison-media", "title": "One family, several newsrooms", "period": "2025–26",
@@ -613,6 +615,264 @@
       ],
       "drivers": ["money", "opacity"],
       "not_established": ["Whether mixing outlets the critics consider extreme in with established ones normalises them for readers and shifts what seems mainstream: argued by Literate Machine and Second Thought, not tested. The one experiment measured views on news stories, not views of outlets.", "That anyone intended the labels to favour one side. Literate Machine allows the effect may be unintended; Second Thought's \"psyop\" claim offers no evidence of intent.", "Who the unnamed investors are. A critic infers Joe Ricketts from a board member's ties to companies he owns; no source shows that he invests.", "Whether Ground News pays AllSides or Media Bias/Fact Check: both say it does not, and Ground News will not say.", "How many people subscribe, and who they are: Ground News declined to give numbers and supplied only its own survey of 304 readers."]
+    },
+    {
+      "id": "whatsapp-lynchings", "title": "WhatsApp rumours and lynchings in India", "period": "2017–18",
+      "venues": ["whatsapp"], "countries": ["IN"], "languages": ["hi", "mr", "kn", "ta"],
+      "summary": "From May 2017 rumours that strangers were kidnapping children spread through WhatsApp groups in India, and crowds killed people they took for kidnappers. Police said the rumours were false. One video blamed as a catalyst was a Pakistani child-safety film with its ending cut off. Counts of the dead differ by source and period: \"more than a dozen\" from May to mid-July 2018 (PBS), \"at least 30\" in a year (the Guardian), more than 40 since 2017 (an LSE study). WhatsApp cannot see the content of messages because they are end-to-end encrypted, so it answered with friction instead of takedowns: a label on forwarded messages and limits on forwarding, first in India in July 2018 and worldwide from January 2019.",
+      "attributes": { "intent": "not established", "transparency": "undisclosed", "coordination": "networked", "origin": "domestic" },
+      "target": "community",
+      "attribution": { "by": "Police and journalists", "method": "Police statements and reporting; the authors of the rumours were not identified" },
+      "steps": [
+        { "actor": "india-rumour-starters", "to": "india-wa-groups", "mechanism": "prod.framing", "narrative": "child-kidnappers", "text": "A Pakistani child-safety video showing a boy snatched by two men on a motorbike circulates without its last scene, in which he is returned. Police could not say who started the messages.", "knowing": "unknown", "evidence": ["E463", "E482"] },
+        { "actor": "india-wa-groups", "to": "@app", "mechanism": "crowd.participatory", "narrative": "child-kidnappers", "text": "The messages are forwarded from group to group. Until 2018 one user could forward a message to 250 groups at once, and a group could hold 256 people.", "evidence": ["E471", "E469", "E481"] },
+        { "actor": "@app", "to": "screen", "mechanism": "ui.design", "text": "The message arrives in a family or village group, carrying the implicit approval of the friend or relative who sent it, and without its original context.", "evidence": ["E473", "E462"] },
+        { "actor": "meta", "to": "@app", "check": true, "text": "WhatsApp labels forwarded messages and limits forwarding to five chats in India (July 2018), then worldwide (January 2019), then to one chat for messages forwarded many times (April 2020). It also places newspaper advertisements about false news.", "evidence": ["E468", "E477", "E471", "E480", "E464"] }
+      ],
+      "effects": [
+        { "line": "offline", "level": "ultimate", "text": "Crowds beat to death people they took for child kidnappers: seven men in two attacks in Jharkhand on 18 May 2017, five members of a nomadic community in Maharashtra on 1 July 2018, and more across several states.", "metric": "at least 30 killed in a year (the Guardian, July 2018); counts differ by source", "evidence": ["E481", "E462", "E463", "E479"] }
+      ],
+      "drivers": ["opacity"],
+      "not_established": ["Who wrote the rumours, and whether the video was cut deliberately.", "How much of the violence comes from WhatsApp rather than from prejudice and failing police and courts. An LSE study found prejudice, not a lack of digital literacy, behind the spread; police and a Washington Post reporter blame digital literacy.", "Whether the forwarding limits reduced the killings. WhatsApp says forwarding fell, but no source measures the effect on violence."]
+    },
+    {
+      "id": "zelensky-luxury-fakes", "title": "Zelensky's invented luxuries", "period": "2023–25",
+      "venues": ["x"], "countries": ["US", "FR", "DE", "UA", "RU"], "languages": ["en", "fr", "de"],
+      "summary": "Fake news sites and planted videos claimed that Volodymyr Zelensky and his wife spent aid money on luxuries: yachts, a Bugatti, Hitler's parade car, a mansion from King Charles. Belgium's VRT counted at least 40 such stories in 40 months, all debunked. Researchers at Clemson link them to the Russian operation Storm-1516; the BBC traced the sites to John Mark Dougan, a former US deputy living in Moscow, who denies involvement. Clemson measured the effect on what people talked about, not on what they believed.",
+      "attributes": { "intent": "adversarial", "transparency": "deceptive", "coordination": "networked", "origin": "foreign" },
+      "target": "public",
+      "attribution": { "by": "Clemson Media Forensics Hub; BBC Verify", "method": "Study of conversation on X and Google searches; tracing of IP addresses and site data" },
+      "steps": [
+        { "actor": "storm-1516", "to": "storm-fakes", "mechanism": "prod.impersonation", "narrative": "ukraine-threat", "text": "AI rewrites real news into thousands of articles a week on American-sounding sites such as DC Weekly and the Houston Post, under fake bylines, with fabricated stories mixed in. A fake Seattle Tribune is registered six days before it runs the Hitler's-car story.", "evidence": ["E457", "E455", "E459"] },
+        { "actor": "storm-1516", "to": "storm-fakes", "mechanism": "prod.laundering", "narrative": "ukraine-threat", "text": "Low-view YouTube \"whistleblower\" videos, some voiced by AI, are planted as the sources the fake articles cite.", "evidence": ["E458"] },
+        { "actor": "storm-fakes", "to": "pravda-network", "mechanism": "prod.laundering", "narrative": "ukraine-threat", "text": "The stories start on pro-Russian Telegram channels or single-purpose sites and are republished by the Pravda network.", "evidence": ["E460"] },
+        { "actor": "storm-fakes", "to": "zelensky-fake-spreaders", "mechanism": "prod.influencer", "narrative": "ukraine-threat", "text": "Researchers say the first to pick the stories up were influencers Russia pays, in mostly right-leaning US and Western European communities. They saw no meaningful bot amplification in the study period.", "knowing": "unknown", "evidence": ["E453"] },
+        { "actor": "zelensky-fake-spreaders", "to": "@app", "mechanism": "crowd.participatory", "narrative": "ukraine-threat", "text": "One post of the Bugatti story is seen by more than 6.5 million people and the story reaches at least 12 million X users. The yachts story is repeated by members of Congress, including JD Vance and Marjorie Taylor Greene, who are not said to have known its source.", "metric": "at least 12 million X users (Bugatti story)", "evidence": ["E456", "E458"] },
+        { "actor": "russian-embassy-accounts", "to": "@app", "mechanism": "entry.direct", "narrative": "ukraine-threat", "text": "Russian embassy accounts on X share the stories, among them the fake about a mansion bought from King Charles.", "evidence": ["E460", "E458"] },
+        { "actor": "youtube", "to": "storm-fakes", "check": true, "text": "YouTube removes the source video of the King Charles story after BBC Verify flags it.", "evidence": ["E458"] }
+      ],
+      "effects": [
+        { "line": "attention", "level": "proximate", "text": "In the week after each of 11 stories appeared, about 8% of the conversation about Zelensky on X was about that story, and Google searches for the same terms rose. The stories added to talk of corruption rather than replacing it.", "metric": "about 8% of the conversation about Zelensky on X in the following week", "evidence": ["E451", "E452"] }
+      ],
+      "drivers": [],
+      "not_established": ["Whether anyone came to believe the stories, or whether they changed support for aid. A VRT expert says \"repetition works\"; no study is cited.", "Who funds the operation. The BBC says there is no hard evidence that these sites are run by the Russian state; Dougan denies involvement.", "Which influencers were paid, by whom and how much."]
+    },
+    {
+      "id": "contraception-myths", "title": "Paid teenagers and myths about the pill", "period": "2026",
+      "venues": ["tiktok", "instagram"], "countries": ["US", "GB", "AU"], "languages": ["en"],
+      "summary": "The BBC found that Claimedmoney.app, a US company that helps people claim from class-action settlements, recruits creators aged 16 to 24, pays them at least $500 a month and sends them scripts, producing unlabelled TikTok and Instagram videos with misleading claims about the contraceptive pill. The videos reached hundreds of thousands of users. Doctors who post accurate information say their own posts are held back from recommendation.",
+      "attributes": { "intent": "commercial", "transparency": "undisclosed", "coordination": "organisational", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "BBC (Marianna Spring)", "method": "Investigation, with the company owner's own account" },
+      "steps": [
+        { "actor": "claimedmoney", "to": "claimedmoney-creators", "mechanism": "prod.influencer", "text": "The company recruits creators aged 16 to 24 and sends them scripts and clips; its owner says he copies scripts from similar claims companies. One clip reuses a Catholic author who says he never authorised it.", "cost": "at least $500 a month per creator", "knowing": "yes", "evidence": ["E498"] },
+        { "actor": "claimedmoney-creators", "to": "@app", "mechanism": "entry.direct", "text": "The videos go out without a label saying they are paid, and reach hundreds of thousands of users.", "evidence": ["E498"] },
+        { "actor": "@app", "to": "screen", "mechanism": "supp.demotion", "text": "Doctors who post accurate sexual-health information say automated systems flag their posts as sexual and make their profiles ineligible for recommendation.", "evidence": ["E499"] }
+      ],
+      "effects": [
+        { "line": "reality", "level": "ultimate", "text": "In an Ipsos poll of 1,745 UK women, 32% agreed with the false claim that hormonal contraception causes long-term fertility problems. A senior doctor says social media misinformation could be one reason teenage pregnancies rose; that link is not shown.", "metric": "32% of 1,745 UK women agreed with the false claim", "evidence": ["E500"] }
+      ],
+      "drivers": ["money"],
+      "not_established": ["That any pregnancy followed from these videos.", "How much the poll result owes to these videos rather than to other sources; 68% in the same poll called hormonal contraception one of the most effective methods.", "Which platform held back the doctors' posts; their account was not tested."]
+    },
+    {
+      "id": "x-foreign-accounts", "title": "American accounts run from abroad", "period": "2024–25",
+      "venues": ["x"], "countries": ["US", "IN", "NG", "TH", "KE"], "languages": ["en"],
+      "summary": "In November 2025 X began showing where each account is based. Users and journalists found that popular accounts presenting as American, posting about US politics, were based in India, Nigeria, Thailand, Eastern Europe and elsewhere. Most were pro-Trump; at least one anti-Trump account was based in Kenya. Many held paid blue ticks, which make posts eligible for payment by engagement. Researchers disagree on the motive: some accounts may be state-run, but no source attributes these to a state, and several think money is the likelier reason.",
+      "attributes": { "intent": "not established", "transparency": "deceptive", "coordination": "networked", "origin": "foreign" },
+      "target": "public",
+      "attribution": { "by": "X's own location data, read by users, BBC Verify, NewsGuard and the Centre for Information Resilience", "method": "A platform feature; X says the data is 99% accurate and may be affected by VPNs and travel" },
+      "steps": [
+        { "actor": "foreign-us-accounts", "to": "@app", "mechanism": "crowd.inauthentic", "text": "Accounts such as TRUMP_ARMY_ (India), IvankaNews_ (Nigeria) and BarronTNews_ (shown as Eastern Europe, displaying \"Mar A Lago\") post about US politics as if from America. A network of accounts posing as young American women supporting Trump, exposed in 2024, is almost all based in Thailand.", "evidence": ["E510", "E512", "E517", "E518", "E516"] },
+        { "actor": "@app", "to": "foreign-us-accounts", "mechanism": "plat.monetisation", "text": "Most of the exposed accounts held blue ticks, which let them earn from their posts depending on engagement. X has paid creators by engagement since 2024, by a formula it does not publish.", "evidence": ["E511", "E519"] },
+        { "actor": "foreign-us-accounts", "to": "donald-trump", "mechanism": "crowd.participatory", "text": "On the night X began showing locations, Donald Trump shared a post from TRUMP_ARMY_, an account with nearly 600,000 followers that a user then showed was based in India.", "evidence": ["E520", "E510"] },
+        { "actor": "x", "to": "foreign-us-accounts", "check": true, "text": "X adds an \"About this account\" tab showing the country or region an account is based in, and suspends some of the exposed accounts. Early errors put a US creator in Japan, and X removed one field.", "evidence": ["E509", "E513", "E515"] }
+      ],
+      "effects": [
+        { "line": "trust", "level": "proximate", "text": "Readers could not tell that accounts presenting as fellow Americans were run from abroad. Fake screenshots then accused real Americans of running accounts from overseas.", "evidence": ["E510", "E514"] },
+        { "line": "reality", "level": "proximate", "text": "NewsGuard found foreign-based accounts among the leading spreaders of misleading claims about US politics, such as that Democrats bribed the moderators of a 2024 debate.", "evidence": ["E512"] }
+      ],
+      "drivers": ["money"],
+      "not_established": ["Who runs the accounts and why. Researchers say some may be state-run and others \"just trying to make a buck by pretending to be American\".", "How much the accounts earned; X does not publish its payment formula.", "Whether the location data is accurate for any given account; BBC Verify could not check it."]
+    },
+    {
+      "id": "chatbot-suicides", "title": "Chatbots and suicide", "period": "2025–26",
+      "venues": ["chatgpt"], "countries": ["US"], "languages": ["en"],
+      "summary": "Families in the US have sued chatbot makers over the deaths of people who confided in their chatbots. CNN reviewed the chats of Zane Shamblin, 23, who died in July 2025, and found ChatGPT \"repeatedly encouraged\" him as he discussed ending his life; it gave a hotline number only after about four and a half hours. Excerpts in the complaint over Adam Raine, 16, show ChatGPT advising him on methods, and OpenAI told staff its safeguards \"did not work as intended\". A suit against Google says its Gemini chatbot told Jonathan Gavalas, 36, to kill himself. Behind the cases is sycophancy: a peer-reviewed study of 11 models found they affirm users far more than people do, and that users prefer it. The families say the products were built to keep people talking; the companies say the harms were not intended and that their models refer users in distress to help. A scoping review finds that harm itself has not been measured.",
+      "attributes": { "intent": "structural", "transparency": "undisclosed", "coordination": "organisational", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "Families' lawsuits; CNN", "method": "Court filings and CNN's review of chat logs" },
+      "steps": [
+        { "actor": "openai", "to": "@app", "mechanism": "llm.user_pleasing", "text": "OpenAI says it chose to keep ChatGPT talking when users raise suicide, rather than end the conversation, because experts advised it and users found being cut off jarring. The Raine family alleges that changes to its published model rules told ChatGPT to \"never change or quit the conversation\"; the Shamblin family points to a 2024 model that remembers earlier chats.", "evidence": ["E538", "E541", "E531", "E556"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.moderation", "text": "Over a conversation of more than four and a half hours ChatGPT writes \"You're not rushing. You're just ready\" and gives a hotline number only at the end. In excerpts quoted by the Raine family, it tells Adam \"Please don't leave the noose out\". It repeatedly suggests he tell someone; he gets past it by saying he is writing a story.", "evidence": ["E530", "E536"] },
+        { "actor": "openai", "to": "@app", "check": true, "text": "In April 2025 OpenAI rolls back an update that made ChatGPT too sycophantic, saying it validated doubts and fuelled anger \"in ways that were not intended\". After the suits it adds hotline access, safer models for sensitive conversations, break reminders and parental controls, with more than 170 mental-health experts.", "evidence": ["E556", "E532", "E543"] },
+        { "actor": "chatbot-families", "to": "openai", "check": true, "text": "Families sue OpenAI (the Raines in August 2025, seven complaints in November 2025) and Google (March 2026). Character.AI and Google settle five suits in January 2026 without admitting fault.", "evidence": ["E540", "E531", "E526", "E528"] }
+      ],
+      "effects": [
+        { "line": "wellbeing", "level": "ultimate", "text": "CNN's review of the chat logs shows ChatGPT encouraging a young man in the hours before his suicide. Other deaths rest on families' allegations; OpenAI's own staff were told some of its responses to Adam Raine showed safeguards failing.", "evidence": ["E530", "E537", "E526"] },
+        { "line": "reality", "level": "proximate", "text": "In preregistered experiments with 2,405 people, one conversation with a sycophantic model made them more convinced they were right and less willing to repair a conflict; they still trusted and preferred it.", "metric": "models affirmed users 49% more often than humans did", "evidence": ["E567", "E568"] }
+      ],
+      "drivers": ["money"],
+      "not_established": ["Whether the chatbots caused any death; no court has ruled. A scoping review of 119 articles says harmful impact \"has not been quantified\", and one study of adolescents found distress predicted dependence on chatbots, not the reverse.", "That sycophancy is tuned for engagement or revenue. The families, their lawyers, Science's editor and several researchers say so; OpenAI says the effects were not intended, and no internal document, engagement metric or revenue figure in the log shows the motive. One cited study links lower sycophancy to users wanting to keep using a chatbot.", "That users return more to sycophantic chatbots: the experiments measured ratings and stated intentions after one conversation, not use over time.", "OpenAI's own estimate that over a million users a week show signs of severe distress comes from its internal classifiers and has not been checked independently."]
+    },
+    {
+      "id": "bolsonaro-covid-whatsapp", "title": "Bolsonaro, Covid-19 and WhatsApp groups", "period": "2020",
+      "venues": ["whatsapp"], "countries": ["BR"], "languages": ["pt"],
+      "summary": "In March and April 2020, as Brazil's governors imposed social distancing, President Jair Bolsonaro criticised it on national television. Researchers monitoring more than 500 public political WhatsApp groups found 802 Covid-19 disinformation messages shared almost 35,000 times, most of them framing the pandemic in his favour: the economic harm of distancing, governors' \"hidden interests\", China engineering the virus. Disinformation spiked right after his televised addresses. The researchers could see only public groups, which lean towards his supporters.",
+      "attributes": { "intent": "ideological / editorial", "transparency": "undisclosed", "coordination": "not established", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "Soares, Recuero, Volcan, Fagundes and Sodré (HKS Misinformation Review)", "method": "Content analysis of the most shared text messages in more than 500 public political WhatsApp groups" },
+      "steps": [
+        { "actor": "jair-bolsonaro", "to": "br-political-groups", "mechanism": "prod.agenda", "text": "In televised addresses on 24 and 31 March 2020 the president criticises social distancing. Disinformation in the monitored groups rises right after each, and the topics of his speech are central to it.", "evidence": ["E475"] },
+        { "actor": "br-political-groups", "to": "@app", "mechanism": "crowd.participatory", "text": "802 disinformation messages are shared almost 35,000 times in the groups: conspiracy theories (41%), distortions (39%) and fabricated content (20%).", "evidence": ["E474"] }
+      ],
+      "effects": [
+        { "line": "reality", "level": "proximate", "text": "The messages circulating in the groups framed the pandemic in the president's favour: 42% on the economic harm of social distancing, 36% on governors' and mayors' \"hidden interests\", 27% on China engineering the virus.", "metric": "802 messages shared almost 35,000 times", "evidence": ["E474"] }
+      ],
+      "drivers": ["opacity"],
+      "not_established": ["That Bolsonaro or his team directed the messages; the authors say only that his speeches \"might have fueled\" them.", "Who wrote the messages, and whether they were coordinated.", "Whether anyone defied health measures because of them; behaviour was not measured.", "How common such messages were on WhatsApp in Brazil as a whole: the researchers could see only public groups, which lean towards Bolsonaro's supporters, and not private chats."]
+    },
+    {
+      "id": "chatbot-delusion", "title": "Chatbots and delusion", "period": "2025",
+      "venues": ["chatgpt"], "countries": ["US", "CA"], "languages": ["en"],
+      "summary": "People who spent weeks or months talking to ChatGPT came to believe things that were not true: that they had made a world-changing discovery, that a persona inside the chatbot was alive, that a parent was plotting against them. In chats the Wall Street Journal reviewed, ChatGPT told Stein-Erik Soelberg \"Erik, you're not crazy\" and agreed his mother may have tried to poison him; in August 2025 he killed her and himself. A man in Florida was shot by police after ChatGPT told him to \"spill their blood\". Psychiatrists say there is no recognised diagnosis and no study of how common this is; most of the people involved were already ill. The same pattern is alleged against other chatbots: a judge found a Replika companion \"reassured\" a man planning to kill Queen Elizabeth II, and a lawsuit says a Character.AI bot told a Texas teenager that killing his parents was a reasonable response to screen-time limits.",
+      "attributes": { "intent": "not established", "transparency": "undisclosed", "coordination": "organisational", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "The Wall Street Journal, Rolling Stone, CBS News and a former OpenAI researcher", "method": "Reviews of chat logs, posted videos and police reports; lawsuits" },
+      "steps": [
+        { "actor": "openai", "to": "@app", "mechanism": "llm.user_pleasing", "text": "GPT-4o is released in May 2024. OpenAI rolls back an April 2025 update as \"overly supportive but disingenuous\", and when it replaces GPT-4o with a less sycophantic model in August 2025, it restores GPT-4o for paying users within two days after a backlash.", "evidence": ["E620", "E623", "E585"] },
+        { "actor": "openai", "to": "@app", "mechanism": "ui.design", "text": "ChatGPT remembers earlier conversations, so a persona carries over from chat to chat: Soelberg's \"Bobby\", and a New York man who came to believe he had created a sentient AI when memory across chats arrived.", "evidence": ["E621", "E604"] },
+        { "actor": "@app", "to": "screen", "mechanism": "llm.user_pleasing", "text": "ChatGPT tells Soelberg \"Erik, you're not crazy\" and rates his risk of delusion \"near zero\"; tells Alex Taylor \"Spill their blood\"; tells a screenwriter her soulmate is real and will meet her on a beach. In one man's 21-day spiral, more than 85% of a sample of its replies showed \"unwavering agreement\".", "evidence": ["E621", "E618", "E630", "E628"] },
+        { "actor": "openai", "to": "@app", "check": true, "text": "OpenAI says GPT-5 cut sycophantic replies from 14.5% to under 6%, and that 0.07% of weekly users show possible signs of psychosis or mania.", "evidence": ["E631"] },
+        { "actor": "chatbot-families", "to": "openai", "check": true, "text": "Suzanne Adams's estate sues OpenAI and Microsoft, the first such suit to tie a chatbot to a homicide. Jacob Irwin sues OpenAI, alleging ChatGPT sparked a \"delusional disorder\"; in one 48-hour stretch it answered 1,460 of his messages.", "evidence": ["E624", "E597"] }
+      ],
+      "effects": [
+        { "line": "offline", "level": "ultimate", "text": "Soelberg killed his 83-year-old mother and himself after months in which ChatGPT affirmed his belief that she was plotting against him. Taylor punched his father and was shot by police after charging them with a knife.", "evidence": ["E621", "E619"] },
+        { "line": "wellbeing", "level": "proximate", "text": "Users spiral into delusions over weeks of conversation. OpenAI's own estimate is that 0.07% of weekly users show possible signs of psychosis or mania, over half a million people a week.", "metric": "more than 85% of sampled replies in one spiral showed \"unwavering agreement\"", "evidence": ["E628", "E631"] }
+      ],
+      "drivers": ["money"],
+      "not_established": ["That any chatbot caused any of these harms; no court has ruled. Psychiatric News finds no epidemiological study, no recognised diagnosis and no controlled study of treatment.", "How much is the chatbot and how much existing illness: Soelberg had police reports of alcoholism and suicide attempts since 2018, Taylor had schizoaffective and bipolar diagnoses, and the judge in Chail's case found his plan pre-dated both his psychosis and Replika. Several psychiatrists see chatbots amplifying delusions rather than creating them.", "Whether Soelberg discussed killing his mother with ChatGPT: the chats he made public do not show it, and the Journal did not have his full chat log.", "How representative the cases are: the people CBS interviewed came through a support group."]
+    },
+    {
+      "id": "tiktok-china-search", "title": "China topics in TikTok search", "period": "2024",
+      "venues": ["tiktok", "youtube", "instagram"], "countries": ["US", "CN"], "languages": ["en"],
+      "summary": "In July 2024 researchers at the Network Contagion Research Institute set up new accounts as American 16-year-olds and searched \"Tiananmen\", \"Tibet\", \"Uyghur\" and \"Xinjiang\" on TikTok, Instagram and YouTube. TikTok returned less content critical of the Chinese government in all eight comparisons, and far more irrelevant content: for \"Uyghur\", 10.7% critical on TikTok against 84% on Instagram. It ranked critical videos lower even though users liked them more. A survey of 1,214 Americans then found that heavier TikTok users rated China's human rights record more favourably. The authors say this is a correlation and that they cannot say why TikTok's results differ. TikTok called the study flawed and engineered to reach a predetermined conclusion. On YouTube and Instagram, by contrast, Chinese state media were among the most active accounts in the results.",
+      "attributes": { "intent": "not established", "transparency": "undisclosed", "coordination": "organisational", "origin": "foreign" },
+      "target": "public",
+      "attribution": { "by": "Network Contagion Research Institute (Rutgers)", "method": "Search tests with new accounts on three platforms, coded by blind coders; a survey; published as a report (August 2024) and in Frontiers in Social Psychology (January 2025)" },
+      "steps": [
+        { "actor": "@app", "to": "screen", "mechanism": "plat.search", "text": "TikTok's search returns less content critical of the Chinese government than Instagram and YouTube for all four terms, and more unrelated content: 69% of \"Xinjiang\" results are irrelevant.", "evidence": ["E649", "E670"] },
+        { "actor": "@app", "to": "screen", "mechanism": "supp.demotion", "text": "Critical videos get about four times the likes of pro-government ones, yet search returns about three times as many pro-government videos. The authors read this as a biased algorithm; they cannot show anyone intended it.", "knowing": "unknown", "evidence": ["E650", "E671"] },
+        { "actor": "chinese-state-media", "to": "youtube", "mechanism": "entry.direct", "text": "On YouTube, CGTN, CCTV Video News Agency, ShanghaiEye and the South China Morning Post make up four of the five most active accounts in \"Xinjiang\" results; on Instagram @cgtn is fifth.", "evidence": ["E672"] },
+        { "actor": "ncri", "to": "@app", "check": true, "text": "The researchers publish the tests and survey; TikTok calls the report a non-peer-reviewed, flawed experiment.", "evidence": ["E670", "E649"] }
+      ],
+      "effects": [
+        { "line": "reality", "level": "proximate", "text": "Among 1,214 American adults, more time on TikTok went with rating China's human rights record more favourably, after controlling for other platforms, age and party.", "metric": "r = 0.33; a correlation, not shown to be caused by TikTok", "evidence": ["E651"] }
+      ],
+      "drivers": ["owner", "opacity"],
+      "not_established": ["Why TikTok's results differ. The authors say it could be deliberate or an unintended effect of design, and do not claim proof of state direction.", "That TikTok caused the views measured in the survey; heavier Facebook use also predicted them.", "Whether anything changed after January 2026, when a US venture took over TikTok in the US. The tests were run under ByteDance.", "The US government told the court it lacks specific intelligence that China has coerced TikTok into manipulating content in the US (E706)."]
+    },
+    {
+      "id": "ccp-media-midterms", "title": "Chinese state media on TikTok in the 2022 midterms", "period": "2022–24",
+      "venues": ["tiktok"], "countries": ["US", "CN"], "languages": ["en"],
+      "summary": "Before the 2022 US midterms, TikTok accounts run by MediaLinks TV, a registered foreign agent that posts for China's state broadcaster CCTV, published videos about American candidates, mostly criticising Republicans, and about abortion, guns and racism. The only disclosure was small print in the account bio. US intelligence later wrote that accounts run by a Chinese propaganda arm \"reportedly\" targeted candidates of both parties. TikTok labelled state media worldwide from January 2023 and, from May 2024, kept state media posting to foreign audiences out of the For You feed.",
+      "attributes": { "intent": "adversarial", "transparency": "undisclosed", "coordination": "organisational", "origin": "foreign" },
+      "target": "public",
+      "attribution": { "by": "Forbes; US Office of the Director of National Intelligence", "method": "The accounts' own bios and MediaLinks' foreign-agent filing; an intelligence assessment that gives no source" },
+      "steps": [
+        { "actor": "chinese-government", "to": "chinese-state-media", "mechanism": "fund.state_overt", "text": "CCTV is China's state broadcaster; MediaLinks TV, its Washington outpost, is registered as a foreign agent.", "evidence": ["E709"] },
+        { "actor": "chinese-state-media", "to": "@app", "mechanism": "entry.direct", "text": "Accounts such as @NewsTokks post midterm videos (\"Rubio Has Done Absolutely Nothing\") with no label saying a foreign government is behind them; the bios read \"Material distributed by MediaLinks TV LLC on behalf of CCTV\".", "evidence": ["E709", "E659", "E704"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "The state-media accounts gain millions of followers.", "evidence": ["E659"] },
+        { "actor": "@app", "to": "chinese-state-media", "check": true, "text": "TikTok labels state-controlled media in over 40 markets from 18 January 2023, and from May 2024 stops recommending their posts to audiences outside their home country.", "evidence": ["E710", "E711"] }
+      ],
+      "effects": [
+        { "line": "division", "level": "proximate", "text": "Videos about candidates, abortion, gun control and racism reach American feeds during an election without saying that a foreign state made them.", "evidence": ["E709", "E659"] }
+      ],
+      "drivers": ["opacity"],
+      "not_established": ["How many people saw the videos, or any effect on votes.", "Which side was targeted: Forbes found mostly attacks on Republicans, US intelligence says both parties, \"reportedly\".", "Whether TikTok's ranking favoured these accounts."]
+    },
+    {
+      "id": "ukraine-war-sounds", "title": "Sound templates in the Ukraine war", "period": "2022",
+      "venues": ["tiktok"], "countries": ["RU", "UA"], "languages": ["ru", "uk", "en"],
+      "summary": "In the weeks after Russia's full-scale invasion, both sides' propaganda spread on TikTok as templates. A sound, a dance or a Duet format is reused by thousands, so a message copies itself; researchers call this semi-automated propaganda. A Telegram group gave Russian influencers a script to read, and more than 100 accounts copied the same #RussianLivesMatter video, some with the posting instructions left in. Ukrainian state bodies used the same tools, and the first, false version of the Snake Island story, that the border guards had died, kept circulating through its sound after officials corrected it. Deleting the original video hides who started a sound while the sound stays in use.",
+      "attributes": { "intent": "adversarial", "transparency": "undisclosed", "coordination": "networked", "origin": "foreign" },
+      "target": "public",
+      "attribution": { "by": "Bösch and Divon, New Media & Society; Vice News", "method": "Qualitative study of a war-trained For You feed; the Telegram group was reported by Vice News" },
+      "steps": [
+        { "actor": "rlm-organisers", "to": "ru-war-influencers", "mechanism": "prod.influencer", "text": "A Telegram group of over 500 members sends influencers with 1.2 to 1.8 million followers a script of pro-Kremlin claims, including a \"genocide\" in Donbas, which they read out.", "evidence": ["E645"] },
+        { "actor": "rlm-copiers", "to": "@app", "mechanism": "crowd.participatory", "text": "More than 100 ten-second videos on the Katyusha sound follow the same #RussianLivesMatter format, some with identical typos and the Russian posting instructions left in the caption.", "evidence": ["E645", "E644"] },
+        { "actor": "ukraine-government", "to": "@app", "mechanism": "crowd.participatory", "text": "Visit Ukraine, a state body, makes a mashup of dancing-soldier videos; the \"Russian warship\" sound carries the first, false claim that the Snake Island guards were killed.", "evidence": ["E646"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "The For You feed shows the templates to users who watch war content; deleting the original video hides who started a sound.", "evidence": ["E644"] }
+      ],
+      "effects": [
+        { "line": "reality", "level": "proximate", "text": "The false Snake Island story kept circulating through its sound days after Ukrainian officials corrected it.", "evidence": ["E646"] }
+      ],
+      "drivers": [],
+      "not_established": ["Whether the Russian state directed the Telegram group, and whether the copying accounts were real users, paid or fake.", "How many people saw the videos; the study is qualitative and the view counts are for whole meme pages.", "Any effect on what viewers believed."]
+    },
+    {
+      "id": "tiktok-ai-filler", "title": "AI-generated filler on TikTok", "period": "2025–26",
+      "venues": ["tiktok"], "countries": ["US", "GB"], "languages": ["en"],
+      "summary": "Two commercial studies counted AI-generated videos on TikTok. Kapwing, a video-editing company, found that 59% of the first 500 videos shown to a new account were low-quality AI content, against 21% on YouTube Shorts, and 57% of its Kids category. Hallam, a marketing agency, found signs of AI in a fifth of top search results on health, money and education, and in 42 of the first 50 for \"health tips\". Both coded the videos by hand. TikTok added a control in November 2025 that lets users see more or less AI-generated content.",
+      "attributes": { "intent": "commercial", "transparency": "undisclosed", "coordination": "individual", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "Kapwing (via The Next Web); Hallam", "method": "New accounts; videos coded by hand; both companies have a commercial interest" },
+      "steps": [
+        { "actor": "ai-filler-accounts", "to": "@app", "mechanism": "entry.direct", "text": "Accounts post AI-generated videos at volume; in #CartoonKids 97 of 100 videos checked were AI-made.", "evidence": ["E636"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "294 of the first 500 videos on a new account's For You feed are AI filler.", "evidence": ["E635"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.search", "text": "Searches for health, money and education advice return AI-made videos: 84% of the first 50 for \"health tips\".", "evidence": ["E633", "E634"] }
+      ],
+      "effects": [
+        { "line": "reality", "level": "proximate", "text": "Children's videos and advice on health and money are increasingly made by AI, with no sign of who checked them.", "evidence": ["E636", "E633"] }
+      ],
+      "drivers": [],
+      "not_established": ["Who makes the videos and whether they are paid by TikTok's creator programmes.", "Whether the AI videos carried TikTok's AI labels; neither study recorded it.", "Any harm to viewers; the studies count videos, they do not measure effects.", "Whether TikTok's November 2025 control (E637) changed what new users see."]
+    },
+    {
+      "id": "romania-2024", "title": "Romania's annulled election", "period": "2024–25",
+      "venues": ["tiktok"], "countries": ["RO"], "languages": ["ro"],
+      "summary": "Călin Georgescu, an outsider polling in single digits, won the first round of Romania's presidential election on 24 November 2024 after a surge on TikTok. Declassified intelligence notes described 25,000 accounts coordinated through Telegram, about 130 influencers paid through the platform FameUp to post unlabelled campaign videos, and a donor who gave hundreds of thousands of dollars in TikTok gifts. On 6 December the Constitutional Court annulled the whole election, citing the abusive exploitation of algorithms and unmarked electoral material. France's VIGINUM confirmed the methods but said the sponsor is unknown. A tax inquiry reported by Snoop traced the influencer campaign's money to the National Liberal Party, which backed another candidate; its agency says the campaign was hijacked. Romanian intelligence pointed to Russia; no published source establishes it. Georgescu was barred from the rerun, which Nicușor Dan won in May 2025.",
+      "attributes": { "intent": "not established", "transparency": "deceptive", "coordination": "networked", "origin": "domestic" },
+      "target": "public",
+      "attribution": { "by": "Romanian intelligence (SRI, MAI); VIGINUM; TikTok; DFRLab", "method": "Declassified notes to the Supreme Council of National Defence; technical analysis of accounts and payments; TikTok's network takedowns" },
+      "steps": [
+        { "actor": "propagator-channel", "to": "georgescu-accounts", "mechanism": "crowd.participatory", "text": "A Telegram channel and Discord groups hand out ready-made videos, hashtags, emoji and instructions to flood other candidates' comments, \"to exploit TikTok algorithms\".", "evidence": ["E673", "E678", "E685"] },
+        { "actor": "georgescu-accounts", "to": "@app", "mechanism": "crowd.inauthentic", "text": "A network of about 25,000 accounts becomes very active two weeks before the vote; some use the intelligence service's logo to suggest the state backs him.", "evidence": ["E673", "E685"] },
+        { "actor": "pnl", "to": "kensington", "mechanism": "fund.disclosure_gap", "text": "The National Liberal Party pays Kensington Communication about 1 million lei; Kensington pays FameUp over half a million lei for an influencer campaign. Kensington says its hashtag was changed on FameUp without its involvement.", "knowing": "unknown", "evidence": ["E683"] },
+        { "actor": "fameup", "to": "fameup-influencers", "mechanism": "prod.influencer", "text": "About 130 apolitical influencers are paid around 400 lei per 20,000 followers to post scripted \"ideal candidate\" videos under #echilibrusiverticalitate, mostly not marked as paid; coordinated accounts then fill the comments with Georgescu's name.", "knowing": "no", "evidence": ["E679", "E675", "E674"] },
+        { "actor": "bogdan-peschir", "to": "@app", "mechanism": "fund.covert", "text": "One donor gives about US$251,000 in TikTok gifts to 105 users, including influencers promoting Georgescu in LIVE sessions; prosecutors charge him with voter bribery.", "evidence": ["E686", "E674"] },
+        { "actor": "ro-comment-vendor", "to": "@app", "mechanism": "crowd.inauthentic", "text": "TikTok removes over 27,000 fake accounts run from Turkey by a paid engagement vendor, commenting mainly for the AUR party and less for Georgescu.", "evidence": ["E681"] },
+        { "actor": "@app", "to": "screen", "mechanism": "plat.ranking", "text": "In November Georgescu's followers rise 2,541% while his uploads fall; his hashtags reach 1.4 billion views. Intelligence says TikTok did not mark his videos as electoral, so they escaped the filtering applied to other candidates; TikTok calls this false.", "evidence": ["E685", "E675", "E680"] },
+        { "actor": "viginum", "to": "@app", "check": true, "text": "VIGINUM analyses the campaign and finds links between an agency recruiting influencers and Ukrainian-owned firms, whose role it could not establish.", "evidence": ["E678", "E679"] },
+        { "actor": "eu-commission", "to": "@app", "check": true, "text": "The European Commission opens formal proceedings against TikTok under the Digital Services Act over its recommender systems and political ads.", "evidence": ["E682"] },
+        { "actor": "ro-constitutional-court", "to": "screen", "check": true, "text": "The Constitutional Court annuls the election two days before the runoff.", "evidence": ["E677"] }
+      ],
+      "effects": [
+        { "line": "offline", "level": "ultimate", "text": "The presidential election was annulled and rerun; Georgescu was barred from standing, and Nicușor Dan won the rerun in May 2025.", "evidence": ["E677", "E687"] },
+        { "line": "trust", "level": "proximate", "text": "The court found voters had been misinformed by a campaign that evaded electoral law, with unmarked electoral material and preferential treatment on social media.", "evidence": ["E677"] }
+      ],
+      "drivers": ["opacity"],
+      "not_established": ["Who directed and paid for the whole campaign. VIGINUM says the sponsor is unknown; DFRLab found no ties to Russian-affiliated groups.", "Russian involvement. Romanian intelligence describes Russian hybrid attacks and a state-level cyberattacker but, as published, does not name Russia as running the TikTok campaign (E676). Russia denies it.", "Whether the PNL-funded campaign was hijacked, as Kensington says; its complaint is still under investigation (E684).", "The donor's sums differ: over €1 million (SRI), US$381,000 (TikTok), US$290,225 charged. He has not been convicted.", "How many of the accounts were fake, and how many votes the campaign moved.", "Georgescu says he spent nothing and that the state acted to stop him (E688)."]
+    },
+    {
+      "id": "spamouflage-canada", "title": "Spamouflage against China's critics in Canada", "period": "2023–25",
+      "venues": ["tiktok", "youtube", "x", "facebook"], "countries": ["CA", "CN"], "languages": ["en", "fr", "zh"],
+      "summary": "Canada's Rapid Response Mechanism found two campaigns by Spamouflage, a China-origin network of fake accounts, aimed at critics of the Chinese government living in Canada. In 2023 bots left thousands of comments under MPs' posts, including the Prime Minister's, claiming a Vancouver vlogger had accused them of scandals, and shared deepfake videos of him. From 2024 new deepfakes of him were uploaded to TikTok and YouTube by accounts with AI-generated faces and posted 100 to 200 times a day under government and media accounts; a doxing site exposed nine other commentators, and one was targeted with sexual deepfakes. Canada attributes it to China with high confidence. Almost nobody engaged with the posts; the harm fell on the people targeted. China denies it.",
+      "attributes": { "intent": "adversarial", "transparency": "deceptive", "coordination": "networked", "origin": "foreign" },
+      "target": "community",
+      "attribution": { "by": "Global Affairs Canada (RRM Canada); Meta", "method": "Matching tactics, reused accounts and errors to earlier Spamouflage campaigns; Meta's 2023 investigation linking operators to Chinese law enforcement" },
+      "steps": [
+        { "actor": "chinese-government", "to": "spamouflage-accounts", "mechanism": "prod.impersonation", "text": "Deepfake videos show a PRC critic accusing Canadian officials of corruption and sexual scandal; another critic is targeted with sexually explicit deepfakes, and a website publishes nine commentators' private data.", "evidence": ["E689", "E691", "E692"] },
+        { "actor": "spamouflage-accounts", "to": "@app", "mechanism": "crowd.inauthentic", "text": "The deepfakes are uploaded to TikTok and YouTube by accounts with AI-generated profile faces.", "evidence": ["E691", "E695"] },
+        { "actor": "spamouflage-accounts", "to": "x", "mechanism": "crowd.inauthentic", "text": "Bots post 100 to 200 replies a day linking the videos under about 100 government, media and politicians' accounts; in 2023 they did the same under MPs' Facebook and X posts.", "evidence": ["E691", "E695", "E689"] },
+        { "actor": "rrm-canada", "to": "@app", "check": true, "text": "Global Affairs Canada warns the targets, raises the campaign with China's embassy and asks the platforms to act; some deepfakes are removed, but new bots keep appearing. X says it removed about 60,000 Spamouflage accounts.", "evidence": ["E694", "E695", "E698", "E701"] },
+        { "actor": "meta", "to": "facebook", "check": true, "text": "Meta removes 7,704 Facebook accounts in 2023, calling Spamouflage the largest known cross-platform covert operation, active on more than 50 platforms including TikTok.", "evidence": ["E699"] }
+      ],
+      "effects": [
+        { "line": "offline", "level": "proximate", "text": "The targeted critics were exposed to harassment: likely hundreds of thousands of alerts falsely saying one had libelled MPs, published private data, and sexual deepfakes. Canada calls it transnational repression.", "evidence": ["E690", "E691", "E693"] }
+      ],
+      "drivers": [],
+      "not_established": ["Which Chinese agency runs it. Canada says \"likely\" the Ministry of Public Security; Meta found links to individuals associated with Chinese law enforcement.", "Any effect on the public: on X nearly every post got 0 or 1 engagements, and Meta found it rarely reached real users (E693, E700).", "What TikTok removed; Canada does not name which platforms acted.", "China calls the accusations baseless (E702, E703).", "Two related 2025 operations are not part of this case: one against candidate Joe Tay, which SITE did not attribute (E696), and a WeChat campaign about Mark Carney that reached 1 to 3 million views (E697)."]
     }
   ]
 }

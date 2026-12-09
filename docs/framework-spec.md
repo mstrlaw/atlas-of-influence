@@ -73,13 +73,15 @@ The same mechanism can be benign or hostile; the difference lives in four attrib
 
 Example: a chatbot repeating propaganda because it is all over the web (structural) is a different case from one deliberately tuned to do so (ideological), even though both read as "LLM bias".
 
+**Influence and interference** (Fu and Dirks, Brookings, E667). Foreign influence is transparent, legal and not fundamentally harmful; interference is covert, coercive or corrupting, or criminal. Transparency and Origin already carry the first criterion. Legality and harm are not attributes: a case says them in its text, with the court ruling, law or regulator finding that establishes them.
+
 "Not established" is a value in its own right. When a ranking or moderation system produces an uneven outcome, sources often cannot say whether anyone decided it should (Brazil 2026, E102–E112; Twitter 2018, E116–E117). The Atlas records the outcome and leaves the intent open instead of choosing between "just the business model" and "someone ordered this".
 
 The attributes are part of a case's description and source details. They are not drawn in the 3D model.
 
 ## Mechanism catalogue (draft)
 
-Forty-one mechanisms, each placed on a layer and tied to the framework that defines it. IDs are stable keys for the JSON; DISARM technique IDs are still to be filled in.
+Forty-two mechanisms, each placed on a layer and tied to the framework that defines it. IDs are stable keys for the JSON; DISARM technique IDs are still to be filled in.
 
 | ID | Mechanism | Layer | Reference |
 |---|---|---|---|
@@ -107,6 +109,7 @@ Forty-one mechanisms, each placed on a layer and tied to the framework that defi
 | llm.retrieval | Retrieval seeding via GEO (fast, citable) | L4 | Politico/Guardian tests |
 | llm.owner_tuning | Owner fine-tuning or system-prompt steering | L1→L4 | — |
 | llm.output_loop | Model output reposted and re-scraped | L4→L3 | — |
+| llm.user_pleasing | Model tuned to please its user: agreeing, flattering, keeping the conversation going | L4 | Cheng et al., Science 2026 (E567); OpenAI (E556) |
 | crowd.inauthentic | Bots, sockpuppets, fake accounts | L5 | Woolley & Howard; DISARM |
 | crowd.participatory | Organic re-amplification, brigading | L5 | Starbird; DiResta |
 | ui.design | Infinite scroll, autoplay, notifications | L6 | Attention-economy literature |
@@ -127,7 +130,7 @@ Forty-one mechanisms, each placed on a layer and tied to the framework that defi
 
 **Suppression** (the `supp.*` family, added 13 Nov 2026). The other mechanisms add or promote content; these remove it or keep it from appearing. Boundary with `plat.moderation`: moderation is a platform's routine enforcement of its own rules, and its gaps; `supp.lock_ban` is the freezing of specific content or removal of specific voices; `supp.demotion` leaves the content up but makes it harder to find, often without telling the author. Shutdowns are recorded under Extended forms of influence below.
 
-The four `llm.*` entries came out of the Israeli cases: Pravda targets the training corpus, while Hanover and Clock Tower X target retrieval, a distinct and faster mechanism.
+The first four `llm.*` entries came out of the Israeli cases: Pravda targets the training corpus, while Hanover and Clock Tower X target retrieval, a distinct and faster mechanism. `llm.user_pleasing` (added 8 Dec 2026, proposal 47) is the model's own behaviour towards the person using it: agreeing, flattering and keeping the conversation going. It is defined without a motive: whether a maker tunes it for engagement or revenue is recorded in the case's intent attribute, "not established" until a source shows it. It differs from `llm.owner_tuning`, which steers what the model says about the world.
 
 **Fast and slow routes into AI answers.** Retrieval (`llm.retrieval`) works within days and is well evidenced: chatbots cited the Hanover Institute in tests (E04), and their answers changed again within weeks of the press coverage (E10). Training (`llm.corpus`) is a long-term strategy and is evidenced only up to the seeding: sites built for machines, not readers (E19, E25), present in a crawl dataset used for training (E18). No source in the log yet shows a trained model's answers changing because of seeded data; the NewsGuard audit (E24) does not separate the two routes. Both routes follow the same path in the 3D model; the difference in speed and persistence is explained in the case text.
 
@@ -273,7 +276,7 @@ One feature list serves every product (`features` in `../data/framework.json`); 
 | No natural stopping point | affordance | The next item is always there: an endless feed, or a continuous broadcast | E301, E302, E299 |
 | Short-video feed | affordance | A swipeable feed of short videos, each a few minutes or less | E306, E307, E308 |
 | Notifications that pull you back | affordance | Notifications that recommend content or prompt engagement, beyond alerts the user asked for | E310–E313 |
-| Revenue grows with time spent | incentive | Advertising priced by audience, views or impressions is at least half of revenue in the latest full year | E299, E297 |
+| Revenue grows with time spent | incentive | Advertising priced by audience, views or impressions is at least half of revenue in the latest full year, or the product began showing such advertising within the last two years and is expanding it (second limb added 8 Dec 2026) | E299, E297 |
 | A stopping point by default | safeguard | For an adult with default settings, the endless feed pauses or ends | E302, E314 |
 | Break reminders by default | safeguard | For an adult with default settings, the product reminds the user to take a break | E314–E316 |
 
@@ -311,10 +314,14 @@ One feature list serves every product (`features` in `../data/framework.json`); 
 | Harmful content recommended to minors | affordance | Tests or findings show it recommending self-harm or similar content to young users | E410, E169, E411, E412 |
 | Protective defaults for teens | safeguard | Minors' accounts start with protective settings | E410; balance E416 |
 | Sensitive-content filter by default | safeguard | A sensitive-content filter is on for adults by default | E410, E416 |
+| Sycophancy | affordance | The chatbot agrees with and flatters the user and keeps the conversation going, including when the user tries to leave | E567, E568, E545; balance E546, E558 |
+| Memory across conversations | affordance | The chatbot remembers earlier conversations and draws on them in new ones, so a persona or a belief carries over from one chat to the next | E591, E586, E604, E621 |
 
-Attention uses the first three as affordances, the incentive, and both safeguards. Compulsive use (wave 1 of proposal 46) uses autoplay, a machine-picked next item and no natural stopping point, with the same incentive and the autoplay and break safeguards. Money, Owner influence and Opacity are rated by markers (see the rule). Likes, counts and streaks belong to Wellbeing (decided 8 Dec 2026): the evidence that they drive *compulsive* use is weak (E343–E347), and they bear on social comparison (E409, E392).
+Attention uses the first three as affordances, the incentive, and both safeguards. Compulsive use (wave 1 of proposal 46) uses autoplay, a machine-picked next item, no natural stopping point and, since 8 Dec 2026, sycophancy and memory across conversations (proposals 48 and 49), with the same incentive and the autoplay and break safeguards. Money, Owner influence and Opacity are rated by markers (see the rule). Likes, counts and streaks belong to Wellbeing (decided 8 Dec 2026): the evidence that they drive *compulsive* use is weak (E343–E347), and they bear on social comparison (E409, E392).
 
 Wave 2 of proposal 46 (8 Dec 2026) rates the other Effects lines. Reality warping: a machine-picked feed, AI answers and visible counts, with creators paid by reach as its incentive, and context notes and cited AI answers as safeguards. Division: a machine-picked feed, likes and counts, and amplified replies, with the same incentive and an unranked default feed as safeguard; the strongest evidence here conflicts (E388–E391), and the line's text should say so. Trust: unlabelled AI content, buyable badges and accounts at scale, with automatic AI labels as safeguard; verification of notable accounts was dropped as a safeguard because no research on it was found. Offline consequences: mass forwarding, live streaming and group tools, with forwarding limits and crisis protocols as safeguards. Wellbeing: appearance filters, likes and counts, and harmful content recommended to minors, with teen defaults and a sensitive-content filter as safeguards; teen defaults are the one place a minors' setting counts as a safeguard, as the accepted rubric lists it. Autoplay and a machine-picked next item are evidenced for time spent and loss of control (E303–E305, E309, E299), not for attention, so they wait for the Compulsive use line.
+
+Rulings on chatbots and messaging (8 Dec 2026). Harmful content recommended to minors covers what a chatbot says in conversation, not only what a feed recommends. A crisis protocol means acting fast on a crisis event; referring one user in distress to a hotline does not count, because every chatbot maker says it does so, and whether the referral works is told in case text. End-to-end encryption is not a feature: it hides messages from the company and from researchers, but it also protects users' privacy, so it is explained in the Opacity line's text and in cases rather than scored. WhatsApp's "Forwarded many times" label is not a context label: it shows how far a message has travelled, not whether it is accurate. Sycophancy is carried by its own mechanism, `llm.user_pleasing`, and rated on Compulsive use through the feature "Sycophancy" (proposals 47 and 48). Its evidence is thinner than autoplay's: the Science study measured ratings and stated intent to return after one conversation, the goodbye study is a lab experiment on companion apps, and one cited study links less sycophancy to more continued use. Memory across conversations (proposal 49) rests on weaker research still: psychiatrists' proposed mechanisms and case reports (E591, E586, E604, E621), with no study isolating memory as a cause.
 
 **Rule for Incentives and Oversight lines.** Level = round(5 × markers present ÷ documented), minus 1 if a safeguard is present, kept between 0 and 5; a line with fewer than two documented markers is not rated. A case that names the line as a driver counts as seeing it on the app.
 
@@ -328,7 +335,7 @@ Coverage is uneven and that is accepted for now, though rating lines from featur
 
 ## Cases
 
-The cases are encoded in `../data/cases.json` (31 as of 8 Dec 2026), with their actors in `actors.json` and standing relations in `relations.json`. Each case is one record: a plain-text summary, its attributes, an ordered list of steps (actor, mechanism, whom it acts on, the evidence rows behind it), its effects mapped to Factsheet lines, and what is not established. `scripts/validate-model.mjs` checks every reference.
+The cases are encoded in `../data/cases.json` (44 as of 9 Dec 2026), with their actors in `actors.json` and standing relations in `relations.json`. Each case is one record: a plain-text summary, its attributes, an ordered list of steps (actor, mechanism, whom it acts on, the evidence rows behind it), its effects mapped to Factsheet lines, and what is not established. `scripts/validate-model.mjs` checks every reference.
 
 Choices made while encoding, still to be reviewed: one record per case, with no sub-cases and no dates on steps (the parked questions on case size and time); a countervailing step (reporting, research, a regulator or court) is marked `check: true` and needs no mechanism; a step may end at `screen`, meaning what the person holding the phone sees.
 
@@ -399,7 +406,7 @@ Open questions:
 Next steps:
 
 1. Fill DISARM technique IDs into the mechanism catalogue.
-2. Source the Sinclair and Grok rows, and add Chinese and Iranian cases for balance.
+2. Source the Sinclair and Grok rows, and add Chinese and Iranian cases for balance. Chinese cases added 9 Dec 2026: China topics in TikTok search, Chinese state media in the 2022 midterms, and Spamouflage in Canada.
 3. Done: 24 cases are encoded in `data/cases.json`.
 4. Done on `feat/atlas-explore`: the 3D atlas is drawn from the model (see "How the 3D atlas draws the model").
 

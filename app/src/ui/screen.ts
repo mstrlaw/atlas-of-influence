@@ -179,10 +179,10 @@ export class ScreenUI {
       .join('');
     $('drawer-title').textContent = feature.name;
     $('drawer-body').innerHTML = `
+      <h3>What the feature is</h3><p class="dr-note">${esc(feature.definition)}</p>
       <p class="dr-status"><span class="feat-st st-${fact.status}">${STATUS[fact.status]}</span> on ${esc(app.name)}</p>
       ${fact.note ? `<p class="dr-note">${esc(fact.note)}</p>` : ''}
       ${fact.evidence.length ? `<h3>Sources for ${esc(app.name)}</h3><ul class="dr-src">${sources(fact.evidence)}</ul>` : ''}
-      <h3>What the feature is</h3><p class="dr-note">${esc(feature.definition)}</p>
       <h3>Research behind it</h3><ul class="dr-src">${sources(feature.evidence)}</ul>`;
     $('drawer-body').scrollTop = 0;
     $('drawer-backdrop').hidden = $('drawer').hidden = false;
