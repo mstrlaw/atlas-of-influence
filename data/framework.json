@@ -330,6 +330,12 @@
       "ref": null
     },
     {
+      "id": "llm.user_pleasing",
+      "name": "Model tuned to please its user: agreeing, flattering, keeping the conversation going",
+      "from": "L4",
+      "ref": "Cheng et al., Science 2026 (E567); OpenAI's rollback (E556)"
+    },
+    {
       "id": "llm.output_loop",
       "name": "Model output reposted and re-scraped",
       "from": "L4",
@@ -1052,7 +1058,9 @@
             "affordances": [
               "autoplay",
               "ranked_next",
-              "no_stop"
+              "no_stop",
+              "sycophancy",
+              "memory"
             ],
             "incentives": [
               "ad_time"
@@ -1272,7 +1280,7 @@
       "id": "ad_time",
       "kind": "incentive",
       "name": "Revenue grows with time spent",
-      "definition": "Advertising priced by audience, views or impressions is at least half of revenue in the latest full year.",
+      "definition": "Advertising priced by audience, views or impressions is at least half of revenue in the latest full year, or the product began showing such advertising within the last two years and is expanding it.",
       "evidence": [
         "E299",
         "E297"
@@ -1334,6 +1342,32 @@
         "E346",
         "E409",
         "E392"
+      ]
+    },
+    {
+      "id": "sycophancy",
+      "kind": "affordance",
+      "name": "Sycophancy",
+      "definition": "The chatbot agrees with and flatters the user and keeps the conversation going, including when the user tries to leave.",
+      "evidence": [
+        "E567",
+        "E568",
+        "E545",
+        "E544",
+        "E546",
+        "E558"
+      ]
+    },
+    {
+      "id": "memory",
+      "kind": "affordance",
+      "name": "Memory across conversations",
+      "definition": "The chatbot remembers earlier conversations and draws on them in new ones, so a persona or a belief carries over from one chat to the next.",
+      "evidence": [
+        "E591",
+        "E586",
+        "E604",
+        "E621"
       ]
     },
     {

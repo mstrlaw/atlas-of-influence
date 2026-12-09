@@ -126,6 +126,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .drawer-close { width: 32px; height: 32px; border-radius: 16px; font-size: 22px; line-height: 1; background: #f1eee6; }
 .drawer-body { overflow-y: auto; padding: 8px 16px 34px; font-size: 13px; line-height: 1.4; color: #333; }
 .drawer-body h3 { margin: 12px 0 4px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .4px; color: var(--ink); }
+.drawer-body h3:first-child { margin-top: 4px; }
 .dr-status { margin: 4px 0; }
 .dr-note { margin: 4px 0; }
 .dr-src { list-style: none; margin: 0; padding: 0; }
